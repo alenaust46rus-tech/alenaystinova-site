@@ -1,0 +1,1615 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<link rel="canonical" href="https://alenaystinova.ru/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оформление соцсетей и реклама для бизнеса · Алёна</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alenaystinova.ru/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Оформление соцсетей и реклама для бизнеса · Алёна">
+<meta property="og:description" content="Оформление Instagram и ВКонтакте, AI-фото и ролики с вашим товаром без съёмок, листовки и карточки для маркетплейсов. Договор, чек, цена до старта.">
+<meta property="og:image" content="https://alenaystinova.ru/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#060506">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23060506'/><path d='M32 9 53 25 45 54H19L11 25z' fill='%238c2b3a'/><path d='M32 9 41 30H23z' fill='%23d0566a'/><path d='M23 30h18L32 54z' fill='%235a1a25'/><path d='M11 25l12 5-4 24z' fill='%236e2230'/></svg>">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Оформление Instagram и ВКонтакте, AI-фото и ролики с вашим товаром без съёмок, листовки и карточки для маркетплейсов. Договор, чек, цена до старта.">
+<link href="fonts.css" rel="stylesheet">
+<style>
+/* ---------- токены ---------- */
+:root{
+  --bg:#060506;
+  --ink:#f4f0ee;
+  --mute:rgba(244,240,238,.64);
+  --faint:rgba(244,240,238,.4);
+  --line:rgba(255,255,255,.15);
+  --glass:rgba(255,255,255,.065);
+  --marsala:#8c2b3a;       /* основной цвет бренда */
+  --marsala-hi:#d0566a;    /* он же для текста на чёрном, чтобы читался */
+  --marsala-deep:#3a0d15;
+  --gut:clamp(18px,4vw,64px);
+  --display:"Unbounded","Arial Black",sans-serif;
+  --body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(1.55rem,3.3vw,2.75rem)}
+h3{font:600 1.02rem/1.3 var(--body)}
+.hi{color:var(--marsala-hi)}
+.tag{font-size:.78rem;color:var(--mute);white-space:nowrap}
+:focus-visible{outline:2px solid var(--marsala-hi);outline-offset:3px}
+
+/* ---------- кнопки ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 28px;border-radius:999px;font:500 .95rem var(--body);text-decoration:none;white-space:nowrap;transition:transform .2s,background .2s,border-color .2s}
+.btn:active{transform:scale(.98)}
+.btn-main{background:var(--ink);color:#0b0709}
+.btn-main:hover{background:#fff}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+
+/* ---------- шапка ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;height:68px;padding:0 var(--gut);display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(rgba(6,5,6,.92),rgba(6,5,6,0))}
+.logo{font:500 1.05rem var(--display);letter-spacing:.04em;text-decoration:none}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{font-size:.9rem;color:var(--mute);text-decoration:none}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{height:40px;padding:0 20px;font-size:.85rem}
+
+/* ---------- первый экран ---------- */
+.hero{position:relative;min-height:min(100dvh,1000px);padding:96px var(--gut) clamp(32px,6vh,64px);display:flex;align-items:flex-end;isolation:isolate}
+.stage{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.stage::before{content:"";position:absolute;left:52%;top:8%;width:60vw;height:60vw;max-width:900px;max-height:900px;background:radial-gradient(circle,rgba(140,43,58,.5),rgba(140,43,58,.12) 45%,transparent 68%)}
+.orb{position:absolute;left:60%;top:21%;width:min(34vw,500px);aspect-ratio:1;border-radius:50%;
+  background:
+    radial-gradient(circle at 32% 26%,rgba(255,225,228,.95) 0,rgba(255,160,172,.55) 7%,transparent 22%),
+    radial-gradient(circle at 40% 36%,#d0566a 0,#8c2b3a 38%,#3a0d15 68%,#0e0305 100%);
+  box-shadow:0 0 140px 30px rgba(140,43,58,.5),inset -40px -50px 90px rgba(0,0,0,.65),inset 0 0 0 1px rgba(255,255,255,.08)}
+.orb::after{content:"";position:absolute;left:8%;right:8%;top:104%;height:16%;border-radius:50%;background:radial-gradient(ellipse,rgba(208,86,106,.4),transparent 70%);filter:blur(10px)}
+.hero-img{position:absolute;left:52%;top:8%;width:min(46vw,680px);aspect-ratio:1;object-fit:contain;mix-blend-mode:lighten}
+.stage.has-img .orb,.stage.has-img .orb3d,.stage.has-3d .orb{display:none}
+.orb3d{position:absolute;left:49%;top:3%;width:min(50vw,760px);aspect-ratio:1;pointer-events:none;opacity:0;transition:opacity 1.2s}
+.stage.has-3d .orb3d{opacity:1}
+.frame{position:absolute;border:1px solid var(--line);font-size:.8rem;color:var(--mute);padding:9px 11px;text-decoration:none;pointer-events:auto;cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.frame::after{content:"";position:absolute;right:-4px;bottom:-4px;width:7px;height:7px;background:var(--marsala-hi);opacity:0;transition:opacity .25s}
+.frame:hover,.frame:focus-visible{background:rgba(140,43,58,.28);border-color:var(--marsala-hi);color:var(--ink);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.frame:hover::after,.frame:focus-visible::after{opacity:1}
+.frame.b{display:flex;align-items:flex-end}
+.f1{left:44%;top:13%;width:11%;height:19%}
+.f2{left:55%;top:13%;width:17%;height:30%}
+.f3{left:72%;top:22%;width:20%;height:24%}
+.f4{left:49%;top:43%;width:15%;height:22%}
+.f5{left:80%;top:51%;width:14%;height:21%}
+.f6{left:64%;top:60%;width:16%;height:20%}
+.hero-copy{max-width:640px;pointer-events:none}
+.hero-copy a{pointer-events:auto}
+.hero-copy .tag{display:inline-block;margin-bottom:22px;color:var(--marsala-hi)}
+.hero h1{font-size:clamp(2rem,4.4vw,4.1rem)}
+.hero p{margin-top:22px;max-width:min(46ch,44vw);font-size:1.08rem;color:var(--mute)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cta-note{margin-top:14px;font-size:.92rem;color:var(--mute)}
+.ptabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(40px,6vw,72px)}
+.ptab{height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);font:500 .92rem var(--body);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.ptab:hover{color:var(--ink);border-color:var(--ink)}
+.ptab[aria-selected="true"]{background:var(--marsala);border-color:var(--marsala-hi);color:var(--ink)}
+@media (max-width:560px){.ptabs{flex-wrap:nowrap;overflow-x:auto;margin-right:calc(var(--gut) * -1);padding-right:var(--gut);scrollbar-width:none}.ptab{flex:none}}
+.rings-h{margin-top:clamp(48px,7vw,88px);display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px}
+.rings-h h3{margin:0;font:400 clamp(1.6rem,3vw,2.4rem)/1.1 var(--display)}
+.rings-h p{margin:0;color:var(--mute)}
+
+@media (prefers-reduced-motion:no-preference){
+  .orb,.hero-img{animation:grow 1.4s cubic-bezier(.16,1,.3,1) both}
+  /* рамки: появляются по очереди, потом медленно плавают; под курсором замирают */
+  .frame{animation:in .9s cubic-bezier(.16,1,.3,1) both,drift var(--t,11s) ease-in-out var(--d,0s) infinite alternate}
+  .frame:hover,.frame:focus-visible{animation-play-state:paused}
+  .f1{--t:9s;--x:14px;--y:-18px;animation-delay:.15s,0s}
+  .f2{--t:13s;--x:-16px;--y:12px;animation-delay:.25s,-3s}
+  .f3{--t:11s;--x:18px;--y:16px;animation-delay:.35s,-6s}
+  .f4{--t:12s;--x:-12px;--y:-20px;animation-delay:.45s,-2s}
+  .f5{--t:10s;--x:-18px;--y:-12px;animation-delay:.55s,-5s}
+  .f6{--t:14s;--x:16px;--y:14px;animation-delay:.65s,-7s}
+  @keyframes in{from{opacity:0;scale:.94}}
+  @keyframes grow{from{opacity:0;transform:scale(.8)}}
+  @keyframes drift{from{translate:0 0}to{translate:var(--x) var(--y)}}
+}
+
+/* ---------- общая секция ---------- */
+section{position:relative;padding:clamp(64px,10vw,128px) var(--gut);isolation:isolate}
+.rail{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;margin-bottom:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
+.rail b{font:500 .78rem var(--display);letter-spacing:.06em}
+.wrap{max-width:1320px;margin:0 auto}
+.lead{margin-top:18px;max-width:56ch;color:var(--mute);font-size:1.05rem}
+.glow-r::before,.glow-l::before{content:"";position:absolute;z-index:-1;top:10%;width:50vw;height:80%;pointer-events:none}
+.glow-r::before{right:0;background:radial-gradient(ellipse at 100% 50%,rgba(140,43,58,.42),transparent 65%)}
+.glow-l::before{left:0;background:radial-gradient(ellipse at 0 60%,rgba(140,43,58,.36),transparent 65%)}
+
+/* ---------- боли ---------- */
+.pain{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:end}
+.sel{position:relative;display:inline-block;padding:0 .12em;outline:1px solid var(--marsala-hi);outline-offset:4px}
+.sel::before,.sel::after{content:"";position:absolute;width:7px;height:7px;background:var(--marsala-hi)}
+.sel::before{left:-8px;top:-8px;box-shadow:calc(100% + 0px) 0 0 transparent}
+.sel::after{right:-8px;bottom:-8px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{padding:22px 22px 24px;background:var(--glass);border:1px solid rgba(255,255,255,.09);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card p{margin-top:8px;font-size:.93rem;color:var(--mute)}
+
+/* ---------- процесс ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.step{padding:22px 22px 0 0;border-right:1px solid var(--line)}
+.step+.step{padding-left:22px}
+.step:last-child{border-right:0}
+.step-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;min-height:64px}
+.num{flex:none;width:44px;height:44px;display:grid;place-items:center;background:rgba(140,43,58,.35);border:1px solid rgba(208,86,106,.4);font:400 .85rem var(--display);color:var(--ink)}
+.step p{margin-top:14px;font-size:.93rem;color:var(--mute)}
+
+/* ---------- услуги ---------- */
+.pbar{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:clamp(32px,4vw,48px);padding:14px 14px 14px clamp(18px,2.4vw,28px);border:1px solid rgba(208,86,106,.4);border-radius:999px;background:linear-gradient(90deg,rgba(140,43,58,.22),rgba(140,43,58,.04));transition:opacity .8s,transform 1.1s cubic-bezier(.16,1,.3,1)}.pbar.wait{opacity:0;transform:translateX(56px)}.pbar p{margin:0;max-width:104ch;font-size:.9rem;text-wrap:pretty;line-height:1.5;color:var(--mute)}.pbar b{font-weight:500;color:var(--ink)}.pbar .btn{flex:none}@media (max-width:760px){.pbar{flex-direction:column;align-items:stretch;border-radius:20px;padding:18px}.pbar .btn{justify-content:center}}.pnote-legal{margin-top:10px;padding-left:clamp(18px,2.4vw,28px);font-size:.72rem;color:var(--mute);opacity:.75}.ring::before{background:var(--bg) center/cover}.svc{margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:4fr 5fr 2.4fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row h3{font:500 1.05rem/1.3 var(--display);letter-spacing:-.01em}
+.row p{color:var(--mute);font-size:.95rem}
+.price{text-align:right;font-size:.95rem;white-space:nowrap}.price.pg{display:flex;flex-direction:column;align-items:flex-end;gap:8px;white-space:normal}.price .pl{display:block;width:100%;max-width:230px;padding:11px 16px 12px;border:1px solid rgba(208,86,106,.4);border-radius:14px;background:linear-gradient(135deg,rgba(140,43,58,.24),rgba(140,43,58,.04));text-align:left}.price .pl small{margin-right:6px;font-size:.78rem;color:var(--mute)}.price .pl b{font:500 1.12rem/1.25 var(--display);letter-spacing:-.01em;color:var(--ink);white-space:nowrap}.price em{display:block;font-style:normal;font-size:.78rem;line-height:1.35;color:var(--mute);margin-top:4px}.price.ask{color:var(--marsala-hi);text-decoration:none;transition:color .2s}.price.ask:hover{color:var(--ink)}
+.price[data-price=""]{color:var(--faint)}
+.trust{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:26px;font-size:.84rem;color:var(--mute)}
+.trust span::before{content:"";display:inline-block;width:5px;height:5px;margin:0 8px 2px 0;border-radius:50%;background:var(--marsala-hi)}
+.mid{margin-top:clamp(32px,4vw,48px);align-items:center;gap:18px}
+.mid p{color:var(--mute);font-size:.95rem}
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:clamp(28px,4vw,44px) 0 0;padding:0;list-style:none;counter-reset:n}
+.next li{text-wrap:pretty;counter-increment:n;padding:18px 20px;border:1px solid var(--line);color:var(--mute);font-size:.93rem}
+.next li::before{content:"0" counter(n);display:block;margin-bottom:8px;font:500 .8rem var(--display);color:var(--marsala-hi)}
+@media (max-width:760px){.next{grid-template-columns:1fr}}
+.svc-g{padding:34px 0 10px;border-bottom:1px solid var(--line);font:500 .78rem var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--marsala-hi)}
+.about{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,72px);align-items:start}
+.about .lead+.lead{margin-top:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.facts b{display:block;font:500 clamp(1.8rem,3.4vw,2.6rem) var(--display);letter-spacing:-.02em}
+.facts .me{background:linear-gradient(160deg,rgba(140,43,58,.75),rgba(58,13,21,.75));border-color:rgba(208,86,106,.5)}
+html,body{overflow-x:clip}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+
+/* ---------- кейсы ---------- */
+.cases{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,2vw,28px);margin-top:clamp(28px,4vw,48px)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tabs button{height:40px;padding:0 16px;background:none;border:1px solid var(--line);color:var(--mute);font:500 .88rem var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tabs button:hover{color:var(--ink);border-color:var(--ink)}
+.tabs.sub{margin-top:10px}
+.tabs.sub button{height:34px;font-size:.82rem}
+.tabs button[aria-pressed="true"]{background:var(--marsala);border-color:var(--marsala-hi);color:var(--ink)}
+.case{grid-column:span 6}
+.case[hidden]{display:none}
+.cases:not(.filtered) .case:nth-child(4n+1),.cases:not(.filtered) .case:nth-child(4n){grid-column:span 7}
+.cases:not(.filtered) .case:nth-child(4n+2),.cases:not(.filtered) .case:nth-child(4n+3){grid-column:span 5}
+.slot{position:relative;aspect-ratio:16/10;background:#0e0b0c;border:1px solid var(--line);overflow:hidden}
+.slot img{width:100%;height:100%;object-fit:cover}
+.ph{display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:20px;font-size:.82rem;color:var(--faint);background:radial-gradient(circle at 70% 30%,rgba(140,43,58,.3),transparent 60%)}
+.slot.empty img{display:none}
+.slot.empty .ph{display:flex}
+.case .tag{display:block;margin-top:14px;color:var(--marsala-hi)}
+.case h3{margin-top:4px;font:500 1.05rem var(--display)}
+.case p{margin-top:6px;color:var(--mute);font-size:.93rem;max-width:52ch}
+
+/* ---------- сравнение ---------- */
+.vs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(28px,4vw,48px)}
+.vs .card b{display:block;margin:14px 0 8px;font:500 1.25rem var(--display);letter-spacing:-.01em}
+.vs .me{background:linear-gradient(160deg,rgba(140,43,58,.75),rgba(58,13,21,.75));border-color:rgba(208,86,106,.5)}
+.vs .me p{color:rgba(244,240,238,.86)}
+.note{margin-top:16px;font-size:.8rem;color:var(--faint)}
+
+/* ---------- вопросы ---------- */
+.faq{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px)}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;position:relative;font:500 1.02rem var(--body)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font:300 1.5rem var(--display);color:var(--marsala-hi);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 40px 22px 0;color:var(--mute);max-width:60ch}
+
+/* ---------- финал ---------- */
+.final{text-align:left;padding-bottom:clamp(48px,7vw,96px)}
+.final h2{font-size:clamp(1.9rem,5.2vw,4.4rem);max-width:18ch}.final h2 .hi{white-space:nowrap}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:clamp(56px,8vw,112px);padding-top:18px;border-top:1px solid var(--line);font-size:.88rem;color:var(--mute)}
+.foot a{text-decoration:none;margin-right:22px}
+.foot a:hover{color:var(--ink)}
+
+/* ---------- телефон ---------- */
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero{display:block;padding-top:68px}
+  .stage{position:relative;inset:auto;height:min(27dvh,240px);margin:0 calc(var(--gut) * -1) 28px}
+  .stage::before{left:10%;top:0;width:80vw;height:80vw}
+  .orb{left:50%;top:16%;width:54vw;margin-left:-27vw}
+  .hero-img{left:50%;top:0;width:84vw;margin-left:-42vw}
+  .orb3d{left:50%;top:-6%;width:min(104vw,440px);translate:-50% 0}
+  .frame{font-size:.68rem;padding:6px 7px;white-space:nowrap}
+  .f1{left:5%;top:10%;width:25%;height:30%}
+  .f2{left:31%;top:10%;width:33%;height:42%}
+  .f3{left:63%;top:44%;width:34%;height:30%}
+  .f4{left:5%;top:50%;width:31%;height:32%}
+  .f5{left:38%;top:58%;width:23%;height:28%}
+  .f6{left:66%;top:6%;width:31%;height:30%}
+  .hero h1{font-size:2rem}
+  .hero p{font-size:1rem;margin-top:16px;max-width:none}
+  .hero-copy .tag{margin-bottom:14px}
+  .cta-row{margin-top:24px}
+  .pain,.faq{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .step,.step+.step{padding:20px 16px 24px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .row{grid-template-columns:1fr;gap:6px}
+  .price{text-align:left}
+  .price.pg{flex-direction:row;flex-wrap:wrap;margin-top:8px}   .price .pl{width:auto;max-width:none;flex:0 1 auto}   .price .pl:not(:only-child){flex:1 1 0;min-width:140px}
+  .case:nth-child(n){grid-column:span 12}
+  .vs{grid-template-columns:1fr 1fr}
+}
+@media (min-width:600px) and (max-width:900px){.hero h1{font-size:2.7rem}.hero p{max-width:46ch}}
+@media (max-width:560px){
+  .cards,.steps,.vs{grid-template-columns:1fr}
+  .rail .tag{display:none}
+  .btn{width:100%}
+  .nav .btn{width:auto}
+}
+
+/* ---------- награды ---------- */
+.awards{margin-top:clamp(48px,7vw,96px);display:grid;grid-template-columns:7fr 5fr;gap:12px;align-items:start}
+.aw-top{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.aw-top h3{font:500 clamp(1.3rem,2.4vw,1.9rem)/1.1 var(--display);letter-spacing:-.01em}
+.aw{display:flex;flex-direction:column;background:var(--glass);border:1px solid rgba(255,255,255,.09)}
+.aw-main{background:linear-gradient(160deg,rgba(140,43,58,.6),rgba(58,13,21,.6));border-color:rgba(208,86,106,.5)}
+.aw-img{aspect-ratio:16/10;overflow:hidden;background:#0e0b0c}
+.aw-img img{width:100%;height:100%;object-fit:cover}
+.aw-t{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px 22px 26px}
+.aw-place{font:500 .78rem var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--marsala-hi)}
+.aw-main .aw-place{color:var(--ink)}
+.aw-t h4{margin:0;font:500 clamp(1.25rem,2.2vw,1.7rem)/1.15 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.aw-t p{color:var(--mute);font-size:.95rem;max-width:58ch}
+.aw-main .aw-t p{color:rgba(244,240,238,.86)}
+.aw-t .aw-org{font-size:.82rem}
+.aw-n{display:flex;align-items:baseline;gap:10px}
+.aw-n b{font:500 clamp(1.8rem,3.4vw,2.6rem) var(--display);letter-spacing:-.02em}
+.aw-n span{color:rgba(244,240,238,.86);font-size:.9rem}
+.aw-go{height:46px;margin-top:4px;cursor:pointer}
+@media (max-width:860px){.awards{grid-template-columns:1fr}.aw .btn{width:auto}}
+.more-btn{display:none}@media (max-width:600px){#about .about:not(.open) .lead~.lead{display:none}.more-btn{display:inline-flex;margin:6px 0 18px;padding:0;border:0;background:none;color:var(--marsala-hi);font:500 .95rem var(--body);cursor:pointer}#about .about.open .more-btn{display:none}}
+</style>
+
+<style id="v77">
+/* обложки разделов: чёрный + марсала, живой текст, веер работ */
+.secs .sec{display:grid;grid-template-columns:.9fr 1.1fr;min-height:clamp(320px,30vw,420px);border:1px solid var(--line);
+  background:radial-gradient(70% 90% at var(--mx,82%) var(--my,45%),rgba(var(--glow),.5),rgba(var(--glow),.12) 45%,transparent 75%),#0b0809;
+  transition:border-color .4s}
+/* свечение по ролям фирстиля: бургунди — AI, олива — дизайн, графит — печать, беж — документы */
+.sec{--glow:140,43,58}
+.sec[data-k="social"],.sec[data-k="market"]{--glow:112,100,52}
+.sec[data-k="print"]{--glow:120,118,122}
+.sec:is([data-k="docs"],[data-k="web"]){--glow:176,160,138}
+.secs .sec:first-child{grid-template-columns:1fr 1fr;min-height:clamp(380px,40vw,560px)}
+.secs .sec:hover{border-color:rgba(208,86,106,.7)}
+.sec-l{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:clamp(24px,3vw,44px)}
+.sec-c{font:300 .85rem/1.3 var(--display);color:var(--marsala-hi);letter-spacing:.01em}
+.sec-h{display:block;font:500 clamp(1.75rem,3vw,2.75rem)/1.02 var(--display);letter-spacing:-.03em;color:var(--ink);text-wrap:balance}
+.sec:first-child .sec-h{font-size:clamp(2.4rem,5.4vw,4.6rem);letter-spacing:-.035em}@media (min-width:761px){.sec:first-child .sec-h{white-space:nowrap}}
+.sec-s{display:block;max-width:34ch;color:var(--mute);font-size:.95rem;line-height:1.5}
+.sec-go{margin-top:auto;display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 20px;border:1px solid rgba(244,240,238,.35);border-radius:999px;font-size:.9rem;transition:background .3s,color .3s,border-color .3s}
+.sec-go i{font-style:normal;transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.sec:hover .sec-go,.sec:focus-visible .sec-go{background:var(--ink);color:#0b0709;border-color:var(--ink)}
+.sec:hover .sec-go i{transform:translateX(4px)}
+.fan{position:relative;display:block;perspective:1200px}
+.secs .sec .fan img{position:absolute;left:54%;top:52%;width:56%;aspect-ratio:3/4;object-fit:cover;object-position:top;border:1px solid rgba(255,255,255,.16);
+  transform:translate(-50%,-50%) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translate(var(--x,0%),var(--y,0%)) rotate(var(--r,0deg));
+  transition:transform 1s cubic-bezier(.16,1,.3,1) calc(var(--i)*60ms);transform-style:preserve-3d}
+.secs .sec:not(:first-child) .fan img{left:60%}
+.secs .sec:first-child .fan img{width:36%}
+.secs .fan img:nth-child(1){z-index:1}.secs .fan img:nth-child(2){z-index:2}.secs .fan img:nth-child(3){z-index:3}.secs .fan img:nth-child(4){z-index:2}
+.secs .sec .fan img:nth-child(1){--x:-58%;--y:8%;--r:-12deg}
+.secs .sec .fan img:nth-child(2){--x:-19%;--y:-2%;--r:-4deg}
+.secs .sec .fan img:nth-child(3){--x:19%;--y:-2%;--r:4deg}
+.secs .sec .fan img:nth-child(4){--x:58%;--y:8%;--r:12deg}
+.secs .sec:is(:hover,.force-hover) .fan img:nth-child(1){--x:-80%;--y:10%;--r:-15deg}
+.secs .sec:is(:hover,.force-hover) .fan img:nth-child(2){--x:-27%;--y:-6%;--r:-5deg}
+.secs .sec:is(:hover,.force-hover) .fan img:nth-child(3){--x:27%;--y:-6%;--r:5deg}
+.secs .sec:is(:hover,.force-hover) .fan img:nth-child(4){--x:80%;--y:10%;--r:15deg}
+.secs .sec:hover .fan img{transition-delay:0s}
+.secs .sec.pre .fan img{--x:0%;--y:0%;--r:0deg}
+@media (max-width:760px){
+  .secs .sec,.secs .sec:first-child{grid-template-columns:1fr;grid-template-rows:230px auto;min-height:0}
+  .fan{order:-1}
+  .secs .sec .fan img,.secs .sec:first-child .fan img{width:36%;left:50%}
+  .sec-go{margin-top:8px}
+}
+@media (prefers-reduced-motion:reduce){.secs .fan img,.sec-go,.sec-go i{transition:none}.secs .sec .fan img{--rx:0deg!important;--ry:0deg!important}}
+
+/* воздух между блоками: было до 128+128 px, читалось как дыры */
+section{padding-block:clamp(56px,7vw,88px)}
+/* подписи без капса, марсала для мелкого текста светлее (контраст 4,5:1) */
+.svc-g,.aw-place{text-transform:none;letter-spacing:0;font-size:.85rem}
+.aw-place{color:#e27286}
+/* карточки наград одной высоты, кнопка внизу */
+.awards{align-items:stretch}
+.aw-t{flex:1}
+.aw-go{margin-top:auto}
+/* поверхности браузера в цветах сайта */
+::selection{background:#8c2b3a;color:#f4f0ee}
+html{scrollbar-color:#3a1a20 #060506}
+</style>
+<style id="v78">
+/* «Презентации и гайды»: горизонтальные слайды сзади, обложки гайдов спереди, пропорции свои */
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img{aspect-ratio:auto;height:auto;width:80%;left:47%;object-fit:fill}
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(n+4){width:34%;z-index:4}
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(5){z-index:5}
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(1){--x:-12%;--y:-64%;--r:-5deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(2){--x:16%;--y:-26%;--r:3deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(3){--x:-4%;--y:22%;--r:-2deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(4){--x:-120%;--y:30%;--r:-7deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(5){--x:84%;--y:36%;--r:6deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]):is(:hover,.force-hover) .fan img:nth-child(1){--x:-16%;--y:-72%;--r:-7deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]):is(:hover,.force-hover) .fan img:nth-child(2){--x:20%;--y:-22%;--r:4deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]):is(:hover,.force-hover) .fan img:nth-child(3){--x:-10%;--y:34%;--r:-3deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]):is(:hover,.force-hover) .fan img:nth-child(4){--x:-140%;--y:26%;--r:-10deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]):is(:hover,.force-hover) .fan img:nth-child(5){--x:96%;--y:32%;--r:9deg}
+.secs .sec:is([data-k="docs"],[data-k="web"]).pre .fan img{--x:0%;--y:0%;--r:0deg}
+@media (max-width:760px){
+  .secs .sec:is([data-k="docs"],[data-k="web"]) .fan img{width:62%;left:50%}
+  .secs .sec:is([data-k="docs"],[data-k="web"]) .fan img:nth-child(n+4){width:23%}
+}
+</style>
+<script type="text/javascript">
+(function(){try{var l=location,S={ig:['instagram','bio'],st:['instagram','stories'],tg:['telegram','channel'],dm:['telegram','dm'],th:['threads','social'],vk:['vk','social'],pin:['pinterest','social'],tt:['tiktok','bio'],yt:['youtube','social'],be:['behance','portfolio'],kp:['otklik','dm']},k=l.pathname.replace(/^\/|\/$/g,'');
+if(S[k])sessionStorage.setItem('ym-url',l.origin+'/?utm_source='+S[k][0]+'&utm_medium='+S[k][1])}catch(e){}})();
+window.__ym=function(){if(window.__ymOn)return;window.__ymOn=1;
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+var u=location.href;try{u=sessionStorage.getItem('ym-url')||u}catch(e){}
+ym(113830141, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true, defer:true});
+ym(113830141, "hit", u, {referer:document.referrer, title:document.title});};
+</script>
+</head>
+<body>
+
+<style id="v79">
+/* ---------- загрузка «видео → кристалл» ---------- */
+.ld{position:fixed;inset:0;z-index:9998;background:#050304;color:var(--ink);cursor:pointer}
+.ld canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ld.hand{background:transparent;pointer-events:none}
+.ld-ui{position:absolute;inset:0;pointer-events:none;transition:opacity .6s}
+.ld.hand .ld-ui{opacity:0}
+.ld-n{position:absolute;left:var(--gut);bottom:84px;font:300 clamp(40px,7vw,96px)/.9 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.ld-n sup{font-size:.3em;vertical-align:top;margin-left:.15em;color:var(--marsala-hi)}
+.ld-k{position:absolute;right:var(--gut);bottom:90px;font:300 11px/1.6 var(--display);color:var(--mute);text-align:right}
+.ld-line{position:absolute;left:var(--gut);right:var(--gut);bottom:72px;height:1px;background:var(--line)}
+.ld-line i{position:absolute;left:0;top:0;bottom:0;width:var(--p,0%);background:linear-gradient(90deg,transparent,var(--marsala-hi));box-shadow:0 0 12px var(--marsala-hi)}
+.ld-s{position:absolute;right:var(--gut);top:26px;font-size:.78rem;color:var(--faint)}
+#vInk{position:absolute;width:2px;height:2px;opacity:0;pointer-events:none}
+
+/* ---------- первый экран «Шёлк и стекло» ---------- */
+.hero{background:#050304}
+.hero-silk{position:absolute;inset:0;z-index:-2;width:100%;height:100%;display:block;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.hero .stage::before{display:none}
+.hero-copy{transition:opacity 1.1s .15s,transform 1.4s .15s cubic-bezier(.16,1,.3,1)}
+html.ld-pre .hero-copy{opacity:0;transform:translateY(18px)}
+.hero h1{font-weight:400;letter-spacing:-.045em;line-height:1}
+.hero-trust{margin-top:26px;font-size:.84rem;line-height:1.6;color:var(--mute)}
+.hero-trust i{font-style:normal;margin:0 .7em;color:var(--marsala-hi)}
+.hero .btn-main{height:54px;color:#fff;background:linear-gradient(180deg,rgba(140,43,58,.55),rgba(58,13,21,.7));border:1px solid rgba(208,86,106,.65);
+  box-shadow:0 0 0 1px rgba(0,0,0,.4),0 0 28px rgba(208,86,106,.45),inset 0 1px 0 rgba(255,255,255,.25),inset 0 -10px 24px rgba(0,0,0,.35)}
+.hero .btn-main:hover{box-shadow:0 0 0 1px rgba(0,0,0,.4),0 0 46px rgba(208,86,106,.7),inset 0 1px 0 rgba(255,255,255,.3)}
+.hero .btn-ghost{height:54px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);
+  backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 -1px 0 rgba(0,0,0,.4)}
+#cCr{position:absolute;left:50%;top:50%;width:min(34vw,520px);height:min(34vw,520px);transform:translate(-50%,-50%);z-index:1;transition:opacity .3s}
+.stage.cr-off #cCr{opacity:0}
+.tile{position:absolute;left:50%;top:50%;z-index:3;display:block;width:clamp(164px,13.5vw,200px);padding:20px 22px 22px;border-radius:18px;text-decoration:none;color:#f1e8e9;will-change:transform;pointer-events:auto;
+  background:linear-gradient(150deg,rgba(255,255,255,.14),rgba(255,255,255,.03));backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%);
+  border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),inset 0 -1px 0 rgba(0,0,0,.3);transition:border-color .4s,box-shadow .4s,background .4s}
+.tile b{display:block;font:400 14px/1.15 var(--display);letter-spacing:-.01em}
+.tile span{display:block;margin-top:8px;font-size:12px;line-height:1.35;color:#cbbfc1}
+.tile i{position:absolute;right:14px;bottom:12px;font-style:normal;font-size:13px;color:var(--marsala-hi);opacity:0;transform:translateX(-4px);transition:.4s}
+.tile:hover,.tile:focus-visible{border-color:rgba(208,86,106,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 0 34px rgba(208,86,106,.35);background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.06))}
+.tile:hover i,.tile:focus-visible i{opacity:1;transform:none}
+@media (min-width:901px){
+  .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:40px}
+  .hero .stage{position:relative;inset:auto;z-index:1;grid-column:2;grid-row:1;height:min(66vh,640px);overflow:visible;pointer-events:auto}
+  .hero-copy{grid-column:1;grid-row:1;max-width:none}
+  .hero h1{font-size:clamp(34px,4.6vw,72px)}
+}
+@media (max-width:900px){
+  .hero .stage{display:block;position:relative;inset:auto;z-index:1;height:min(34dvh,300px);margin:0 calc(var(--gut) * -1) 22px;overflow:hidden;pointer-events:auto}
+  #cCr{width:min(50vw,210px);height:min(50vw,210px)}
+  .tile{width:132px;padding:12px 14px 13px;border-radius:14px}
+  .tile b{font-size:12px}
+  .tile span{margin-top:5px;font-size:10.5px}
+  .tile i{display:none}
+  .tile:nth-of-type(n+5){display:none}
+}
+</style>
+<div class="ld" id="ld" aria-hidden="true" hidden>
+  <canvas id="ldC"></canvas>
+  <div class="ld-ui"><span class="ld-s">клик — пропустить</span><div class="ld-n"><b>0</b><sup>%</sup></div><div class="ld-k">визуал<br>для бизнеса</div><div class="ld-line"><i></i></div></div>
+</div>
+<video id="vInk" muted playsinline preload="none" aria-hidden="true"></video>
+<script>
+// загрузка — один раз за визит (демо по ссылке …#loader — каждый раз); если 3D не стартует за 9 с, просто убираем её
+(function(){
+  const d=document.getElementById('ld'),r=document.documentElement;
+  let on=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(on&&location.hash!=='#loader')try{if(sessionStorage.getItem('ld'))on=false;else sessionStorage.setItem('ld',1)}catch(e){}
+  if(!on)return;
+  d.hidden=false;r.style.overflow='hidden';r.classList.add('ld-pre');
+  try{history.scrollRestoration='manual'}catch(e){}scrollTo(0,0);
+  setTimeout(()=>{if(!window.__ldGo&&d.isConnected){d.remove();r.style.overflow='';r.classList.remove('ld-pre')}},9000);
+})();
+</script>
+<header class="nav">
+  <a class="logo" href="#top">АЛ<span class="hi">Ё</span>НА</a>
+  <ul>
+    <li><a href="#cases">Работы</a></li>
+    <li><a href="#about">Обо мне</a></li>
+    <li><a href="#awards">Награды</a></li>
+    <li><a href="#services">Цены</a></li>
+    <li><a href="#process">Как работаю</a></li>
+    <li><a href="#faq">Вопросы</a></li>
+  </ul>
+  <a class="btn btn-ghost" href="https://t.me/alenaystinova" target="_blank" rel="noopener">Написать в Telegram</a>
+</header>
+
+<main id="top">
+
+<!-- ПЕРВЫЙ ЭКРАН -->
+<section class="hero">
+  <canvas class="hero-silk" aria-hidden="true"></canvas>
+  <div class="stage">
+    <canvas id="cCr" aria-hidden="true"></canvas>
+    <a class="tile" href="#cases" data-go="film"><b>AI-кино</b><span>фильмы, трейлеры, сказки</span><i>→</i></a>
+    <a class="tile" href="#cases" data-go="video"><b>AI-реклама</b><span>ролики с&nbsp;вашим товаром</span><i>→</i></a>
+    <a class="tile" href="#cases" data-go="photo"><b>Фото товара</b><span>на&nbsp;модели и&nbsp;в&nbsp;интерьере, без&nbsp;студии</span><i>→</i></a>
+    <a class="tile" href="#cases" data-go="social"><b>Дизайн соцсетей</b><span>Instagram, ВКонтакте, Telegram</span><i>→</i></a>
+    <a class="tile" href="#cases" data-go="print"><b>Полиграфия</b><span>визитки, буклеты, листовки</span><i>→</i></a>
+    <a class="tile" href="#cases" data-go="cards"><b>Маркетплейсы</b><span>карточки для&nbsp;WB и&nbsp;Ozon</span><i>→</i></a>
+  </div>
+  <div class="hero-copy">
+    <span class="tag">[ дизайнер и ai-креатор ]</span>
+    <h1>Упаковка соцсетей <span class="hi">и&nbsp;реклама для&nbsp;бизнеса</span></h1>
+    <p>Оформлю Instagram и&nbsp;ВКонтакте так, чтобы из&nbsp;профиля писали и&nbsp;записывались. Сделаю фото и&nbsp;ролики с&nbsp;вашим настоящим товаром без&nbsp;студии, моделей и&nbsp;выезда.</p>
+    <div class="cta-row">
+      <a class="btn btn-main" href="https://t.me/alenaystinova" target="_blank" rel="noopener">Узнать цену в Telegram</a>
+      <a class="btn btn-ghost" href="#cases">Смотреть работы</a>
+    </div>
+    <p class="cta-note">Отвечаю сама. Цену и&nbsp;срок называю до&nbsp;старта</p>
+    <div class="hero-trust">3&nbsp;место Первой премии ИИ&#8209;контента<i>·</i>финал&nbsp;MyFilm48<i>·</i>в&nbsp;дизайне с&nbsp;2021</div>
+  </div>
+</section>
+
+<!-- БОЛИ -->
+<section class="glow-r">
+  <div class="wrap">
+    <div class="rail"><span class="tag">[ знакомо? ]</span></div>
+    <div class="pain pain-c">
+      <div>
+        <h2>Лайки есть, <span style="white-space:nowrap">а&nbsp;<span class="sel hi">заявок</span></span> нет?</h2>
+        <p class="lead">Если узнали себя хотя бы в одном пункте, часть клиентов уходит от вас ещё до заявки.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><h3>Из профиля непонятно, что вы продаёте</h3><p>Красивые фото есть, а цен, услуг и кнопки «записаться» человек не находит. Он закрывает профиль и идёт к конкуренту.</p></div>
+        <div class="card"><h3>Съёмка дорогая и долгая</h3><p>Студия, модель, свет, ретушь. Каждый новый пост или баннер требует нового бюджета, а контент нужен уже сейчас.</p></div>
+        <div class="card"><h3>Сделали в нейросети сами, вышло пластиково</h3><p>Кожа как у куклы, товар не похож на настоящий, руки странные. Клиент такое замечает и начинает сомневаться в бренде.</p></div>
+        <div class="card"><h3>Пять подрядчиков, а вы посередине</h3><p>Дизайнер ленты, полиграфист, фотограф, монтажёр. Каждому объясняете задачу заново, а потом сами сводите результат.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПОЧЕМУ СО МНОЙ -->
+<section class="glow-l">
+  <div class="wrap">
+    <div class="rail"><span class="tag">[ решение ]</span></div>
+    <h2>Один подрядчик <span class="hi">вместо пяти</span></h2>
+    <p class="lead">Беру соцсети, рекламу, полиграфию и карточки для маркетплейсов. Задачу ставите один раз, дальше веду её сама до готовых файлов.</p>
+    <div class="vs">
+      <div class="card"><span class="tag">[заявки]</span><b>Профиль, из которого пишут</b><p>С первого экрана понятно, что вы предлагаете, сколько это стоит и куда писать.</p></div>
+      <div class="card"><span class="tag">[ваш товар]</span><b>Без искажений</b><p>Форму, этикетку, цвет и фасон сверяю с оригиналом в каждом кадре.</p></div>
+      <div class="card"><span class="tag">[без студии]</span><b>Дешевле съёмки</b><p>Фото и ролики с вашим товаром без аренды студии, моделей и выезда.</p></div>
+      <div class="card me"><span class="tag">[напрямую]</span><b>Отвечаю сама</b><p>Пишете мне, а не менеджеру. Цену, сроки, круги правок и права на материалы фиксируем в договоре до старта.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- КЕЙСЫ. Картинки: положи файлы с такими именами в папку img, заглушки исчезнут сами -->
+<section id="cases" class="glow-r">
+  <div class="wrap">
+    <div class="rail"><span class="tag">[ работы ]</span></div>
+    <h2>Работы</h2>
+    <p class="lead">Клиники, бьюти-студии, кафе, спортклубы и бренды товаров. Откройте своё направление: внутри все проекты с задачей и результатом.</p>
+    <div class="tabs" id="secTabs" role="group" aria-label="Разделы"></div>
+    <div class="tabs sub" id="subTabs" role="group" aria-label="Подразделы" hidden></div>
+    <!-- Кейсы рисуются из данных case-data ниже (обложки и шаги лежат в img/cases/<кейс>/) -->
+    <div class="cases"></div>
+      <!-- Горы свернём: вернуть, когда будет картинка img/case-gory.jpg
+      <article class="case" data-cat="video">
+        <div class="slot"><img src="img/case-gory.jpg" alt="Рекламный ролик для «Горы свернём»" loading="lazy" onerror="this.parentNode.classList.add('empty')"><div class="ph"><span>Сюда картинку кейса</span><span>img/case-gory.jpg</span></div></div>
+        <span class="tag">[ai-ролик]</span>
+        <h3>Горы свернём</h3>
+        <p>Рекламный AI-ролик для бренда.</p>
+      </article>
+      -->
+    <div class="cta-row mid"><a class="btn btn-main" href="https://t.me/alenaystinova" target="_blank" rel="noopener">Хочу так же для своего бизнеса</a><p>Пришлите ссылку на профиль, сайт или фото товара. Скажу, с чего начать.</p></div>
+  </div>
+</section>
+
+<!-- ОБО МНЕ -->
+<section id="about" class="glow-l">
+  <div class="wrap">
+    <div class="rail"><span class="tag">[ обо мне ]</span></div>
+    <div class="about">
+      <div>
+        <h2>Привет, я <span class="hi">Алёна</span></h2>
+        <p class="lead">Я дизайнер и AI-креатор. С 2021 года делаю визуал для бизнеса: ленты и упаковку соцсетей, полиграфию, презентации и карточки для маркетплейсов. В 2025 году добавила AI-продакшн: рекламные ролики, фотокампании и фильмы без съёмочной площадки. Фильм «Семь Я», который мы сделали командой, занял 3 место на Первой премии ИИ-контента и собрал больше 2 млн просмотров.</p>
+          <button type="button" class="more-btn" aria-expanded="false">Читать дальше</button>
+        <p class="lead">Работала с клиниками, бьюти-студиями, кафе, спортклубами, экспертами и брендами товаров. Прежде чем рисовать, разбираюсь, кто ваш клиент и что он должен понять за три секунды. Поэтому в моих макетах сразу видно, что вы предлагаете и куда нажать.</p>
+        <p class="lead">Работаю удалённо, по договору, как самозанятая. Вы общаетесь напрямую со мной, без менеджеров и пересказов.</p>
+      </div>
+      <div class="facts">
+        <div class="card"><b>2021</b><p>делаю дизайн для бизнеса</p></div>
+        <div class="card"><b data-count="60">60+</b><p>лент Instagram и сообществ ВКонтакте</p></div>
+        <div class="card"><b data-count="100">100+</b><p>работ в портфолио</p></div>
+        <div class="card me"><b>1</b><p>человек ведёт ваш проект целиком</p></div>
+      </div>
+    </div>
+    <div class="awards" id="awards">
+    <div class="aw-top"><h3>Награды и конкурсы</h3><span class="tag">[ ai-кино ]</span></div>
+    <article class="aw aw-main">
+      <div class="aw-img"><img src="media/6628a91f72f2968d3deff7897b709993.jpg" alt="Сертификат за 3 место Первой премии ИИ-контента и статуэтка" loading="lazy"></div>
+      <div class="aw-t">
+        <span class="aw-place">3 место · 2026</span>
+        <h4>Первая премия ИИ-контента</h4>
+        <p>Фильм «Семь Я» о большой семье: 90 секунд без камеры, актёров и съёмочной площадки. Команда из шести человек получила сертификат на 100 000 ₽ на производство контента. Моя роль: промт-дженералист, генерация героев, кадров и видео.</p>
+        <p class="aw-org">Организаторы: Национальный центр «Россия», АНО «Развитие технологий искусственного интеллекта», проект Росмолодёжи «ШУМ».</p>
+        <div class="aw-n"><b>2 млн+</b><span>просмотров фильма</span></div>
+        <button type="button" class="btn btn-main aw-go" data-film="Семь Я">Смотреть фильм</button>
+      </div>
+    </article>
+    <article class="aw">
+      <div class="aw-img"><img src="media/e8d31a5cb87120cd7c55a4c619df712c.jpg" alt="Кадр из AI-мультфильма «ДОМА»" loading="lazy"></div>
+      <div class="aw-t">
+        <span class="aw-place">Финалист · 2026</span>
+        <h4>MyFilm48, VIII сезон</h4>
+        <p>AI-мультфильм «ДОМА»: Москва 2050 года и одинокий Лев Семёнович. 40 секунд, 4K. Фильм вошёл в финал конкурса.</p>
+        <button type="button" class="btn btn-main aw-go" data-film="ДОМА">Смотреть фильм</button>
+      </div>
+    </article>
+  </div>
+</div>
+</section>
+
+<!-- УСЛУГИ -->
+<section id="services" class="glow-r">
+  <div class="wrap">
+    <div class="rail"><span class="tag">[ что можно заказать ]</span></div>
+    <h2>Услуги и цены</h2>
+    <div class="svc">
+      <div class="svc-g">Новый год · до 10 декабря</div>
+      <div class="row"><h3>Новогодний AI-набор для бизнеса</h3><p>5 кадров с вашим товаром, блюдом или салоном в новогодней сцене и обложки для сторис. Без студии и съёмки, в кадре ваш товар, а не похожий. Беру 5 проектов.</p><span class="price pg" data-price="10 000 ₽"><span class="pl"><b>10 000 ₽</b></span></span></div>
+      <div class="svc-g">Дизайн соцсетей</div>
+      <div class="row"><h3>Оформление Instagram</h3><p>Визуал ленты, стиль и дизайн каждого поста под вашу нишу. Новый подписчик за пару секунд понимает, чем вы занимаетесь.</p><span class="price pg" data-price="от 8 000 ₽"><span class="pl"><small>от</small><b>8 000 ₽</b><em>с вашим контентом</em></span><span class="pl"><small>от</small><b>15 000 ₽</b><em>с AI-контентом</em></span></span></div>
+      <div class="row"><h3>Упаковка ВКонтакте</h3><p>Обложка, аватар, меню, виджеты и мобильная версия. Гость сообщества сразу видит услуги, цены и кнопку записи.</p><span class="price pg" data-price="от 6 000 ₽"><span class="pl"><small>от</small><b>6 000 ₽</b><em>с вашим контентом</em></span><span class="pl"><small>от</small><b>10 000 ₽</b><em>с AI-контентом</em></span></span></div>
+      <div class="row"><h3>Карусели</h3><p>Гайды, подборки, прогревы, отзывы. Последний слайд ведёт в директ или на запись.</p><span class="price pg" data-price="от 500 ₽ за слайд"><span class="pl"><small>от</small><b>500 ₽</b><em>за слайд</em></span></span></div>
+      <div class="row"><h3>Сторис</h3><p>Цепочки сторис для прогрева, акций и анонсов в одном стиле с профилем.</p><span class="price pg" data-price="от 400 ₽ за слайд"><span class="pl"><small>от</small><b>400 ₽</b><em>за слайд</em></span></span></div>
+      <div class="row"><h3>Рекламные баннеры</h3><p>Акции и офферы для таргета и соцсетей. Выгода, срок и контакты читаются за секунду.</p><span class="price pg" data-price="от 1 500 ₽"><span class="pl"><small>от</small><b>1 500 ₽</b></span></span></div>
+      <div class="row"><h3>Упаковка Telegram и YouTube</h3><p>Аватар, обложки, закреп и шаблоны в одном стиле с остальными площадками.</p><span class="price pg" data-price="от 4 000 ₽"><span class="pl"><small>от</small><b>4 000 ₽</b></span></span></div>
+      <div class="svc-g">Полиграфия</div>
+      <div class="row"><h3>Листовки, буклеты, афиши</h3><p>Флаеры, буклеты, афиши и баннеры A1. Файлы готовлю по требованиям вашей типографии, переделывать ничего не придётся.</p><span class="price pg" data-price="от 2 000 ₽"><span class="pl"><small>от</small><b>2 000 ₽</b></span></span></div>
+      <div class="row"><h3>Меню и прайсы</h3><p>Позиции и цены читаются с одного взгляда, в фирменном стиле заведения или салона.</p><span class="price pg" data-price="от 1 000 ₽"><span class="pl"><small>от</small><b>1 000 ₽</b></span></span></div>
+      <div class="row"><h3>Сертификаты и купоны</h3><p>Подарочные сертификаты и купоны в стиле бренда, с местом под номер и срок действия.</p><span class="price pg" data-price="от 1 000 ₽"><span class="pl"><small>от</small><b>1 000 ₽</b></span></span></div>
+      <div class="row"><h3>Визитки</h3><p>На лицевой стороне логотип и стиль бренда, на обороте адрес, контакты и QR-код для записи.</p><span class="price pg" data-price="от 1 500 ₽"><span class="pl"><small>от</small><b>1 500 ₽</b></span></span></div>
+      <div class="svc-g">Презентации и гайды</div>
+      <div class="row"><h3>Презентации</h3><p>Вебинары, франшизы, питчи. Собираю структуру и слайды так, чтобы зритель дошёл до заявки.</p><span class="price pg" data-price="от 700 ₽ за слайд"><span class="pl"><small>от</small><b>700 ₽</b><em>за слайд</em></span></span></div>
+      <div class="row"><h3>Гайды и лид-магниты</h3><p>PDF-гайд или чек-лист, который вы отдаёте за подписку или заявку. Оформлю ваш текст в фирменном стиле.</p><span class="price pg" data-price="от 700 ₽ за слайд"><span class="pl"><small>от</small><b>700 ₽</b><em>за слайд</em></span></span></div>
+      <div class="row"><h3>ТЗ на съёмку</h3><p>Концепция, палитра, референсы и шот-лист. Фотограф снимает ровно то, что нужно бренду.</p><span class="price pg" data-price="от 5 000 ₽"><span class="pl"><small>от</small><b>5 000 ₽</b></span></span></div>
+      <div class="svc-g">AI-продакшн</div>
+      <div class="row"><h3>AI-фотосессия товара</h3><p>Ваш продукт на модели или в сцене. Имиджевые кадры без студии, моделей и выезда, форма и этикетка сверены с оригиналом.</p><span class="price pg" data-price="от 1 000 ₽ за фото"><span class="pl"><small>от</small><b>1 000 ₽</b><em>за фото</em></span></span></div>
+      <div class="row"><h3>AI-ролик до 15 секунд</h3><p>Короткий ролик для таргета, сторис и рилс: цепляет с первой секунды и показывает товар.</p><span class="price pg" data-price="от 5 000 ₽"><span class="pl"><small>от</small><b>5 000 ₽</b></span></span></div>
+      <div class="row"><h3>Рекламный ролик 30–60 секунд</h3><p>Под ключ: от идеи и сценария до готового ролика с героем, озвучкой и музыкой. Для запуска продукта или рекламной кампании.</p><span class="price pg" data-price="от 10 000 ₽"><span class="pl"><small>от</small><b>10 000 ₽</b></span></span></div>
+      <div class="row"><h3>AI-мультфильм</h3><p>Сказка, история бренда или мультик для детской аудитории: герои, сцены, озвучка и музыка.</p><span class="price pg" data-price="от 10 000 ₽"><span class="pl"><small>от</small><b>10 000 ₽</b></span></span></div>
+      <div class="svc-g">Маркетплейсы</div>
+      <div class="row"><h3>Карточки для Wildberries и Ozon</h3><p>Инфографика серией, товар на каждом слайде главный.</p><span class="price pg" data-price="от 700 ₽ за слайд"><span class="pl"><small>от</small><b>700 ₽</b><em>за слайд · инфографика с вашим контентом</em></span><span class="pl"><small>от</small><b>1 500 ₽</b><em>за слайд · инфографика и AI-фото товара</em></span></span></div>
+      <div class="svc-g">Сайты и лендинги</div>
+      <div class="row"><h3>Лендинг</h3><p>Одна страница под услугу или запуск: структура, тексты, дизайн, версия для телефона, заявки в Telegram.</p><span class="price pg" data-price="от 15 000 ₽"><span class="pl"><small>от</small><b>15 000 ₽</b></span></span></div>
+      <div class="row"><h3>Сайт с портфолио</h3><p>Несколько разделов: кейсы, цены, вопросы, документы и cookie, домен и Метрика. Как этот сайт.</p><span class="price pg" data-price="от 30 000 ₽"><span class="pl"><small>от</small><b>30 000 ₽</b></span></span></div>
+    </div>
+    <div class="pbar"><p><b>Всё рассчитываю индивидуально:</b> итог зависит от объёма, сроков и деталей задачи. Комплект из нескольких услуг выйдет выгоднее. Точную сумму назову после короткого брифа, до начала работы.</p><a class="btn btn-main" href="https://t.me/alenaystinova" target="_blank" rel="noopener">Узнать цену своей задачи</a></div><p class="pnote-legal">Информация на сайте не является публичной офертой.</p>
+  </div>
+</section>
+
+<!-- ПРОЦЕСС -->
+<section id="process">
+  <div class="wrap">
+    <div class="rail"><span class="tag">[ как я работаю ]</span></div>
+    <h2>Четыре шага <span class="hi">до готовых файлов</span></h2>
+    <p class="lead">Порядок одинаковый для поста, буклета и ролика. На каждом шаге вы знаете, что происходит и что будет дальше.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-head"><h3>Бриф</h3><span class="num">01</span></div>
+        <p>Анкета на 10 минут или короткий созвон: что продаёте, кому и к какому сроку. Цену и срок называю до старта.</p>
+      </div>
+      <div class="step">
+        <div class="step-head"><h3>Концепция</h3><span class="num">02</span></div>
+        <p>Предлагаю стиль: палитру, шрифты, референсы. Сначала согласуем направление, потом я делаю макеты. Так правок меньше.</p>
+      </div>
+      <div class="step">
+        <div class="step-head"><h3>Дизайн</h3><span class="num">03</span></div>
+        <p>Делаю макеты, кадры или ролик. В AI-съёмке сверяю ваш продукт с оригиналом в каждом кадре.</p>
+      </div>
+      <div class="step">
+        <div class="step-head"><h3>Сдача</h3><span class="num">04</span></div>
+        <p>Вношу правки в оговорённых кругах. Отдаю файлы под площадку или с вылетами для типографии.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ВОПРОСЫ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="rail"><span class="tag">[ частые вопросы ]</span></div>
+    <div class="faq">
+      <h2>То, что обычно спрашивают <span class="hi">до старта</span></h2>
+      <div>
+        <details open>
+          <summary>Сколько стоит?</summary>
+          <p>Стартовые цены есть в разделе «Услуги»: оформление Instagram от 8 000 ₽, карточки для маркетплейсов от 700 ₽ за слайд. Точную сумму считаю после брифа на 10 минут. Напишите задачу в Telegram, и я назову стоимость и срок до старта.</p>
+        </details>
+        <details>
+          <summary>Можно заказать что-то одно?</summary>
+          <p>Да. Можно начать с одной задачи: ленты, баннера или визиток. Остальное потом добавим в том же стиле.</p>
+        </details>
+        <details>
+          <summary>Какие сроки?</summary>
+          <p>Срок фиксируем до начала работы и прописываем в договоре. Если нужно к конкретной дате, скажите сразу, и я спланирую этапы под неё.</p>
+        </details>
+        <details>
+          <summary>Сколько будет правок?</summary>
+          <p>Количество кругов правок закрепляем до старта. Чтобы их было мало, сначала согласуем стиль и направление, а потом я делаю макеты.</p>
+        </details>
+        <details>
+          <summary>Что если результат не понравится?</summary>
+          <p>Чтобы этого не случилось, начинаем с концепции: вы видите стиль до того, как я сделаю макеты, и на этом этапе проще всего поменять курс. Дальше вношу правки в оговорённых кругах.</p>
+        </details>
+        <details>
+          <summary>Есть договор? Как оплачивать?</summary>
+          <p>Да. Я самозанятая: работаю по договору и выдаю чек. Условия оплаты и использования материалов фиксируем письменно до старта.</p>
+        </details>
+        <details>
+          <summary>Можно посмотреть, как это будет выглядеть на моём товаре?</summary>
+          <p>Можно. Пришлите в Telegram фото товара и пару слов о задаче. В разговоре обсудим, какой нужен результат, и подберём направление и стилистику. Если хотите увидеть картинку до старта, сделаю черновой вариант. Он сырой: свет, детали и ретушь ещё не доведены. Но по нему уже видно, как примерно будет смотреться ваш товар, что стоит поправить и куда двигаться дальше. Черновик платный, формат и стоимость решаем индивидуально.</p>
+        </details>
+        <details>
+          <summary>Вы работаете с другими городами?</summary>
+          <p>Да, работаю удалённо с любым городом. Полиграфию готовлю под вашу типографию: с вылетами, в нужном цвете и формате.</p>
+        </details>
+        <details>
+          <summary>Будет видно, что это нейросеть?</summary>
+          <p>Дёшево выглядит шаблон, а не нейросеть. Я начинаю с идеи и света, отбираю кадры вручную и довожу их до реалистичного вида: убираю пластиковую кожу, поплывшие детали, странные руки. Форму, этикетку и цвет продукта сверяю с оригиналом.</p>
+        </details>
+        <details>
+          <summary>Почему не сделать самому в нейросети?</summary>
+          <p>Нейросеть есть у всех, поэтому сгенерировать картинку может каждый. Вы платите за то, что сложно сделать самому: идею, свет, товар без искажений и серию в одном стиле. Я перебираю десятки вариантов, правлю детали и довожу кадр до реалистичного вида.</p>
+        </details>
+        <details>
+          <summary>Что нужно от меня для старта?</summary>
+          <p>Пара слов о бизнесе и задаче, логотип и фирменные цвета, если они есть, и примеры того, что вам нравится. Для AI-съёмки нужны фото продукта.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ФИНАЛ -->
+<section class="final glow-r">
+  <div class="wrap">
+    <h2>Напишите — и решим вашу задачу.<br>Цену и срок <span class="hi">назову до старта</span></h2>
+    <div class="cta-row">
+      <a class="btn btn-main" href="https://t.me/alenaystinova" target="_blank" rel="noopener">Написать в Telegram</a>
+    </div>
+    <ol class="next"><li>Вы пишете задачу: пост, буклет, ролик или всё сразу.</li><li>Я задаю несколько вопросов о бизнесе, сроках и площадках.</li><li>Называю цену и срок. Решаете вы, без обязательств.</li></ol>
+  </div>
+</section>
+
+</main>
+<footer class="rf" id="contacts">
+  <div class="rf-box" id="rfBox">
+    <div class="rf-top"><span class="tag">[ на связи ]</span><h2>Выберите, где <span class="hi">удобно</span> писать</h2></div>
+    <ul class="rf-fb"><li><a class="rp s" href="https://t.me/alenaystinova" target="_blank" rel="noopener">Telegram</a></li><li><a class="rp s" href="https://instagram.com/alenaystinova.ai" target="_blank" rel="noopener">Instagram</a></li><li><a class="rp s" href="https://vk.ru/design.visual" target="_blank" rel="noopener">ВКонтакте</a></li><li><a class="rp s" href="https://www.behance.net/f0a87d9b" target="_blank" rel="noopener">Behance</a></li></ul>
+  </div>
+  <div class="rf-b"><span>© 2026 Алёна, дизайнер и AI-креатор</span><span>Самозанятая Устинова Алена Андреевна</span><a href="privacy.html">Политика конфиденциальности</a><a href="consent.html">Согласие на обработку данных</a><a href="#top">Наверх ↑</a></div>
+  <p class="rf-n">Instagram принадлежит компании Meta, деятельность которой запрещена в России как экстремистская.</p>
+</footer>
+<style>
+/* ---------- курсор ---------- */
+html.cur-on,html.cur-on *{cursor:none!important}
+.cur,.cur-d{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;opacity:0;transition:opacity .3s}
+.cur.on,.cur-d.on{opacity:1}
+.cur-r{position:absolute;left:-20px;top:-20px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(244,240,238,.5);transition:transform .45s cubic-bezier(.16,1,.3,1),background-color .3s,border-color .3s}
+.cur-t{position:absolute;left:0;top:0;transform:translate(-50%,-50%);font:500 .6rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#fff;opacity:0;transition:opacity .2s;white-space:nowrap}
+.cur-d{width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--marsala-hi)}
+.cur.link .cur-r{transform:scale(1.45);border-color:var(--marsala-hi)}
+.cur.view .cur-r{transform:scale(2.3);background:var(--marsala);border-color:var(--marsala)}
+.cur.view .cur-t{opacity:1}
+.cur.down .cur-r{transform:scale(.8)}
+.cur.view.down .cur-r{transform:scale(2)}
+/* ---------- подвал: падающие таблетки ---------- */
+.rf{position:relative;padding:clamp(40px,6vw,72px) var(--gut) 20px;background:var(--bg)}
+.rf-box{position:relative;height:clamp(300px,34vw,400px);overflow:hidden;border:1px solid var(--line);background:radial-gradient(120% 90% at 85% 0%,var(--marsala-deep),var(--bg) 68%)}
+.rf-top{position:absolute;left:clamp(20px,3vw,40px);top:clamp(20px,3vw,34px);z-index:2;display:grid;gap:8px;pointer-events:none}
+.rf-top h2{margin:0;font:400 clamp(1.25rem,2.5vw,1.9rem)/1.12 var(--display);max-width:22ch}
+.rf-fb{position:absolute;left:0;right:0;top:56%;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;list-style:none;margin:0;padding:0 16px;transform:translateY(-50%)}
+.rf-fb .rp{position:static}
+.rf-box.live .rf-fb{display:none}
+.rp{position:absolute;left:0;top:0;display:inline-flex;align-items:center;gap:8px;height:var(--ph,48px);padding:0 22px;border-radius:999px;border:1px solid rgba(244,240,238,.4);background:var(--bg);color:var(--ink);font:400 clamp(.82rem,1.5vw,1.05rem) var(--display);white-space:nowrap;text-decoration:none;user-select:none;will-change:transform}
+span.rp{cursor:grab}
+span.rp:active{cursor:grabbing}
+.rp.w{background:var(--ink);color:#0b0709;border-color:var(--ink)}
+.rp.s{background:var(--marsala);border-color:var(--marsala-hi);transition:background .25s}
+.rp.s::after{content:"↗";font-family:var(--body)}
+.rp.s:hover,.rp.s:focus-visible{background:var(--marsala-hi)}
+.rf-b{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:18px;font-size:.85rem;color:var(--mute)}
+.rf-b a{color:var(--mute);text-decoration:none}
+.rf-b a:hover{color:var(--ink)}
+.ck{position:fixed;right:var(--gut);bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9000;max-width:400px;padding:18px 18px 16px 20px;border:1px solid var(--line);border-radius:20px;background:rgba(12,9,11,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:0;transform:translateY(16px);transition:opacity .4s,transform .6s cubic-bezier(.16,1,.3,1)}.ck.on{opacity:1;transform:none}.ck p{margin:0 0 14px;font-size:.82rem;line-height:1.5;color:var(--mute);text-wrap:pretty}.ck a{color:var(--ink)}.ck-b{display:flex;gap:8px}.ck .btn{height:40px;padding:0 22px;font-size:.85rem;cursor:pointer;font-family:var(--body)}.ck .btn-main{border:0}.ck .btn-ghost{background:none}.ck .ck-s{display:none}@media (max-width:600px){.ck{left:16px;right:16px;max-width:none;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:16px}.ck .ck-l{display:none}.ck .ck-s{display:block;flex:1;margin:0;font-size:.78rem;line-height:1.35}.ck .btn{height:36px;padding:0 16px;font-size:.8rem}}
+
+.rf-n{margin:12px 0 0;font-size:.75rem;color:var(--faint)}
+.rp.s{z-index:3}
+@media (max-width:600px){.rf-box{height:460px}}
+@media (prefers-reduced-motion:reduce){.ld{display:none}.rf-l a::before{transition:none}}
+</style>
+<script src="js/three.min.js"></script>
+<script>
+// v79: шёлк фоном, кристалл с краской из ролика Seedance, плашки на орбите; загрузка «видео → кристалл» передаёт камень первому экрану
+(function(){
+  const LD=document.getElementById('ld'),LDON=!!(LD&&LD.isConnected&&!LD.hidden),root=document.documentElement;
+  function ldOff(){if(LD.isConnected)LD.remove();root.style.overflow='';root.classList.remove('ld-pre')}
+  if(!window.THREE){if(LDON)ldOff();return}
+  window.__ldGo=1;
+  const hero=document.querySelector('.hero'),st=hero.querySelector('.stage'),vid=document.getElementById('vInk');
+  const desk=matchMedia('(min-width: 901px)').matches,LOOP=4.1;
+  // ролик: 0–4 с краска летит и взрывается, дальше 4,1–14,1 с облако клубится туда-обратно — его и крутим, чтобы в камне всегда была краска
+  {
+    vid.src=desk?'img/loader/ink.mp4?v=107':'img/loader/ink-v.mp4?v=107';   // компьютер 16:9 (краска слева и справа), телефон 9:16 (сверху и снизу)
+    vid.preload='auto';vid.load();
+    if(!LDON)vid.addEventListener('loadedmetadata',()=>{vid.currentTime=LOOP},{once:true});
+    const p=vid.play();p&&p.catch(()=>{});
+    vid.addEventListener('ended',()=>{vid.currentTime=LOOP;vid.play().catch(()=>{})});
+    setInterval(()=>{if(!vid.paused&&vid.duration&&vid.currentTime>vid.duration-.08)vid.currentTime=LOOP},30);
+  }
+  function vtex(){const x=new THREE.VideoTexture(vid);x.minFilter=x.magFilter=THREE.LinearFilter;x.generateMipmaps=false;
+    vid.addEventListener('seeked',()=>x.needsUpdate=true);vid.addEventListener('loadeddata',()=>x.needsUpdate=true);return x}
+  const NOISE=`
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+`;
+  const VID=NOISE+`
+  uniform vec2 uR;uniform float uT,uSoft;uniform sampler2D uV;
+  // видео «cover» по экрану: p — в высотах экрана от центра
+  vec3 vid(vec2 p){float a=uR.x/uR.y,va=`+(desk?'1.7778':'.5625')+`,s=max(a/va,1.);vec2 uv=vec2(p.x/(s*va),p.y/s)+.5;
+    float sw=.004+.2*uSoft;                                            // края кадра тают, когда облако закручивается
+    float in1=smoothstep(0.,sw,uv.x)*smoothstep(1.,1.-sw,uv.x)*smoothstep(0.,sw,uv.y)*smoothstep(1.,1.-sw,uv.y);
+    in1*=mix(1.,smoothstep(.62,.18,length((uv-.5)*vec2(1.,.75))),uSoft);
+    vec3 c=texture2D(uV,clamp(uv,0.,1.)).rgb*in1;
+    c=max(c-.025,0.)*1.04;                                            // чёрный — в ноль
+    return c;}`;
+  let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+
+  // ---------- шёлк: тёмная ткань, по складкам бежит свет марсалы
+  const drawSilk=(function(){
+    const cv=hero.querySelector('.hero-silk'),gl=cv.getContext('webgl',{antialias:false});if(!gl)return()=>{};
+    const frag=`precision highp float;uniform vec2 uR;uniform float uT;uniform vec2 uM;`+NOISE+`
+float H(vec2 p,float t){
+  float c=cos(.62),si=sin(.62);vec2 q=mat2(c,-si,si,c)*p;
+  float v=sin(q.x*1.5+sin(q.y*.85+t*.32)*1.9+sin(q.y*.33-t*.18)*2.6)*.75;
+  v+=sin(q.x*.6-q.y*.35+t*.14)*.55;
+  v+=sin(q.x*3.1+sin(q.y*1.4-t*.25)*1.2)*.08;
+  return v;
+}
+void main(){
+  vec2 p=(gl_FragCoord.xy-.5*uR)/uR.y*2.2;p+=(uM-.5)*vec2(.3,-.2);
+  float t=uT;
+  float e=.01,a=H(p,t),bx=H(p+vec2(e,0),t),by=H(p+vec2(0,e),t);
+  vec3 n=normalize(vec3((a-bx)/e,(a-by)/e,.9));
+  vec3 L=normalize(vec3(-.4,.55,.75)),V=vec3(0,0,1);
+  float dif=max(dot(n,L),0.),sp=pow(max(dot(reflect(-L,n),V),0.),18.),rim=pow(1.-n.z,1.4);
+  vec3 c=vec3(.02,.006,.01);
+  c+=vec3(.36,.08,.13)*pow(dif,4.)*1.5;
+  c+=vec3(.86,.36,.42)*sp*1.2;
+  c+=vec3(.95,.72,.7)*pow(sp,4.)*.6;
+  c+=vec3(.25,.05,.09)*rim*.8;
+  float sweep=exp(-pow((p.x+p.y*.35)-mix(-6.,6.,fract(t*.11)),2.)*.35);
+  c+=vec3(.9,.42,.48)*sp*sweep*1.4;
+  float vig=smoothstep(2.6,.4,length(p*vec2(.6,1.)));
+  c*=mix(.35,1.,vig);
+  c*=.55;
+  c+=(h(gl_FragCoord.xy+t)-.5)*.02;
+  gl_FragColor=vec4(c,1.);
+}`;
+    const sh=(t,src)=>{const x=gl.createShader(t);gl.shaderSource(x,src);gl.compileShader(x);return x};
+    const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,frag));gl.linkProgram(pr);gl.useProgram(pr);
+    const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+    const l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+    const uR=gl.getUniformLocation(pr,'uR'),uT=gl.getUniformLocation(pr,'uT'),uM=gl.getUniformLocation(pr,'uM');
+    return t=>{const d=Math.min(devicePixelRatio,1.5),w=cv.clientWidth*d|0,hh=cv.clientHeight*d|0;if(!w)return;if(cv.width!==w||cv.height!==hh){cv.width=w;cv.height=hh}
+      gl.viewport(0,0,w,hh);gl.uniform2f(uR,w,hh);gl.uniform1f(uT,t);gl.uniform2f(uM,mx+.5,my+.5);gl.drawArrays(gl.TRIANGLES,0,3)};
+  })();
+
+  // ---------- кристалл первого экрана и плашки направлений вокруг
+  let crT0=performance.now();
+  const drawCr=(function(){
+    const cv=document.getElementById('cCr');let R;
+    try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return null}
+    R.setClearColor(0,0);
+    const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(36,1,.1,50);C.position.z=5.4;
+    const geo=new THREE.IcosahedronGeometry(1.15,1),grp=new THREE.Group();S.add(grp);
+    const m=new THREE.ShaderMaterial({extensions:{derivatives:true},uniforms:{uT:{value:0},uSoft:{value:.3},uR:{value:new THREE.Vector2(1,1)},uV:{value:vtex()}},
+      vertexShader:'varying vec3 vV;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vV=mv.xyz;gl_Position=projectionMatrix*mv;}',
+      fragmentShader:'precision highp float;varying vec3 vV;'+VID+`
+      void main(){vec3 n=normalize(cross(dFdx(vV),dFdy(vV))),v=normalize(-vV),l=normalize(vec3(-.55,.8,.65));
+        float rad=1.15/(5.4*tan(.31416))*.5*uR.y;vec2 u=(gl_FragCoord.xy-.5*uR)/rad;vec3 k=vid(u*.43+n.xy*.3)*1.3;
+        float d=max(dot(n,l),0.),s=pow(max(dot(reflect(-l,n),v),0.),48.),f=pow(1.-max(dot(n,v),0.),2.2);
+        vec3 c=k*(.55+.6*d)+mix(vec3(.05,.01,.02),vec3(.3,.08,.12),d)*.6+f*vec3(.86,.38,.46)*.9+s*vec3(1.,.9,.9);
+        gl_FragColor=vec4(c,1.);}`});
+    grp.add(new THREE.Mesh(geo,m));
+    grp.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:0xe07a8a,transparent:true,opacity:.45})));
+    // плашки на двух наклонных орбитах: проходят перед камнем и за ним; под мышкой орбита замирает
+    const tiles=[...st.querySelectorAll('.tile')].filter(el=>el.offsetParent),Y=desk?[-.27,.25,-.27,.25,-.27,.25]:[-.23,.23,-.23,.23],RX=desk?.38:.3;let ph=0,sp=1,last=0;
+    tiles.forEach(el=>{el.onpointerenter=()=>st.dataset.hold=1;el.onpointerleave=()=>delete st.dataset.hold;
+      el.onfocus=()=>st.dataset.hold=1;el.onblur=()=>delete st.dataset.hold});
+    // переход к работам без смены адреса: иначе «Назад» (v78) ловит popstate от #cases и сбрасывает раздел на «все»
+    tiles.forEach(el=>el.addEventListener('click',e=>{e.preventDefault();document.getElementById('cases').scrollIntoView({behavior:'smooth'})}));
+    // мышь крутит кольцо: ведёшь вправо — плашки едут за ней, нужную можно подвести вперёд и навести
+    let tOff=0,pOff=0,px=null,inSt=false;
+    st.onpointerenter=e=>{inSt=true;px=e.clientX};st.onpointerleave=()=>{inSt=false;px=null};
+    st.onpointermove=e=>{if(px!==null&&!st.dataset.hold)tOff-=(e.clientX-px)/st.clientWidth*Math.PI*1.6;px=e.clientX};
+    function orbit(t){const W=st.clientWidth,H=st.clientHeight;if(!W)return;const dt=Math.min(Math.max(t-last,0),.1);last=t;
+      sp+=((st.dataset.hold||inSt?0:1)-sp)*.08;ph+=dt*.16*sp;pOff+=(tOff-pOff)*.1;
+      tiles.forEach((el,i)=>{const a=ph+pOff+(desk?(i>>1)*Math.PI*2/3+(i&1)*Math.PI/3:i*Math.PI/2),z=Math.sin(a),x=Math.cos(a)*W*RX,y=Y[i]*H+z*H*.07+Math.sin(t*.7+i)*6;
+        const k=.78+.22*(z+1)/2;el.style.zIndex=z<-.1?0:3;el.style.opacity=.5+.5*(z+1)/2;
+        el.style.transform=`translate(-50%,-50%) translate(${x+mx*18*z}px,${y+my*14*z}px) scale(${k}) rotateY(${-Math.cos(a)*14}deg)`})}
+    return t=>{const w=cv.clientWidth;if(!w)return;const pr=Math.min(devicePixelRatio,2);
+      if(cv.width!==Math.floor(w*pr)){R.setPixelRatio(pr);R.setSize(w,w,false)}
+      m.uniforms.uT.value=t;m.uniforms.uR.value.set(w*pr,w*pr);
+      grp.rotation.y=t*.22+mx*.9;grp.rotation.x=Math.sin(t*.3)*.2+my*.5;R.render(S,C);orbit(t)};
+  })();
+
+  let heroOn=true;new IntersectionObserver(e=>{heroOn=e[0].isIntersecting}).observe(hero);
+  const T0=performance.now();
+  (function loop(now){requestAnimationFrame(loop);if(!heroOn)return;drawSilk((now-T0)/1000+3);if(drawCr)drawCr(Math.max(0,(now-crT0)/1000))})(T0);
+
+  // ---------- загрузка: краска из ролика закручивается воронкой, застывает гранёным камнем, камень улетает на своё место
+  if(!LDON)return;
+  const cv=document.getElementById('ldC');let R;
+  try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){ldOff();return}
+  R.autoClear=false;const vt=vtex();
+  const bgM=new THREE.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:{uT:{value:0},uE:{value:0},uO:{value:0},uH:{value:0},uSoft:{value:0},uR:{value:new THREE.Vector2(1,1)},uV:{value:vt}},
+    vertexShader:'void main(){gl_Position=vec4(position.xy,0.,1.);}',
+    fragmentShader:'precision highp float;uniform float uE,uO,uH;'+VID+`
+    void main(){vec2 p=(gl_FragCoord.xy-.5*uR)/uR.y;float r=length(p),e=uE;
+      float Rr=mix(1.7,.3,e);
+      float a=e*2.2*exp(-r*1.5),cs=cos(a),sn=sin(a);                 // воронка: облако закручивается
+      vec2 q=mat2(cs,-sn,sn,cs)*p;
+      q*=mix(1.,2.6,e*e);q*=1.+.35*e*smoothstep(Rr,0.,r);             // и стягивается в центр
+      vec3 c=vid(q);
+      float m=smoothstep(Rr+.06,Rr-.06,r);c*=mix(1.,m,e);
+      c*=1.-uO*m;                                                     // внутри уступает место кристаллу
+      c+=e*vec3(.5,.12,.2)*.3*exp(-max(r-.3,0.)*7.);                  // свечение вокруг
+      c+=(h(gl_FragCoord.xy+uT)-.5)*.03;                              // зерно
+      gl_FragColor=vec4(c*(1.-uH),1.-uH);}`});                      // при передаче фон тает, под ним уже сайт
+  bgM.blending=THREE.NoBlending;
+  const bg=new THREE.Mesh(new THREE.PlaneGeometry(2,2),bgM);bg.frustumCulled=false;
+  const bgS=new THREE.Scene();bgS.add(bg);const bgC=new THREE.Camera();
+  const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(36,1,.1,50);C.position.z=6.2;
+  const grp=new THREE.Group();S.add(grp);
+  const geo=new THREE.IcosahedronGeometry(1.15,1);
+  // надпись: рисуем на холсте, кристалл показывает её сквозь грани
+  const tc=document.createElement('canvas');tc.width=tc.height=1024;const tx=new THREE.CanvasTexture(tc);
+  function drawTx(){const g=tc.getContext('2d');g.clearRect(0,0,1024,1024);g.textAlign='center';g.textBaseline='middle';
+    let fs=110;g.font=`400 ${fs}px Unbounded`;
+    const wd=g.measureText('AI CREATOR').width;fs=Math.floor(fs*720/wd);g.font=`400 ${fs}px Unbounded`;
+    const y=[512-fs*.62,512+fs*.62];
+    g.filter='blur(26px)';g.fillStyle='rgba(8,2,4,.75)';g.fillRect(140,y[0]-fs*.7,744,fs*2.6);g.filter='none';
+    g.fillStyle='#f6eeec';g.fillText('DESIGNER',512,y[0]);
+    const a=g.measureText('AI').width,k=g.measureText(' CREATOR').width,x0=512-(a+k)/2;g.textAlign='left';
+    g.fillStyle='#e8899a';g.fillText('AI',x0,y[1]);g.fillStyle='#f6eeec';g.fillText(' CREATOR',x0+a,y[1]);tx.needsUpdate=true}
+  drawTx();document.fonts&&document.fonts.load('400 100px Unbounded','DESIGNER AI CREATOR').then(drawTx);
+  const cm=new THREE.ShaderMaterial({transparent:true,extensions:{derivatives:true},uniforms:{uT:{value:0},uC:{value:new THREE.Vector2()},uRad:{value:1},uSoft:{value:.3},uR:{value:new THREE.Vector2(1,1)},uO:{value:0},uTx:{value:tx},uTa:{value:0},uV:{value:vt}},
+    vertexShader:'varying vec3 vV;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vV=mv.xyz;gl_Position=projectionMatrix*mv;}',
+    fragmentShader:'precision highp float;uniform float uO,uTa,uRad;uniform vec2 uC;uniform sampler2D uTx;varying vec3 vV;'+VID+`
+    void main(){vec3 n=normalize(cross(dFdx(vV),dFdy(vV))),v=normalize(-vV),l=normalize(vec3(-.55,.8,.65));
+      vec2 u=(gl_FragCoord.xy-uC)/uRad;                               // 1 = край камня
+      vec3 k=vid(u*.43+n.xy*.3)*1.3;                                // краска из видео, преломлённая гранью
+      float d=max(dot(n,l),0.),s=pow(max(dot(reflect(-l,n),v),0.),48.),f=pow(1.-max(dot(n,v),0.),2.2);
+      vec3 c=k*(.55+.6*d)+mix(vec3(.05,.01,.02),vec3(.3,.08,.12),d)*.6;
+      c+=f*vec3(.86,.38,.46)*.9+s*vec3(1.,.9,.9);
+      vec2 tu=u*.51+.5;vec4 tA=texture2D(uTx,tu+n.xy*.012),tB=texture2D(uTx,tu-n.xy*.016);
+      float wp=smoothstep(uTa*1.4,uTa*1.4-.25,tu.x)*uTa;
+      c=mix(c,tA.rgb,tA.a*wp);c+=tB.rgb*tB.a*wp*.05;
+      gl_FragColor=vec4(c,uO);}`});
+  grp.add(new THREE.Mesh(geo,cm));
+  const edges=new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:0xe07a8a,transparent:true,opacity:0}));grp.add(edges);
+  const ease=x=>{x=Math.min(Math.max(x,0),1);return x*x*(3-2*x)};
+  const num=LD.querySelector('.ld-n b'),line=LD.querySelector('.ld-line'),H0=8,DUR=8;
+  let handing=false,skip=false,done=false;
+  LD.addEventListener('click',()=>skip=true);
+  st.classList.add('cr-off');
+  function finish(){if(done)return;done=true;ldOff();st.classList.remove('cr-off');try{R.dispose();R.forceContextLoss()}catch(e){}}
+  function f(t){
+    const w=cv.clientWidth,h=cv.clientHeight;if(!w)return;const pr=Math.min(devicePixelRatio,desk?2:3);   // в полном разрешении экрана: ретина 2×, телефон до 3×
+    if(cv.width!==Math.floor(w*pr)){R.setPixelRatio(pr);R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();C.position.z=6.2*Math.max(1,.78/C.aspect)}
+    const e=ease((t-4.)/1.9),o=ease((t-5.3)/1.1);
+    [bgM,cm].forEach(m=>{m.uniforms.uT.value=t;m.uniforms.uR.value.set(w*pr,h*pr)});
+    bgM.uniforms.uE.value=e;bgM.uniforms.uSoft.value=ease((t-3.6)/.9);bgM.uniforms.uO.value=o;
+    // передача в первый экран: с 8 с камень летит туда, где его ждёт сайт, и становится его камнем
+    const hd=ease((t-H0)/1.3);
+    if(t>=H0&&!handing){handing=true;LD.classList.add('hand');root.classList.remove('ld-pre');crT0=performance.now()}
+    const hz=C.position.z*Math.tan(18*Math.PI/180);let tx=0,ty=0,ts=1,fade=1;
+    if(handing){const r=document.getElementById('cCr').getBoundingClientRect();
+      if(r.width){tx=(r.left+r.width/2-w/2)/(h/2)*hz;ty=-(r.top+r.height/2-h/2)/(h/2)*hz;ts=r.height*C.position.z/(5.4*h)}
+      else{ts=.6;fade=1-hd}}                                          // на телефоне камня в первом экране нет — тает
+    const sc=(.82+.18*o)*(1+(ts-1)*hd);grp.scale.set(sc,sc,sc);grp.position.set(tx*hd,ty*hd,0);
+    const ht=Math.max(0,t-H0),crY=ht*.22+mx*.9,crX=Math.sin(ht*.3)*.2+my*.5;     // так вращается камень первого экрана
+    grp.rotation.y=(t*.3+mx*.8-(1-o)*1.4)*(1-hd)+crY*hd;grp.rotation.x=(Math.sin(t*.3)*.2+my*.5)*(1-hd)+crX*hd;
+    cm.uniforms.uO.value=o*fade;edges.material.opacity=o*.5*(1-hd*.1)*fade;cm.uniforms.uTa.value=ease((t-6.)/1.3)*(1-ease((t-H0)/.6));
+    bgM.uniforms.uH.value=hd;
+    grp.updateMatrixWorld();const cp=grp.position.clone().project(C);
+    cm.uniforms.uC.value.set((cp.x*.5+.5)*w*pr,(cp.y*.5+.5)*h*pr);cm.uniforms.uRad.value=1.15*sc/hz*h*.5*pr;
+    R.setClearColor(0x050304,1-hd);R.clear();R.render(bgS,bgC);R.render(S,C);
+    const p=Math.min(1,t/DUR);num.textContent=Math.round(p*100);line.style.setProperty('--p',p*100+'%');
+    if(hd>=1)finish();
+  }
+  const born=performance.now();let t0=born,go=false;
+  (function frame(now){if(done)return;
+    if(!go&&!skip){if(vid.readyState<3){t0=now;if(now-born>6000){LD.style.transition='opacity .6s';LD.style.opacity=0;root.classList.remove('ld-pre');setTimeout(finish,600);return}}else go=true}
+    let t=(now-t0)/1000;if(skip&&t<H0){t0=now-H0*1000;t=H0}
+    else if(t<H0&&t>vid.currentTime+.35){t=vid.currentTime+.35;t0=now-t*1000;if(now-born>20000)skip=true}   // ролик догружается — заставка ждёт его
+    f(t);requestAnimationFrame(frame)})(born);
+})();
+</script>
+<script type="application/json" id="case-data">[{"id": "ai_video", "cat": "video", "tag": "ai-видео", "title": "AI-видео", "client": "Жанры", "task": "Кино, рилсы с героями, рекламные ролики, мини-фильмы и мультфильмы. «Семь Я»: 3 место Первой премии ИИ-контента и 2 млн+ просмотров.", "did": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "cover": "img/i/92f60b218611.webp", "kind": "gallery", "head": "Жанры", "back": "Все жанры", "steps": [{"img": "img/i/e5b6d9ecf988.webp", "label": "AI-кино", "text": "Фильмы и легенды, снятые нейросетями: единый герой, мир, монтаж и звук", "w": 880, "h": 550}, {"img": "media/fafadb02f16d0fd732b357fc04c6db42.jpg", "label": "Нечисть · новогодний сезон", "text": "Рилсы 9:16 с героями сериала: скетч, охват и реклама в одном ролике", "w": 880, "h": 550}, {"img": "img/i/a5cbc1bde442.webp", "label": "Рекламные ролики", "text": "Рекламные AI-ролики для брендов: fashion, фуд, бьюти", "w": 880, "h": 550}, {"img": "img/i/bfb8e8e86df7.webp", "label": "Мини-фильмы", "text": "Реалистичные мини-фильмы о людях и событиях", "w": 880, "h": 550}, {"img": "img/i/9cdcc7623fde.webp", "label": "Мультфильмы", "text": "Мультфильмы и сказки с героями-персонажами", "w": 880, "h": 550}], "folders": [{"title": "AI-кино", "steps": [{"img": "media/ca420ef3830d9d21473f42c5a0f96632.jpg", "label": "Семь Я", "text": "1 видео · 3 место Первой премии ИИ-контента", "w": 880, "h": 550}, {"img": "media/c28abf71bd855bde2a055f5f1aaece54.jpg", "label": "Хэллоуин в русской деревне", "text": "2 видео · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "media/c32e517b624b92bf6a0d7e34d2766f63.jpg", "label": "Нечисть. Новогодний прогон", "text": "1 видео · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "img/i/87527fcd3d5e.webp", "label": "Лорелея", "text": "1 видео · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "img/i/0c51a696c50d.webp", "label": "ДОМА", "text": "1 видео · финалист MyFilm48", "w": 880, "h": 550}, {"img": "img/i/da9d3a16154b.webp", "label": "Цветок папоротника", "text": "1 видео · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "img/i/e9a7159a7d58.webp", "label": "Маугли", "text": "1 видео · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}], "folders": [{"title": "Семь Я", "task": "Конкурсный фильм для Первой премии ИИ-контента: 90 секунд о большой семье без камеры, актёров и съёмочной площадки. Фильм занял 3 место, команда получила сертификат на 100 000 ₽ на производство контента. Ролик посмотрели более 2 млн раз. Моя роль в команде из шести человек: промт-дженералист, генерация героев, кадров и видео.", "solution": "Работали командой из шести человек по режиссёрской раскадровке. Я отвечала за генерацию: портреты и листы персонажей для семи героев, кадры в Midjourney и Nano Banana, видео в Seedance 2.5. Голоса записаны в ElevenLabs, монтаж в CapCut. Итог: 3 место на Первой премии ИИ-контента и более 2 млн просмотров.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/58fd6d9bffb9c5acca732fedcf665f5b.mp4", "img": "media/eeb6126cec5058e2d9773db4fdf86360.jpg", "label": "Фильм", "text": "Семья с тремя детьми узнаёт на УЗИ, что ждёт двойню. Папа боится, что любви на пятерых не хватит. 90 секунд, вертикаль 9:16.", "w": 720, "h": 1280}, {"img": "media/5718d4bca5c6a1ad2faed391eec2a9a2.jpg", "label": "3 место", "text": "Первая премия ИИ-контента. Организаторы: Национальный центр «Россия», АНО «Развитие технологий искусственного интеллекта» и проект Росмолодёжи «ШУМ».", "w": 720, "h": 1280}, {"img": "media/6628a91f72f2968d3deff7897b709993.jpg", "label": "Сертификат", "text": "Сертификат на 100 000 ₽ на производство контента для всей команды.", "w": 1200, "h": 855}, {"img": "media/518e3e4d9bd8d47cb34e221b90613c63.jpg", "label": "УЗИ", "text": "«Здесь первый. А здесь второй». С этого кадра начинается история.", "w": 720, "h": 1280}, {"img": "media/eeb6126cec5058e2d9773db4fdf86360.jpg", "label": "Дети", "text": "Трое старших. Для каждого героя сначала портрет, потом лист персонажа в трёх ракурсах, чтобы лицо не менялось от сцены к сцене.", "w": 720, "h": 1280}, {"img": "media/6101ff36756de02b787145df25d16e0b.jpg", "label": "Папа", "text": "Андрей, 38 лет. Одна камера на весь фильм, а характер сцен задают объектив, свет и движение.", "w": 720, "h": 1280}, {"img": "media/7843274d32ea407a9af488c2cb88d160.jpg", "label": "Мама", "text": "Крупные планы снимали на 50 мм: так пропорции лица остаются естественными.", "w": 720, "h": 1280}, {"img": "media/7249100280750d998f124929093eef07.jpg", "label": "Деталь", "text": "Пальчик младенца в ладони брата. Макро и полная неподвижность кадра.", "w": 720, "h": 1280}, {"img": "media/ed23f54b801bf18e975b8978d996b160.jpg", "label": "Через три года", "text": "Через три года. Подросших детей делали из их младших портретов, чтобы зритель узнал каждого.", "w": 720, "h": 1280}, {"img": "media/d9e68ee2782abbad9dd67ad91739e21b.jpg", "label": "Финал", "text": "Финал. Родители у двери детской: «Опять?» «Все пятеро».", "w": 720, "h": 1280}, {"img": "media/55c53ba0d9c0af6c178a4e2252d279a6.jpg", "label": "Команда", "text": "Сценарий и монтаж: Софья Соколанова. Промт-инженер и монтаж: Мария Спицына. Звук и озвучка: Мария Саланова. Промт-дженералисты: Алёна Устинова и Юлия Ботова. Костюмы: Ксения Василенко.", "w": 720, "h": 1280}]}, {"title": "Хэллоуин в русской деревне", "task": "Пилот своего AI-сериала: славянская нечисть в кутюрных образах празднует Хэллоуин. Нужны герои, которых запоминают с первого кадра, и смешная история на полторы минуты.", "solution": "Собрала мудборд из 25 референсов на стыке кутюра и сказок. Создала шесть героев в Midjourney V8.1: Ягу, Кощея, Горыныча, Кикимору, Русалку и Лешего. Дала им 7 голосов и 30 реплик в ElevenLabs, сгенерировала 6 клипов по 15 секунд в Seedance 2.5, свела 27 звуков и 3 трека в CapCut. В Instagram серию посмотрели 5,7 тыс. раз.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/341ad15ffc030699539cdd699fff0443.mp4", "img": "media/60b0fbea391bb8f2c45f9c80341079c6.jpg", "label": "Серия 1", "text": "", "w": 1280, "h": 720}, {"video": "media/2a7007293c34f4a1d3fb27e74a3e70e5.mp4", "img": "media/7c0fdf0d8cfff279c757115e34f11007.jpg", "label": "Как собирали", "text": "Короткий ролик о том, как собирали серию: мудборд, герои, голоса, клипы, монтаж.", "w": 720, "h": 1280}, {"img": "media/7c0fdf0d8cfff279c757115e34f11007.jpg", "label": "Баба Яга", "text": "Герой. Midjourney V8.1", "w": 616, "h": 1100}, {"img": "media/18f1e20a63cfc7ef9fc9c4ad25519110.jpg", "label": "Кощей", "text": "Герой. Midjourney V8.1", "w": 616, "h": 1100}, {"img": "media/62f33df8d976992dff00484963ee585e.jpg", "label": "Горыныч", "text": "Герой. Midjourney V8.1", "w": 616, "h": 1100}, {"img": "media/7510401a5ec9a5ade14f62c562c52499.jpg", "label": "Кикимора", "text": "Герой. Midjourney V8.1", "w": 616, "h": 1100}, {"img": "media/aa1a453318682df9d596b822d219bfb4.jpg", "label": "Русалка", "text": "Герой. Midjourney V8.1", "w": 616, "h": 1100}, {"img": "media/98ae1dc8cbaf9c3796b1f6191e493941.jpg", "label": "Леший", "text": "Герой. Midjourney V8.1", "w": 616, "h": 1100}]}, {"title": "Нечисть. Новогодний прогон", "task": "Вторая серия, 90 секунд. Горыныч выбирает салют к Новому году: у трёх голов три мнения, а пробный залп достаётся ступе Яги.", "solution": "Написала сценарий на 6 клипов по 15 секунд, герои перешли из первой серии без изменений во внешности. Отдельно в Nano Banana сделала экраны маркетплейса и коробку салюта. Реплики подогнала под губы, в монтаже добавила перемотку «Два дня назад…» и музыку.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/5fb0396d14e2c727e87d3e4e332e1649.mp4", "img": "media/74271b6567d9598b88cb3ea76f275972.jpg", "label": "Серия 2", "text": "", "w": 1280, "h": 720}]}, {"title": "Лорелея", "task": "Рассказать легенду о Лорелее как кино: цельная героиня и мир от первого до последнего кадра. 2 минуты, 4K.", "solution": "Нашли лицо героини и собрали разворот персонажа, чтобы она не менялась от кадра к кадру. Построили локацию над Рейном, сняли сцены, смонтировали с музыкой и озвучкой.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/bb0f287f45af7a2bea332a2d5b8e7416.mp4", "img": "img/i/037da8bbd240.webp", "label": "Фильм", "w": 1280, "h": 720}, {"img": "img/i/0bee7d043aca.webp", "label": "Героиня", "text": "Нашли лицо Лорелеи в Midjourney: веснушки, длинные волосы, плащ.", "w": 600, "h": 900}, {"img": "img/i/57788441a88f.webp", "label": "Разворот персонажа", "text": "Character sheet со всех сторон. Без него лицо и костюм уплывают от кадра к кадру.", "w": 900, "h": 600}, {"img": "img/i/4af1feb170a0.webp", "label": "Локация", "text": "Скалы над Рейном. Один мир для всего фильма.", "w": 900, "h": 504}, {"img": "img/i/7fd58c5bdb22.webp", "label": "Сцена", "text": "Письмо, с которого начинается история.", "w": 900, "h": 507}, {"img": "img/i/3df8b650599f.webp", "label": "Сцена", "text": "Деревня и люди вокруг героини.", "w": 900, "h": 506}, {"img": "img/i/40067e6b12a4.webp", "label": "Сцена", "text": "Скала над рекой, где рождается легенда.", "w": 900, "h": 506}, {"img": "img/i/1daf6d95bbd9.webp", "label": "Постер", "text": "«Лорелея. Правда легенды». Обложка для показа и соцсетей.", "w": 506, "h": 900}]}, {"title": "ДОМА", "task": "Конкурсный мультфильм для MyFilm48, VIII сезон: Москва 2050 года и одинокий Лев Семёнович. 40 секунд, 4K. Фильм вошёл в финал конкурса.", "solution": "Закрепили внешность героя референсом, собрали квартиру с видом на город будущего и провели историю через бытовые детали и звонок.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/02f0f83178c39565e2e9d3460ea3da81.mp4", "img": "img/i/e7af776181c3.webp", "label": "Фильм", "w": 1280, "h": 720}, {"img": "img/i/ac0f1e47c261.webp", "label": "Герой", "text": "Лев Семёнович. Пожилой москвич в квартире с видом на высотку.", "w": 900, "h": 506}, {"img": "img/i/8b0559965abe.webp", "label": "Сцена", "text": "Вторая героиня появляется за столом. Мультяшная пластика, живой свет из окна.", "w": 900, "h": 507}, {"img": "img/i/48fa5e90f5f6.webp", "label": "Финал", "text": "", "w": 900, "h": 507}]}, {"title": "Цветок папоротника", "task": "Тёмное фэнтези по мотивам легенды о цветке папоротника: ночной лес, духи и цена желания. 1 минута 40 секунд, 4K.", "solution": "Собрали героя, лес, светящийся цветок и деревню в одном мрачном ключе. Красный цвет оставили только цветку и кругу, чтобы он вёл взгляд через весь фильм.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/8e054b3f8751b4575747f66604efa9fe.mp4", "img": "img/i/b1749a5b366b.webp", "label": "Фильм", "w": 1280, "h": 720}]}, {"title": "Маугли", "task": "Своя версия «Маугли»: мальчик из джунглей и встреча с Шерханом. 2 минуты 23 секунды, 9:16.", "solution": "Сначала раскадровка сцены с Шерханом, потом герой и джунгли в одном визуальном ключе. Озвучка и музыка собраны в монтаже.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/fbfb0c5c702c1145c704551472088b87.mp4", "img": "img/i/fedba0aef4f6.webp", "label": "Фильм", "w": 720, "h": 1282}]}]}, {"title": "Нечисть · новогодний сезон", "head": "Серии", "steps": [{"img": "media/4a33198e9b5d0d9405397e05380f0597.jpg", "label": "Горыныч худеет к Новому году", "text": "Рилс 9:16 · 40,7 тыс. просмотров", "w": 880, "h": 550}, {"img": "media/8bd9c6adbe17db94f35a02ecddb7ae9f.jpg", "label": "Кощей над икрой чахнет", "text": "Рилс 9:16 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "img/i/37f445f3d861.webp", "label": "Кикиморе нечего надеть", "text": "Рилс 9:16 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}], "folders": [{"title": "Горыныч худеет к Новому году", "task": "Скетч на 45 секунд для охвата: предновогоднее «худею к Новому году» в исполнении трёхголового Горыныча. Вертикаль 9:16 под Reels.", "solution": "Три клипа по 15 секунд в Seedance 2.5. Реплики прописаны в промтах дословно, поэтому губы попадают в текст. Хук с первого кадра: «Минус 5 кг к Новому году. День 1» и счётчик «До Нового года 68 дней». Результат одного ролика: 40,7 тыс. просмотров, 1 278 пересылок и 192 новых подписчика.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/277601ba6cfdfc5c4a79354641e2348b.mp4", "img": "media/587fc62d5b8bca49b9bb10112ab84547.jpg", "label": "Скетч", "text": "", "w": 720, "h": 1280}]}, {"title": "Кощей над икрой чахнет", "task": "Скетч на 45 секунд про то, как дорожают продукты к Новому году. Пушкинское «Там царь Кощей над златом чахнет» в реалиях 2026 года.", "solution": "В каждом клипе свой удар: сундук на семи замках, где вместо золота яйца; ценник 40 000 ₽ на икру в сельпо; одна икринка в коробочке для кольца. Три локации, три клипа по 15 секунд в Seedance 2.5. Хук-надпись, в которой «златом» зачёркивается и меняется на «яйцами». В Instagram 4,3 тыс. просмотров.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/bc971fbc5767f65dfe08eb5f9a702483.mp4", "img": "media/bd933b1f8dae5c62816213b0bcc38895.jpg", "label": "Скетч", "text": "", "w": 720, "h": 1280}]}, {"title": "Кикиморе нечего надеть", "task": "Скетч на 56 секунд для охвата: сундук забит, а надеть нечего. Боль, в которой узнаёт себя каждая, и нативная реклама маркетплейса в финале. Вертикаль 9:16 под Reels.", "solution": "Четыре клипа Seedance 2.5. Кикимора впервые в главной роли: платье «на когда похудею», купленное в 2018-м, лопается, Горыныч приходит в таком же наряде. Реплики прописаны в промтах дословно, голоса в ElevenLabs, монтаж и титры в CapCut. В финале Яга зовёт всех за обновками на распродажу: товар встроен в сюжет, а не вставлен паузой.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/336863174354e23557e6b185a238f03c.mp4", "img": "img/i/9d0f763f4406.webp", "label": "Скетч", "text": "", "w": 720, "h": 1280}]}]}, {"title": "Рекламные ролики", "head": "Категории", "steps": [{"img": "img/i/06544d731205.webp", "label": "Fashion и lifestyle", "text": "Одежда, аксессуары, образ бренда · 3 проекта", "w": 880, "h": 550}, {"img": "img/i/7fa02e71bdaa.webp", "label": "Фуд", "text": "Кафе, рестораны, продукты · 4 проекта", "w": 880, "h": 550}, {"img": "img/i/8799bc2526e6.webp", "label": "Бьюти", "text": "Косметика, уход, эстетика · 1 проект", "w": 880, "h": 550}], "folders": [{"title": "Fashion и lifestyle", "steps": [{"img": "img/i/1c685dc35410.webp", "label": "Синее кинцуги", "text": "2 видео · 9:16 · Midjourney, Seedance 2.5, CapCut", "w": 880, "h": 550}, {"img": "img/i/82bd7176787b.webp", "label": "Golden Hive", "text": "1 видео · 9:16 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "img/i/ae71fb958335.webp", "label": "AI-блогер", "text": "2 видео · 9:16 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}], "folders": [{"title": "Синее кинцуги", "task": "Рекламный рилс для самого простого товара, синей изоленты. На входе только фото рулона на белом фоне.", "solution": "Из fashion-серии «Синее кинцуги» сделали два рекламных рилса: editorial-версию и «обложку журнала». Модель, локации и платье из изоленты созданы в AI, кадры оживили в Seedance 2.5, смонтировали под музыку и свели цвет.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/734324d398ddd146e9889f47ac29602e.mp4", "img": "img/i/a8669c9992fc.webp", "label": "Рилс A · editorial", "w": 720, "h": 1280}, {"video": "media/0436b5b6f6fc5999d774da45c0f6a2fa.mp4", "img": "img/i/c2720a2c6fd3.webp", "label": "Рилс B · обложка журнала", "w": 720, "h": 1280}]}, {"title": "Golden Hive", "task": "Рекламный fashion-ролик для платья, которого не существует: показать его в движении так, чтобы оно выглядело как кампания модного дома.", "solution": "Создали модель, придумали и собрали в AI платье из сот и живых пчёл, поместили героиню в бетонный зал с лучами света. Оживили кадры в Seedance 2.5: движение ткани, полёт пчёл, свет. Смонтировали fashion-ролик под музыку без студии, модели и пошива.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/553cbbb318865d43d6dbd1da169d71c3.mp4", "img": "img/i/d37b3fcb1455.webp", "label": "Fashion-фильм", "w": 720, "h": 1280}]}, {"title": "AI-блогер", "task": "AI-блогер для соцсетей: героиня в розовом у Lamborghini и разговор в камеру на закате.", "solution": "Закрепили лицо и образ героини, чтобы она узнавалась в любом ролике, и сняли две сцены с разной подачей.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/f26760d65f0bb4d6b82c8fb687dc2abc.mp4", "img": "img/i/0f7854401e3c.webp", "label": "Сцена у машины", "w": 720, "h": 1280}, {"video": "media/8c8ab15aa42be91c82f895c020efb786.mp4", "img": "img/i/fbf939cfa966.webp", "label": "Разговор в камеру", "w": 720, "h": 1280}]}]}, {"title": "Фуд", "steps": [{"img": "img/i/42aaeb437b52.webp", "label": "Огурцы от кутюр", "text": "1 видео · 9:16 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "img/i/c2a29eff842b.webp", "label": "Брускетты", "text": "2 видео · 16:9 · Midjourney, Seedance 2.5", "w": 880, "h": 550}, {"img": "img/i/ac8d5471f5cd.webp", "label": "Доширак", "text": "1 видео · 16:9 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}, {"img": "img/i/c46d775bb7cc.webp", "label": "Фуд-рилсы для кафе", "text": "2 видео · 9:16 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}], "folders": [{"title": "Огурцы от кутюр", "task": "Бабушкины огурцы в банке как люксовый бренд: снять соленья так, как снимают рекламу парфюма.", "solution": "Взяли язык большой fashion-рекламы: дорогой свет, крупные планы, медленная камера. Банка огурцов в кадре держится как флакон духов.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/8a79d584367a08a0bd73e7fdef4085fb.mp4", "img": "img/i/6556fdd70a14.webp", "label": "Ролик", "w": 720, "h": 1280}]}, {"title": "Брускетты", "task": "Рекламный ролик для кейтеринга: показать брускетты так, чтобы их захотелось заказать на событие.", "solution": "Собрали в AI весь путь брускетты: хрустящий багет, крем-сыр с травами, креветки и томаты черри прямо со сковороды, сборка на доске и фирменная коробка. Два ролика 16:9 по 15 секунд для сайта, презентаций и рекламы.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/7ba88a53ee2796103102f57d21ab86da.mp4", "img": "img/i/a901712935ae.webp", "label": "Ролик 1", "w": 1280, "h": 720}, {"video": "media/451f4836fbd6f686a5c07627dc573a13.mp4", "img": "img/i/a59991335a84.webp", "label": "Ролик 2", "w": 1280, "h": 720}]}, {"title": "Доширак", "task": "Ролик-история о продукте, который рядом в важные моменты жизни.", "solution": "Собрали сюжет из узнаваемых сцен: детская комната, работа допоздна, поезд. Продукт связывает их в одну историю.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/066b7ec322f2a21f4b2d355ff2cb8a21.mp4", "img": "img/i/f66acbc2583d.webp", "label": "Ролик", "w": 1280, "h": 720}]}, {"title": "Фуд-рилсы для кафе", "task": "Рилсы, от которых хочется заказать: вафли, пончик с фисташкой, латте и напитки.", "solution": "Сняли макро с движением: соус стекает, фисташки падают в кадр, крем тянется на разломе. Первая секунда цепляет, блюдо собирается прямо в кадре.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/fae28f043123699328a67360b0775500.mp4", "img": "img/i/7b3f5e4a1091.webp", "label": "Рилс: вафли и напитки", "w": 720, "h": 1280}, {"video": "media/311301f9babdc4a9ce70ff61fc725f28.mp4", "img": "img/i/e11ada18f012.webp", "label": "Рилс: пончик и латте", "w": 720, "h": 1280}, {"img": "img/i/3e51a5499ec0.webp", "label": "Вафли", "text": "Ягодный соус крупным планом: первая секунда цепляет.", "w": 506, "h": 900}, {"img": "img/i/d433fde28673.webp", "label": "Вафли", "text": "Мята ложится последней. Блюдо собирается прямо в кадре.", "w": 506, "h": 900}, {"img": "img/i/215902de2a2f.webp", "label": "Пончик", "text": "Фисташки падают в кадр: движение вместо статичной фотографии.", "w": 506, "h": 900}, {"img": "img/i/cabeed6181f7.webp", "label": "Пончик", "text": "", "w": 506, "h": 900}, {"img": "img/i/9b614a94958b.webp", "label": "Пончик", "text": "Крем тянется на разломе. Аппетит без слов.", "w": 506, "h": 900}, {"img": "img/i/16586a44eb3c.webp", "label": "Напитки", "text": "Лёд и всплеск: свежесть видна сразу.", "w": 506, "h": 900}, {"img": "img/i/ae9d627f9d46.webp", "label": "Напитки", "text": "", "w": 506, "h": 900}, {"img": "img/i/79a0ef7b96a5.webp", "label": "Латте", "text": "Слои молока и кофе в стакане.", "w": 506, "h": 900}]}]}, {"title": "Бьюти", "steps": [{"img": "img/i/d7e619ab2467.webp", "label": "Бьюти-продукт", "text": "1 видео · 9:16 · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}], "folders": [{"title": "Бьюти-продукт", "task": "Короткий ролик для таргета: продукт в руках героини, чистая эстетика.", "solution": "Сняли крупный план с мягким светом, чтобы продукт и текстура были главными в кадре.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/1a768539b020761bb0a8a287cb2c6eb0.mp4", "img": "img/i/fc102f35bfa5.webp", "label": "Ролик", "w": 720, "h": 1280}]}]}]}, {"title": "Мини-фильмы", "steps": [{"img": "img/i/8625f2acb398.webp", "label": "Ретро-свадьба", "text": "1 видео · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}], "folders": [{"title": "Ретро-свадьба", "task": "Свадебный фильм в стиле 80-х: банкет, парк, лодка у ротонды. 2 минуты, 4K.", "solution": "Подобрали фактуру и цвет плёнки 80-х, закрепили лица пары во всех сценах и провели историю от банкета до прогулки на лодке.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/ca2e63c431b43fa6329fcec14a7f4402.mp4", "img": "img/i/0185a8f0936b.webp", "label": "Фильм", "w": 1280, "h": 720}]}]}, {"title": "Мультфильмы", "steps": [{"img": "img/i/57e9a5e1d73d.webp", "label": "Кролик и черепаха", "text": "1 видео · Midjourney, Seedance 2.5, ElevenLabs", "w": 880, "h": 550}], "folders": [{"title": "Кролик и черепаха", "task": "Короткий мультфильм о кролике и черепахе: характеры героев и смешная история за 38 секунд.", "solution": "Сделали двух персонажей, которые не меняются от сцены к сцене, и провели историю от парка до уютной гостиной.", "stack": ["Midjourney", "Nano Banana", "Seedance 2.5", "ElevenLabs", "CapCut", "Lightroom", "Claude", "ChatGPT"], "steps": [{"video": "media/31ddeb20acfdf592ebaf2562c2a86b67.mp4", "img": "img/i/79f62ad56500.webp", "label": "Мультфильм", "w": 720, "h": 1280}]}]}]}, {"id": "ai_photo", "cat": "photo", "tag": "ai-фото", "title": "AI-фото", "client": "Проекты", "task": "Фотосессии без студии и моделей: fashion editorial, имиджевые кампании, лукбуки, каталог и предметка. Форма, цвет и этикетка товара совпадают с оригиналом.", "did": ["Midjourney", "Nano Banana", "Lightroom", "Claude", "ChatGPT"], "cover": "img/i/da3c1b6c2454.webp", "kind": "gallery", "head": "Проекты", "back": "Все проекты", "steps": [{"img": "img/i/4a1df0414205.webp", "label": "GEMEVAR", "text": "Beauty-кампания · 12 кадров и готовая лента · Midjourney, Nano Banana", "w": 880, "h": 550}, {"img": "img/i/e00ddc15cf4b.webp", "label": "Синее кинцуги", "text": "Fashion-кампания · 10 кадров · Midjourney, Nano Banana", "w": 880, "h": 550}, {"img": "img/i/7900e292ae0e.webp", "label": "The Golden Hive", "text": "Fashion editorial · 8 кадров · Midjourney, Nano Banana", "w": 880, "h": 550}, {"img": "img/i/9840bd09b66b.webp", "label": "Merci Lingerie", "text": "Имиджевая кампания · 16 кадров · Midjourney, Nano Banana", "w": 880, "h": 550}], "folders": [{"title": "GEMEVAR", "task": "Бренд уходовой косметики GEMEVAR: продолжить ленту Instagram в стиле бренда. На входе только фото товара на белом фоне: ни моделей, ни съёмок, ни локаций.", "solution": "Создали героиню под ЦА и визуальный язык «не делать красиво — делать ощутимо»: вода, мокрая кожа, текстуры крема, патчи на свету. Перенесли настоящие банки, флаконы и патчи в 12 сцен, сверили упаковку с оригиналом, свели кадры в холодную гамму и собрали готовую ленту.", "stack": ["Midjourney", "Nano Banana", "Lightroom", "Claude", "ChatGPT"], "steps": [{"img": "img/i/644c0589c510.webp", "label": "Обложка", "text": "", "w": 640, "h": 800}, {"img": "img/i/5c4528669cdb.webp", "label": "Исходник", "text": "", "w": 640, "h": 800}, {"img": "img/i/4a3d55312fc2.webp", "label": "Героиня", "text": "", "w": 640, "h": 800}, {"img": "img/i/2f98690d4348.webp", "label": "Пижамная вечеринка", "text": "", "w": 640, "h": 800}, {"img": "img/i/5cb7303373be.webp", "label": "Три цвета патчей", "text": "", "w": 640, "h": 800}, {"img": "img/i/9809836ea2fd.webp", "label": "Бой подушками", "text": "", "w": 640, "h": 800}, {"img": "img/i/d02af0867dda.webp", "label": "Крем в ритуале", "text": "", "w": 640, "h": 800}, {"img": "img/i/e50b54c93d8d.webp", "label": "Утро в постели", "text": "", "w": 640, "h": 800}, {"img": "img/i/94626814bd81.webp", "label": "Логотип из крема", "text": "", "w": 640, "h": 800}, {"img": "img/i/1d3587e8c79e.webp", "label": "Патчи, вспышка", "text": "", "w": 640, "h": 800}, {"img": "img/i/6a114c70d7de.webp", "label": "Крем и центелла", "text": "", "w": 640, "h": 800}, {"img": "img/i/b6531b78bf3e.webp", "label": "Сыворотка в воде", "text": "", "w": 640, "h": 800}, {"img": "img/i/5846cdf16ddf.webp", "label": "Вечерняя ванна", "text": "", "w": 640, "h": 800}, {"img": "img/i/a763e27ac204.webp", "label": "Зелёные патчи", "text": "", "w": 640, "h": 800}, {"img": "img/i/502149ffbf22.webp", "label": "Две банки у лица", "text": "", "w": 640, "h": 800}, {"img": "img/i/f33154f4c7ad.webp", "label": "Готовая лента", "text": "", "w": 640, "h": 800}, {"img": "img/i/189bde05fe65.webp", "label": "Финал", "text": "", "w": 640, "h": 800}]}, {"title": "Синее кинцуги", "task": "Обычный предмет в необычной рекламе: синяя изолента из хозмага. На входе только фото рулона на белом фоне. Нужно было снять её так, чтобы она выглядела как кампания модного дома.", "solution": "Придумали концепцию «Синее кинцуги»: японцы чинят посуду золотом, а мы изолентой. Создали модель с нуля и провели её через серию: сломанный каблук, ресницы и маникюр из изоленты, порванный рукав, жемчуг, рулон вместо серьги и в финале платье целиком из изоленты на высоковольтной подстанции. Изолента остаётся единственным ярким цветом в каждом кадре. Собрали карусель из 10 слайдов с fashion-подачей.", "stack": ["Midjourney", "Nano Banana", "Lightroom", "Claude", "ChatGPT"], "steps": [{"img": "img/i/d224806816c6.webp", "label": "Обложка", "text": "", "w": 640, "h": 800}, {"img": "img/i/52f8703a8259.webp", "label": "Каблук · починен", "text": "", "w": 640, "h": 800}, {"img": "img/i/829d99feee76.webp", "label": "Ресницы · из изоленты", "text": "", "w": 640, "h": 800}, {"img": "img/i/4eb1d80209a4.webp", "label": "Рукав · починен", "text": "", "w": 640, "h": 800}, {"img": "img/i/22e5c0821445.webp", "label": "Маникюр · из изоленты", "text": "", "w": 640, "h": 800}, {"img": "img/i/f32b27db6772.webp", "label": "Жемчуг · починен", "text": "", "w": 640, "h": 800}, {"img": "img/i/b6d93ae75078.webp", "label": "Аксессуар · рулон", "text": "", "w": 640, "h": 800}, {"img": "img/i/f98a10c417e8.webp", "label": "Серьга · рулон", "text": "", "w": 640, "h": 800}, {"img": "img/i/84b55b5defe1.webp", "label": "Платье · из изоленты", "text": "", "w": 640, "h": 800}, {"img": "img/i/81f851ffea97.webp", "label": "Финал", "text": "", "w": 640, "h": 800}]}, {"title": "The Golden Hive", "task": "Fashion editorial для коллекции, которой не существует: показать платье из сот и живых пчёл так, чтобы в него поверили.", "solution": "Создали модель с нуля, придумали и собрали платье, которого нет в природе: корсет из восковых сот, юбка из серого шёлка, янтарные детали и живые пчёлы. Поместили героиню в бетонный зал с лучами света и сняли журнальную историю «сто дней работы роя» в 8 кадрах. Разложили съёмку в карусель с текстом, как разворот журнала.", "stack": ["Midjourney", "Nano Banana", "Lightroom", "Claude", "ChatGPT"], "steps": [{"img": "img/i/e4eec3025fdb.webp", "label": "Обложка", "text": "", "w": 640, "h": 800}, {"img": "img/i/d973e11648c9.webp", "label": "La Reine", "text": "", "w": 640, "h": 800}, {"img": "img/i/3739c09145e4.webp", "label": "Цитата", "text": "", "w": 640, "h": 800}, {"img": "img/i/144e42cf1276.webp", "label": "Сто дней работы", "text": "", "w": 640, "h": 800}, {"img": "img/i/ca77febb54b2.webp", "label": "Деталь", "text": "", "w": 640, "h": 800}, {"img": "img/i/61bc618a294c.webp", "label": "Из чего собрано", "text": "", "w": 640, "h": 800}, {"img": "img/i/2d443df5e6d7.webp", "label": "Силуэт", "text": "", "w": 640, "h": 800}, {"img": "img/i/2ce8e859300d.webp", "label": "Титры", "text": "", "w": 640, "h": 800}]}, {"title": "Merci Lingerie", "task": "Перенести реальный комплект белья Breeze Petal Desire на модель и снять имиджевую кампанию без студии.", "solution": "Создали героиню, выбрали локацию среди арктических льдов и перенесли настоящий комплект: крой, цвет, бретели и фурнитура как в оригинале. 16 кадров под ленту, сторис и рекламу.", "stack": ["Midjourney", "Nano Banana", "Lightroom", "Claude", "ChatGPT"], "steps": [{"img": "img/i/aa9759d275b4.webp", "label": "Кадр 1", "text": "", "w": 600, "h": 800}, {"img": "img/i/abfca61f901a.webp", "label": "Кадр 2", "text": "", "w": 600, "h": 800}, {"img": "img/i/6b40cd3450df.webp", "label": "Кадр 3", "text": "", "w": 600, "h": 800}, {"img": "img/i/33820bb609c0.webp", "label": "Кадр 4", "text": "", "w": 600, "h": 800}, {"img": "img/i/b7d8c8f3e1dd.webp", "label": "Кадр 5", "text": "", "w": 600, "h": 800}, {"img": "img/i/78df121e9d80.webp", "label": "Кадр 6", "text": "", "w": 600, "h": 800}, {"img": "img/i/babf9392caa2.webp", "label": "Кадр 7", "text": "", "w": 600, "h": 800}, {"img": "img/i/9d1ab1696ff8.webp", "label": "Кадр 8", "text": "", "w": 600, "h": 800}, {"img": "img/i/d54448a793b2.webp", "label": "Кадр 9", "text": "", "w": 600, "h": 800}, {"img": "img/i/923250cb53ae.webp", "label": "Кадр 10", "text": "", "w": 600, "h": 800}, {"img": "img/i/5f03dde3b717.webp", "label": "Кадр 11", "text": "", "w": 600, "h": 800}, {"img": "img/i/34cd20b84d63.webp", "label": "Кадр 12", "text": "", "w": 600, "h": 800}, {"img": "img/i/fd6f5fdfa7ea.webp", "label": "Кадр 13", "text": "", "w": 600, "h": 800}, {"img": "img/i/def1e89a1f84.webp", "label": "Кадр 14", "text": "", "w": 600, "h": 800}, {"img": "img/i/98ab427b968a.webp", "label": "Кадр 15", "text": "", "w": 600, "h": 800}, {"img": "img/i/2674968d82e3.webp", "label": "Кадр 16", "text": "", "w": 600, "h": 800}]}]}, {"id": "site", "cat": "web", "tag": "сайты", "title": "Сайт-портфолио", "client": "alenaystinova.ru, мой сайт", "task": "Собрать работы, цены и контакты в одну ссылку. Заказчик приходит из любой соцсети, за минуту понимает, что я делаю и сколько это стоит, и пишет в Telegram.", "did": ["Структура и тексты", "3 варианта первого экрана", "Заставка в Seedance 2.5", "Компьютер и телефон", "Cookie, документы, Метрика"], "cover": "img/i/9f1388b6e6e4.webp", "steps": [{"img": "img/i/95d8bd9e9f3d.webp", "label": "Первая версия", "text": "23 октября. Структура из реальных данных: услуги, работы, награды, частые вопросы. Стиль сразу свой: чёрный, марсала, шрифты Unbounded и Golos.", "w": 1600, "h": 1000}, {"img": "img/i/1db01be7b825.webp", "label": "Три первых экрана", "text": "Каждый собран по двум свежим референсам с Made on Tilda. Выбрали тот, где за три секунды понятно, что я делаю и куда нажать.", "w": 1600, "h": 1000}, {"img": "img/i/9822ea4ff7dc.webp", "label": "Подвал", "text": "Четыре варианта последнего экрана, здесь три, которые не прошли. Остались падающие таблетки: соцсети и услуги сыплются сверху, их можно раскидать курсором.", "w": 1600, "h": 1000}, {"img": "img/i/6d2bac950adb.webp", "label": "Заставка", "text": "Кадр в Midjourney, взрыв марсалы и хаки в Seedance 2.5, апскейл в Topaz до 4K. На компьютере ролик 2560×1440, на телефоне облегчённый 1080p.", "w": 1600, "h": 1000}, {"img": "img/i/917076442fac.webp", "label": "Первый экран", "text": "Заголовок про то, что получит клиент: упаковка соцсетей и реклама для бизнеса. Одна главная кнопка в Telegram, вторая спокойнее. Награды строкой ниже.", "w": 1600, "h": 1000}, {"img": "img/i/22ade56ace9a.webp", "label": "Работы", "text": "Шесть разделов вместо бесконечной ленты. Внутри каждого проекты с задачей и шагами, как этот.", "w": 1600, "h": 1000}, {"img": "img/i/0b46f9471fe3.webp", "label": "Цены", "text": "Круги по направлениям: нажали, и открылись цены «от» с тем, что входит. Точную сумму называю после короткого брифа.", "w": 1600, "h": 1000}, {"img": "img/i/d84d4b327a09.webp", "label": "Телефон", "text": "Отдельная вёрстка под 390 px: всё в одну колонку, рассказ о себе свёрнут, круги цен по два в ряд.", "w": 1600, "h": 1000}, {"img": "img/i/7d8db07dfdcd.webp", "label": "Запуск", "text": "Домен, SSL, плашка cookie, политика и согласие на обработку данных. Яндекс Метрика включается только после «Принять». Короткие ссылки /ig, /tg, /vk показывают, из какой соцсети пришёл человек.", "w": 1600, "h": 1000}, {"img": "img/i/38801c335a3d.webp", "label": "Итог", "text": "Пять дней от первой версии до открытия и больше сотни версий. Одна ссылка для шапки профиля, откликов и КП.", "w": 1600, "h": 1000}]}, {"id": "insta", "cat": "feed", "tag": "визуал ленты", "title": "Визуал ленты", "client": "Разные ниши", "task": "Лента под нишу и аудиторию: единый стиль и читаемые обложки. Новый подписчик за пару секунд понимает, что вы продаёте.", "did": ["Стиль ленты", "Обложки постов", "Шаблоны", "Сетка 3×N"], "cover": "img/i/dd6bc7334c92.webp", "steps": [{"img": "img/i/164d4358e71c.webp", "label": "Для бренда косметики GEMEVAR", "text": "", "w": 500, "h": 889}, {"img": "img/i/6be59be465d7.webp", "label": "Для инклюзивного кафе «Теплица»", "text": "", "w": 500, "h": 889}, {"img": "img/i/18c162d14bc3.webp", "label": "Для инклюзивного кафе «Теплица»", "text": "", "w": 500, "h": 889}, {"img": "img/i/f2c333cd41fd.webp", "label": "Для инклюзивного кафе «Теплица»", "text": "", "w": 500, "h": 889}, {"img": "img/i/6f8649539776.webp", "label": "Для спа-отеля Aleksander", "text": "", "w": 500, "h": 889}, {"img": "img/i/71c6dd27c866.webp", "label": "Для спа-отеля Aleksander", "text": "", "w": 500, "h": 889}, {"img": "img/i/f5c1a224a975.webp", "label": "Для ЛОР-хирурга", "text": "", "w": 500, "h": 889}, {"img": "img/i/2b853326baac.webp", "label": "Для wellness-отеля Revita", "text": "", "w": 500, "h": 889}, {"img": "img/i/ed1f61812865.webp", "label": "Для wellness-отеля Revita", "text": "", "w": 500, "h": 889}, {"img": "img/i/a4faf6037c88.webp", "label": "Для wellness-отеля Revita", "text": "", "w": 500, "h": 889}, {"img": "img/i/4e494c1a258a.webp", "label": "Для wellness-отеля Revita", "text": "", "w": 500, "h": 889}, {"img": "img/i/df4c84dabb8f.webp", "label": "Для wellness-отеля Revita", "text": "", "w": 500, "h": 889}, {"img": "img/i/ebb638549193.webp", "label": "Для event-агентства MAY", "text": "", "w": 500, "h": 889}, {"img": "img/i/9c0cb7755c4d.webp", "label": "Для event-агентства MAY", "text": "", "w": 500, "h": 889}, {"img": "img/i/3aa7c0e3554f.webp", "label": "Для event-агентства MAY", "text": "", "w": 500, "h": 889}, {"img": "img/i/7a492e646f60.webp", "label": "Для мебельной фабрики InCOS", "text": "", "w": 500, "h": 889}, {"img": "img/i/267dc72d0683.webp", "label": "Для клиники косметологии", "text": "", "w": 500, "h": 889}, {"img": "img/i/684408058379.webp", "label": "Для клиники косметологии", "text": "", "w": 500, "h": 889}, {"img": "img/i/2275107ade52.webp", "label": "Для эксперта", "text": "", "w": 500, "h": 889}, {"img": "img/i/b438426f9250.webp", "label": "Для бренда косметики Casmara", "text": "", "w": 500, "h": 889}, {"img": "img/i/f6c295c27cbd.webp", "label": "Для бара", "text": "", "w": 500, "h": 889}, {"img": "img/i/e03a263133a2.webp", "label": "Для ведущего", "text": "", "w": 500, "h": 889}, {"img": "img/i/db67a389a731.webp", "label": "Для ведущего", "text": "", "w": 500, "h": 889}, {"img": "img/i/1a4492dc6054.webp", "label": "Для музыкальной студии ProSvet", "text": "", "w": 500, "h": 889}, {"img": "img/i/160bbd0b8a2a.webp", "label": "Для эксперта-маркетолога", "text": "", "w": 500, "h": 889}, {"img": "img/i/1ee5205e7983.webp", "label": "Для косметолога", "text": "", "w": 500, "h": 889}, {"img": "img/i/7674528aaa24.webp", "label": "Для колориста", "text": "", "w": 500, "h": 889}, {"img": "img/i/be7b3a4e3556.webp", "label": "Для колориста", "text": "", "w": 500, "h": 889}, {"img": "img/i/5a53f9513b32.webp", "label": "Для тренера по вумфит", "text": "", "w": 500, "h": 889}, {"img": "img/i/0a599b31ff1b.webp", "label": "Для бренда косметики SACO", "text": "", "w": 500, "h": 889}, {"img": "img/i/83bf2f4c6541.webp", "label": "Для студии лазерной эпиляции", "text": "", "w": 500, "h": 889}, {"img": "img/i/75fc0f58fdd1.webp", "label": "Для школы танцев", "text": "", "w": 500, "h": 889}, {"img": "img/i/a2152b6be049.webp", "label": "Для бьюти-студии", "text": "", "w": 500, "h": 889}, {"img": "img/i/deba59f452b7.webp", "label": "Для бьюти-студии", "text": "", "w": 500, "h": 889}, {"img": "img/i/994c94642b2a.webp", "label": "Для салона красоты", "text": "", "w": 500, "h": 889}], "kind": "gallery"}, {"id": "vk", "cat": "vk", "tag": "вконтакте", "title": "Оформление ВКонтакте", "client": "Разные ниши", "task": "Упаковка сообщества под ключ: обложка, аватар, меню, виджеты и мобильная версия.", "did": ["Обложка", "Меню", "Виджеты", "Мобильная версия"], "cover": "img/i/e0e093ce8399.webp", "steps": [{"img": "img/i/e61552255dcb.webp", "label": "Для тату-мастера", "text": "", "w": 500, "h": 889}, {"img": "img/i/1dfb32d5d230.webp", "label": "Для колориста", "text": "", "w": 500, "h": 889}, {"img": "img/i/9f2c4675d6d7.webp", "label": "Для студии наращивания волос", "text": "", "w": 500, "h": 889}, {"img": "img/i/7de1b5ceb74c.webp", "label": "Для детского центра", "text": "", "w": 500, "h": 889}, {"img": "img/i/c7f7dbd740f1.webp", "label": "Для турагентства", "text": "", "w": 500, "h": 889}, {"img": "img/i/8c32683c5d95.webp", "label": "Для диджея", "text": "", "w": 500, "h": 889}, {"img": "img/i/48766548011a.webp", "label": "Для центра косметологии", "text": "", "w": 500, "h": 889}, {"img": "img/i/13673d8cf670.webp", "label": "Для студии видеопродакшна", "text": "", "w": 500, "h": 889}, {"img": "img/i/089c33ef07fb.webp", "label": "Для бьюти-студии", "text": "", "w": 500, "h": 889}, {"img": "img/i/a0fe4fadf93e.webp", "label": "Для медиашколы", "text": "", "w": 500, "h": 889}, {"img": "img/i/d28dd794bd31.webp", "label": "Для магазина автоаксессуаров", "text": "", "w": 500, "h": 889}, {"img": "img/i/b1067b66d35f.webp", "label": "Для школы танцев", "text": "", "w": 500, "h": 889}, {"img": "img/i/c765f07afb89.webp", "label": "Для тату-студии", "text": "", "w": 500, "h": 889}, {"img": "img/i/9abf9c173d4d.webp", "label": "Для мебельной фабрики", "text": "", "w": 500, "h": 889}, {"img": "img/i/558ca56f008a.webp", "label": "Для спортивного клуба", "text": "", "w": 500, "h": 889}, {"img": "img/i/bad3465f74d7.webp", "label": "Для бани и бара", "text": "", "w": 500, "h": 889}, {"img": "img/i/00fff6f1913f.webp", "label": "Для магазина электроники", "text": "", "w": 500, "h": 889}, {"img": "img/i/2ff96fe826ff.webp", "label": "Для детского клуба", "text": "", "w": 500, "h": 889}, {"img": "img/i/3d359ef21a76.webp", "label": "Для студии массажа и спа", "text": "", "w": 500, "h": 889}, {"img": "img/i/1e039a59615c.webp", "label": "Для франшизы массажного кабинета", "text": "", "w": 500, "h": 889}, {"img": "img/i/e7697c7754c5.webp", "label": "Для частного детского сада", "text": "", "w": 500, "h": 889}, {"img": "img/i/ed96ae323edf.webp", "label": "Для студии эпиляции", "text": "", "w": 500, "h": 889}, {"img": "img/i/890b1e7a7524.webp", "label": "Для эксперта по недвижимости", "text": "", "w": 500, "h": 889}, {"img": "img/i/03b678b96747.webp", "label": "Для детского центра", "text": "", "w": 500, "h": 889}, {"img": "img/i/bbac9903d852.webp", "label": "Для мастера перманентного макияжа", "text": "", "w": 500, "h": 889}, {"img": "img/i/6913b4a36118.webp", "label": "Для врача-косметолога", "text": "", "w": 500, "h": 889}, {"img": "img/i/38172d292da0.webp", "label": "Для студии лазерной эпиляции", "text": "", "w": 500, "h": 889}, {"img": "img/i/de2f5a6cc349.webp", "label": "Для визажиста-стилиста", "text": "", "w": 500, "h": 889}, {"img": "img/i/c3d5dbc5b4fd.webp", "label": "Для клиники косметологии", "text": "", "w": 500, "h": 889}, {"img": "img/i/090cf3ad085a.webp", "label": "Для ателье", "text": "", "w": 500, "h": 889}], "kind": "gallery"}, {"id": "carousels", "cat": "carousel", "tag": "карусели", "title": "Карусели", "client": "Застройщик, wellness-отель, ресторан, клиники, ивент-агентство", "task": "Карусели под задачу бизнеса: рассказать о компании, показать квартиры, вовлечь игрой, продать ретрит. На каждом мокапе одна карусель, слайды по порядку.", "did": ["Структура", "Дизайн слайдов", "Тексты на слайдах"], "cover": "img/i/1e98ca304df6.webp", "kind": "gallery", "unit": ["карусель", "карусели", "каруселей"], "steps": [{"img": "media/2b91dbc31af40f0bd61c141c3091998c.jpg", "label": "Wellness-отель Revita · игра «не листай»", "text": "", "w": 720, "h": 1280}, {"img": "media/f97b80aef895968ea47414c058f26cdb.jpg", "label": "Застройщик «Ваш выбор» · о компании", "text": "", "w": 720, "h": 1280}, {"img": "media/a83b69c020dbc05d52f14b01eef18980.jpg", "label": "Клиника косметологии · новогодние акции", "text": "", "w": 720, "h": 1280}, {"img": "media/953c9606d06fbafd0fbe448a007dfb08.jpg", "label": "Застройщик «Ваш выбор» · наши ЖК", "text": "", "w": 720, "h": 1280}, {"img": "media/434475d38c48a6278981f704f860af86.jpg", "label": "Ресторан Donatela · завтраки", "text": "", "w": 720, "h": 1280}, {"img": "media/6ff119b33f59c36a846fdf2f7eb11c30.jpg", "label": "Застройщик «Ваш выбор» · истории жильцов", "text": "", "w": 720, "h": 1280}, {"img": "media/34ec6876a0b2383b8c71eea3754145e3.jpg", "label": "Агентство МАЙ · корпоратив в советском стиле", "text": "", "w": 720, "h": 1280}, {"img": "media/b6d71f8d3da5c7ecfc67573917888b7b.jpg", "label": "Застройщик «Ваш выбор» · премиум до 10 млн", "text": "", "w": 720, "h": 1280}, {"img": "media/f408f082ddc438d3ecf4c5dc6b0d8bcb.jpg", "label": "Wellness-отель Revita · ретрит", "text": "", "w": 720, "h": 1280}, {"img": "media/249f54ac8f026ba25df294cd41779057.jpg", "label": "Застройщик «Ваш выбор» · ипотека", "text": "", "w": 720, "h": 1280}, {"img": "media/2a14d54d6a180dc4d08ebad9a758d3de.jpg", "label": "Медицинский центр · ошибки в общении с пациентами", "text": "", "w": 720, "h": 1280}, {"img": "media/19ecac646df2dbbca2ae83e102e3ad6f.jpg", "label": "Застройщик «Ваш выбор» · двухуровневые квартиры", "text": "", "w": 720, "h": 1280}, {"img": "media/5ca3f4c63135b2456368c478e0d1a3de.jpg", "label": "Wellness-отель Revita · минибар", "text": "", "w": 720, "h": 1280}, {"img": "media/adcd20bfcd29c2db709b49f682db70fa.jpg", "label": "Застройщик «Ваш выбор» · планировки", "text": "", "w": 720, "h": 1280}]}, {"id": "stories", "cat": "stories", "tag": "дизайн сторис", "title": "Дизайн сторис", "client": "Проекты по нишам", "task": "Сторис-серии под задачу бизнеса: рубрики, игры, прогрев к записи. Внутри проекты по клиентам, в каждом вся серия по порядку.", "did": ["Рубрики", "Серии", "Шаблоны"], "cover": "img/i/b84d52808abb.webp", "kind": "gallery", "steps": [{"img": "img/i/ea2ccacf6ed9.webp", "label": "Концепт · студия косметологии ÉLAN", "text": "", "w": 880, "h": 550}, {"img": "img/i/ad8e734af845.webp", "label": "Клиника косметологии «Эстетика»", "text": "2 серии: гороскоп на выходные и таро-игра", "w": 880, "h": 550}, {"img": "media/6fa56bf8fd73d2c9f98a83576802b353.jpg", "label": "Клиника Skin Doctor", "text": "4 серии: сигналы кожи, очищение, SMAS-лифтинг, разбор результата", "w": 880, "h": 550}], "folders": [{"title": "Концепт · студия косметологии ÉLAN", "steps": [{"img": "img/i/d545032806f0.webp", "label": "Обложка с датами", "text": "", "w": 619, "h": 1100}, {"img": "img/i/e178149a97ed.webp", "label": "Как проходит визит", "text": "", "w": 619, "h": 1100}, {"img": "img/i/6f88c75241ca.webp", "label": "Три эффекта и опрос", "text": "", "w": 619, "h": 1100}, {"img": "img/i/a4f891db2a92.webp", "label": "Окна записи", "text": "", "w": 619, "h": 1100}]}, {"title": "Клиника косметологии «Эстетика»", "steps": [{"img": "img/i/fcda19b52b6a.webp", "label": "Гороскоп на выходные", "text": "", "w": 528, "h": 660}, {"img": "img/i/eed81ea4acee.webp", "label": "Таро-игра", "text": "", "w": 528, "h": 660}]}, {"title": "Клиника Skin Doctor", "steps": [{"img": "media/f1747139c591c7215aa47007ed09fb77.jpg", "label": "Когда кожа просит помощи · процедуры для тонуса", "text": "", "w": 720, "h": 1280}, {"img": "media/260830e6ebac8e12cf39dc265e18df5f.jpg", "label": "Очищение и восстановление · когда нужна процедура", "text": "", "w": 720, "h": 1280}, {"img": "media/7e55b72ecd0df2165b468de418efcb7a.jpg", "label": "SMAS-лифтинг и домашний уход", "text": "", "w": 720, "h": 1280}, {"img": "media/a9fa1ff0c2c9302dce34c17e5427fc20.jpg", "label": "Почему нет результата · набор моделей", "text": "", "w": 720, "h": 1280}]}]}, {"id": "banners", "cat": "banners", "tag": "баннеры и посты", "title": "Баннеры и посты", "client": "Бренды, компании, клиники", "task": "Рекламные баннеры, посты и обложки: акции, новогодние кампании, анонсы событий. Выгода и смысл читаются за секунду.", "did": ["Посты", "Баннеры", "Рекламные креативы"], "cover": "media/4eef8782209fa837380b2d522dc283ca.jpg", "kind": "gallery", "steps": [{"img": "media/4d26d83b3d98d67cc802b90886b9d2df.jpg", "label": "БАД Anagran · новогодние посты", "text": "", "w": 720, "h": 1280}, {"img": "media/f44ed00bc72bfb3795321e557b3dc7b0.jpg", "label": "Anagran и Reishi Lab · посты о продукте", "text": "", "w": 720, "h": 1280}, {"img": "media/3b9dca20681056971c7a8efe9a2cb2c3.jpg", "label": "Anagran и Reishi Lab · баннеры", "text": "", "w": 720, "h": 1280}, {"img": "media/4f32708e0fe3e2a1f5c430d5a5d53432.jpg", "label": "Компания DS · новогодние баннеры", "text": "", "w": 720, "h": 1280}, {"img": "media/0e9cb267d7a47ecbec8175bc5695009a.jpg", "label": "Стоматология АСГ · баннеры акций", "text": "", "w": 720, "h": 1280}]}, {"id": "print", "cat": "print", "tag": "полиграфия", "title": "Полиграфия", "client": "Клиники, кафе, фестиваль, спортклуб, бьюти", "task": "Макеты для печати под ключ: от идеи до файла для типографии, с вылетами, цветами и шрифтами.", "did": ["Афиши и баннеры A1", "Буклеты и флаеры", "Сертификаты и купоны", "Прайсы"], "cover": "img/i/29b995d6a51e.webp", "steps": [{"img": "img/i/8d5bf94724a8.webp", "label": "Концепт · афиша показа мод", "text": "", "w": 738, "h": 1100}, {"img": "img/i/217acc139f7f.webp", "label": "Концепт · афиша винного вечера", "text": "", "w": 738, "h": 1100}, {"img": "img/i/bf2c72499bdf.webp", "label": "Концепт · афиша выставки скульптуры", "text": "", "w": 738, "h": 1100}, {"img": "img/i/18d025661da1.webp", "label": "Буклет-книжка для городского экофестиваля", "text": "", "w": 880, "h": 660}, {"img": "img/i/1d8f8b12f22b.webp", "label": "Подарочный сертификат для кафе", "text": "", "w": 880, "h": 660}, {"img": "img/i/5c0d3989d00c.webp", "label": "Флаеры-евро для кафе", "text": "", "w": 880, "h": 660}, {"img": "media/42b7fb5838873a9ae28d237d09939ee7.jpg", "label": "Флаеры A4 для стоматологии", "text": "", "w": 880, "h": 660}, {"img": "img/i/5870024bd177.webp", "label": "Листовка «Счастливый билет» для стоматологии", "text": "", "w": 880, "h": 660}, {"img": "img/i/c026e335e2a6.webp", "label": "Флаеры для детского клуба", "text": "", "w": 880, "h": 660}, {"img": "img/i/4e0e77ca8ce1.webp", "label": "Сертификаты и диплом для спортклуба", "text": "", "w": 880, "h": 660}, {"img": "img/i/81d7be889b92.webp", "label": "Сертификат для студии эстетики", "text": "", "w": 880, "h": 660}, {"img": "img/i/d987df5a4ba0.webp", "label": "Подарочный сертификат для бьюти-студии", "text": "", "w": 880, "h": 660}, {"img": "img/i/606d71740792.webp", "label": "Купоны для бренда косметики и бьюти-студии", "text": "", "w": 880, "h": 660}, {"img": "img/i/9a5c1e02fb74.webp", "label": "Прайс для массажного салона", "text": "", "w": 880, "h": 660}, {"img": "img/i/98d388007433.webp", "label": "Двусторонний флаер для бьюти-студии", "text": "", "w": 880, "h": 660}, {"img": "media/73f13c38059e05c68bf37fd24702e94a.jpg", "label": "Сертификат участника Fashion Week by BYK KIDS", "text": "", "w": 880, "h": 660}, {"img": "img/i/cbe58ee38f6c.webp", "label": "Афиша A3 для экофестиваля", "text": "", "w": 880, "h": 660}, {"img": "img/i/1123310b644b.webp", "label": "Баннеры A1 для спортклуба", "text": "", "w": 880, "h": 660}, {"img": "img/i/c59d48c1bd77.webp", "label": "Баннер A1 к новогодней ёлке", "text": "", "w": 880, "h": 660}, {"img": "media/fe867cde013a50fad1b4e93c56594e5b.jpg", "label": "Афиша «Новогодний малышник» для детского клуба", "text": "", "w": 880, "h": 660}, {"img": "media/86e43af07c648d76648fa13efa9e1cf4.jpg", "label": "Афиша новогодней вечеринки в стиле Гарри Поттера", "text": "", "w": 880, "h": 660}, {"img": "media/9112936a287f6bac8295bc349dcb9087.jpg", "label": "Афиша открытия массажного салона Time for Body", "text": "", "w": 880, "h": 660}, {"img": "media/1eb0466e990edde2e6827d25ea785209.jpg", "label": "Сертификат об окончании курса «Хиромассаж лица»", "text": "", "w": 880, "h": 660}], "kind": "gallery"}, {"id": "bizcards", "cat": "bizcards", "tag": "визитки", "title": "Визитки", "client": "Стоматология, косметолог, массажный салон", "task": "Визитки с двух сторон: лицо держит бренд, оборот ведёт к записи. Адрес, контакты, QR.", "did": ["Лицо", "Оборот", "Подготовка к печати"], "cover": "img/i/2c0e1702ef3b.webp", "steps": [{"img": "media/806a4a0643157b354f0848b1f6cb9987.jpg", "label": "Визитка для стоматологической клиники", "text": "", "w": 880, "h": 660}, {"img": "media/c4140d6f15246932d585e93a4e98198f.jpg", "label": "Визитка для врача-косметолога", "text": "", "w": 880, "h": 660}, {"img": "media/feb901f46d9107debf823a1d97b2c07a.jpg", "label": "Визитка для массажного салона Time for Body", "text": "", "w": 880, "h": 660}], "kind": "gallery"}, {"id": "slides", "cat": "slides", "tag": "презентации", "title": "Презентации", "client": "Вебинары, франшизы, эксперты", "task": "Презентации, которые держат внимание: структура, визуал и акценты на цифрах и выгодах.", "did": ["Структура", "Дизайн слайдов", "Инфографика"], "cover": "img/i/6dbbcd2bfcb1.webp", "steps": [{"img": "img/i/138ea3e65a80.webp", "label": "Концепт · презентация бренда одежды MAREN", "text": "", "w": 880, "h": 660}, {"img": "img/i/6da8b7df8dfb.webp", "label": "Презентация франшизы для сети студий массажа", "text": "", "w": 880, "h": 660}, {"img": "img/i/dd5045c54130.webp", "label": "Вебинар для турагентства", "text": "", "w": 880, "h": 660}, {"img": "img/i/e35ce44b12e2.webp", "label": "Вебинар для курса о беременности", "text": "", "w": 880, "h": 660}, {"img": "img/i/968cc6b623b6.webp", "label": "Слайды для психолога", "text": "", "w": 880, "h": 660}, {"img": "media/5e709cba655979f454b60de429053573.jpg", "label": "Партнёрство с фитнес-клубами для Anagran", "text": "", "w": 880, "h": 660}, {"img": "media/c7e2f253479a18c6b930e7d677d4891a.jpg", "label": "Предложение для сети фитнес-клубов DDX", "text": "", "w": 880, "h": 660}, {"img": "media/24ca90910e6e1545e54b99cc59ed0d61.jpg", "label": "Каталог косметики Reishi Lab", "text": "", "w": 880, "h": 660}, {"img": "media/3accdc3570e78798552383e83a656ff3.jpg", "label": "Презентация Fashion Week by BYK KIDS", "text": "", "w": 880, "h": 660}, {"img": "media/2eb2697e22a84e3b44f154a9fb947268.jpg", "label": "Презентация «Ресурсы пресной воды на Земле»", "text": "", "w": 880, "h": 660}], "kind": "gallery"}, {"id": "guides", "cat": "guides", "tag": "гайды", "title": "Гайды", "client": "Клиники и бренды косметики", "task": "Гайды и PDF-лид-магниты: полезный контент в фирменном стиле, который хочется сохранить.", "did": ["Структура", "Вёрстка", "Инфографика"], "cover": "img/i/fb618efc0455.webp", "steps": [{"img": "img/i/17f6b7423e6c.webp", "label": "Концепт · гайд косметолога «Уход за кожей зимой»", "text": "", "w": 821, "h": 1100}, {"img": "img/i/239fb0b6664a.webp", "label": "Гайд по продукции для бренда косметики", "text": "", "w": 880, "h": 660}, {"img": "img/i/f996511907de.webp", "label": "Гайд для косметолога", "text": "", "w": 880, "h": 660}, {"img": "img/i/d77903db4dcd.webp", "label": "Гайд «Пигментация» для клиники", "text": "", "w": 880, "h": 660}, {"img": "media/a4a5ab5c0701ceb74d56c58ed30c83c9.jpg", "label": "Гайд «Как покупать продукты» для нутрициолога", "text": "", "w": 880, "h": 660}, {"img": "media/ed5e584a6abdb4570a1cd566978756dc.jpg", "label": "Гайд «Всё о жирах» для нутрициолога", "text": "", "w": 880, "h": 660}, {"img": "media/f7e3ece759f0057c0c9f8767bfa94813.jpg", "label": "Гайд по пептидам для клиники «Скин доктор»", "text": "", "w": 880, "h": 660}], "kind": "gallery"}, {"id": "brief", "cat": "brief", "tag": "тз и концепции", "title": "ТЗ и визуальные концепции", "client": "Для фотографа и съёмки", "task": "Техническое задание на съёмку: концепция, палитра, референсы и шот-лист. Фотограф снимает ровно то, что нужно бренду.", "did": ["Концепция", "Мудборд", "Шот-лист"], "cover": "img/i/acb9dab3efb9.webp", "steps": [{"img": "img/i/9cae0f4048dc.webp", "label": "ТЗ на предметную съёмку для бренда косметики", "text": "", "w": 880, "h": 660}, {"img": "img/i/9482d2b313ce.webp", "label": "ТЗ на съёмку для косметолога", "text": "", "w": 880, "h": 660}, {"img": "img/i/e523a38747cd.webp", "label": "ТЗ на съёмку для студии эстетики", "text": "", "w": 880, "h": 660}, {"img": "media/0e003a6fc09e4a37175d4ee369f0f9ce.jpg", "label": "Instagram-брендбук для эксперта", "text": "", "w": 880, "h": 660}, {"img": "media/6b57220666d7484050daddea40ff0382.jpg", "label": "Визуальная концепция для бальзама Болотова", "text": "", "w": 880, "h": 660}, {"img": "media/f97b7c77bc7ac85304065624f07a4f59.jpg", "label": "Визуальная концепция сторис для клиники «Эстетика»", "text": "", "w": 880, "h": 660}, {"img": "media/b7cd15eb3e1ff95251e2ea2bdd6ffae4.jpg", "label": "ТЗ на предметную съёмку для Anagran", "text": "", "w": 880, "h": 660}], "kind": "gallery"}, {"id": "maren", "cat": "cards", "tag": "карточки", "title": "MAREN · концепт", "client": "Одежда, сумки, косметика · Wildberries и Ozon", "task": "Концепт карточек для премиального бренда: спокойная палитра, крупная типографика и предметная съёмка без студии — карточка выглядит как страница журнала.", "did": ["Референсы", "Сценарии кадров", "Nano Banana Pro"], "kind": "gallery", "unit": ["карточка", "карточки"], "steps": [{"img": "img/i/4e0f090cb8e3.webp", "label": "Кожаный жакет · на модели", "text": "", "w": 821, "h": 1100}, {"img": "img/i/1b21fee9e928.webp", "label": "Сумка · выноски с деталями", "text": "", "w": 821, "h": 1100}, {"img": "img/i/6d2dea556e6e.webp", "label": "Сыворотка · предметная съёмка", "text": "", "w": 821, "h": 1100}], "cover": "img/i/b5d97cae5828.webp"}, {"id": "vitdaymax", "cat": "cards", "tag": "карточки", "title": "VitDayMax", "client": "Магний для детей, Wildberries", "task": "Сделать продающие карточки для Wildberries, когда у клиента есть только фото банки на белом фоне.", "did": ["Разбор ниши", "Сценарии кадров", "AI-фотосъёмка", "8 слайдов 1800×2400"], "cover": "img/i/60448cbd807a.webp", "steps": [{"img": "img/i/c9f798d4117a.webp", "label": "Что было", "text": "Одна банка на белом фоне. Ни лайфстайла, ни сцен, ни рендеров.", "w": 386, "h": 559}, {"img": "img/i/bd34272989ca.webp", "label": "Главный слайд", "text": "Крупный заголовок, возраст 3+ и уютная сцена со спящим ребёнком. Категория понятна за секунду в выдаче.", "w": 675, "h": 900}, {"img": "img/i/568b0338dccc.webp", "label": "Второй вариант", "text": "Главный слайд под сезон «в школу и детский сад»: тот же товар, другой повод купить.", "w": 675, "h": 900}, {"img": "img/i/3cfc2a648c16.webp", "label": "Польза", "text": "Один слайд, одна мысль: что даёт магний ребёнку.", "w": 675, "h": 900}, {"img": "img/i/9f31e00f06de.webp", "label": "Дозировка", "text": "46 мг в одной пастилке и таблица суточной нормы. Ответ на вопрос мамы до того, как она его задаст.", "w": 675, "h": 900}, {"img": "img/i/180f9e8675b7.webp", "label": "Формат", "text": "Ребёнок с мармеладным мишкой: детям нравится, родителю спокойно.", "w": 675, "h": 900}, {"img": "img/i/6ba6534e546b.webp", "label": "Упаковка", "text": "Крышка, мембрана, непрозрачная банка. Снимаем страх «а вдруг вскрыто».", "w": 675, "h": 900}, {"img": "img/i/4cb58197e385.webp", "label": "Итог", "text": "8 слайдов в одной системе цвета и шрифтов.", "w": 675, "h": 900}]}]</script>
+<style>
+/* ---------- кейс: обложка в сетке ---------- */
+.cover{display:block;width:100%;padding:0;border:0;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
+.cover .slot{transition:border-color .3s}
+.cover .slot img{object-position:50% 22%;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.cover .slot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,5,6,0) 35%,rgba(6,5,6,.88))}
+.cover-t{position:absolute;left:clamp(16px,2.4vw,28px);right:clamp(16px,2.4vw,28px);bottom:clamp(16px,2.4vw,26px);z-index:1;display:flex;flex-direction:column;gap:6px}
+.case .cover-t .tag{margin-top:0;color:var(--marsala-hi)}
+.cover-t b{font:500 clamp(1.5rem,3vw,2.6rem)/1.02 var(--display);letter-spacing:-.02em;text-wrap:balance}
+.cover-t i{font-style:normal;font-size:.85rem;color:var(--mute)}
+.cover:hover .slot,.cover:focus-visible .slot{border-color:var(--marsala-hi)}
+.cover:hover .slot img{transform:scale(1.04)}
+.case .task{margin-top:14px}
+.more{display:inline-block;margin-top:10px;font-size:.85rem;color:var(--marsala-hi)}
+.more::after{content:" →";transition:margin .2s}
+.cover:hover~.more::after{margin-left:4px}
+
+/* ---------- кейс: окно с каруселью ---------- */
+.cv{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.cv::before{content:"";position:fixed;right:-10vw;top:-10vh;width:70vw;height:80vh;pointer-events:none;background:radial-gradient(ellipse,rgba(140,43,58,.35),transparent 65%)}
+.cv-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;height:64px;padding:0 var(--gut);background:linear-gradient(rgba(6,5,6,.95),rgba(6,5,6,0))}
+.cv-x{height:40px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:500 .85rem var(--body);cursor:pointer}
+.cv-x:hover{border-color:var(--ink)}
+.cv-head{position:relative;display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,4vw,64px);align-items:end;padding:8px var(--gut) clamp(40px,6vw,72px);max-width:1440px;margin:0 auto}
+.cv-img{aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line)}
+.cv-img img{width:100%;height:100%;object-fit:cover}
+.cv-info .tag{color:var(--marsala-hi)}
+.cv-info h2{margin-top:10px;font-size:clamp(2.4rem,6.4vw,5.6rem)}
+.cv-info .client{margin-top:10px;color:var(--mute)}
+.cv-info dl{margin:clamp(24px,3vw,40px) 0 0;display:grid;gap:18px}
+.cv-info dt{font-size:.78rem;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
+.cv-info dd{margin:6px 0 0;max-width:46ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{padding:6px 12px;border:1px solid rgba(208,86,106,.45);background:rgba(140,43,58,.2);font-size:.82rem}
+
+.cv-steps{position:relative;padding:0 0 clamp(48px,6vw,80px)}
+.cv-steps-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:0 var(--gut) 18px;max-width:1440px;margin:0 auto;border-top:1px solid var(--line);padding-top:22px}
+.cv-steps-top h3{font:500 clamp(1.2rem,2vw,1.6rem) var(--display)}
+.nav2{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums;color:var(--mute);font-size:.9rem}
+.nav2 button{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);font-size:1.1rem;cursor:pointer}
+.nav2 button:hover:not(:disabled){background:var(--marsala);border-color:var(--marsala-hi)}
+.nav2 button:disabled{opacity:.3;cursor:default}
+#cvPlay{font-size:.8rem;letter-spacing:-.05em}
+.track.auto{scroll-snap-type:none;scroll-behavior:auto}
+.step-s{cursor:pointer;margin:0}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,5,6,.96);display:flex;flex-direction:column}.lb[hidden]{display:none!important}.lb-stage{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)}.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;box-shadow:0 20px 60px rgba(0,0,0,.6)}.lb.zoom .lb-stage{align-items:flex-start;justify-content:flex-start}.lb.zoom .lb-stage img{max-width:none;max-height:none;width:min(1800px,180vw);cursor:zoom-out;margin:auto}.lb-bar{display:flex;align-items:center;gap:10px;justify-content:flex-end;padding:12px clamp(12px,3vw,40px) calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}.lb-n{margin-right:auto;color:var(--mute);font-variant-numeric:tabular-nums}.lb-bar button{height:44px;min-width:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:500 .95rem var(--body);cursor:pointer}.lb-bar button:hover{border-color:var(--marsala-hi)}body.lb-on{overflow:hidden}.step-s .pic img{cursor:zoom-in}
+.secs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,24px);margin-top:clamp(28px,4vw,48px)}.secs .sec:first-child{grid-column:1/-1}.sec{position:relative;display:block;padding:0;border:1px solid var(--line);background:none;cursor:pointer;overflow:hidden;text-align:left;color:var(--ink)}.sec img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}.sec:hover img{transform:scale(1.03)}.sec:hover{border-color:var(--marsala-hi)}.sec-t{position:absolute;right:clamp(14px,2vw,26px);bottom:clamp(12px,2vw,22px);display:flex;gap:12px;align-items:center}.sec-t b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.sec-t i{font-style:normal;font-size:.85rem;padding:8px 14px;border:1px solid rgba(236,226,210,.5);border-radius:999px;background:rgba(10,8,8,.25);backdrop-filter:blur(6px)}.crumb{display:flex;align-items:center;gap:16px;margin-top:clamp(24px,3vw,40px)}.crumb span{color:var(--mute);font-size:.92rem}.secs[hidden],.crumb[hidden],.cases[hidden]{display:none!important}@media (max-width:760px){.secs{grid-template-columns:1fr}}.rings{display:flex;justify-content:center;flex-wrap:wrap;margin:clamp(28px,4vw,52px) 0 clamp(20px,3vw,36px);padding-left:clamp(30px,4vw,60px)}.ring{position:relative;width:clamp(150px,19vw,250px);aspect-ratio:1;margin-left:clamp(-60px,-4vw,-30px);border-radius:50%;border:1px dashed rgba(236,226,210,.55);background:transparent;color:var(--ink);cursor:pointer;overflow:hidden;font:500 clamp(.7rem,1vw,.85rem) var(--body);letter-spacing:.14em;text-transform:uppercase;transition:border-color .3s}.ring::before{content:'';position:absolute;inset:0;background:var(--bg) 78% center/260% auto;opacity:0;transform:scale(1.15);transition:opacity .45s,transform .9s cubic-bezier(.16,1,.3,1)}.ring::after{content:'';position:absolute;inset:0;background:rgba(10,7,8,.62);opacity:0;transition:opacity .45s}.ring span{position:relative;z-index:1;display:block;padding:0 16%;line-height:1.35}.ring:hover::before{opacity:1;transform:scale(1)}.ring:hover::after{opacity:1}.ring.on{border-style:solid;border-color:var(--marsala-hi);z-index:2}.ring:hover{z-index:3}
+.ring span i{display:block;margin-top:8px;font-style:normal;font-size:.72em;letter-spacing:.1em;color:var(--marsala-hi)}
+.ring.hint{border-style:solid;border-color:var(--marsala-hi);transition:border-color .2s}.svc[hidden]{display:none}
+.svc-promo{border:1px solid var(--marsala-hi);border-radius:4px;padding:0 clamp(16px,2.4vw,28px) 6px;background:linear-gradient(135deg,rgba(140,43,58,.22),rgba(140,43,58,.04))}
+.svc-promo .svc-g{padding-top:22px}
+.svc-promo .row:last-child{border-bottom:0}
+@media (max-width:760px){.rings{padding-left:40px}.ring{width:44vw;margin-left:-40px;margin-top:-18px}}
+.step-s video{height:100%;width:auto;display:block;background:#000}
+.cv-proj[hidden],.cv-back[hidden],#cvPlay[hidden]{display:none!important}
+.cv-proj{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(16px,2.4vw,32px);padding:0 var(--gut) 22px;max-width:1440px;margin:0 auto}
+.cv-proj span{display:block;margin-bottom:6px;font-size:.78rem;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
+.cv-proj p{color:var(--mute);font-size:.93rem}
+.cv-proj .stack{display:flex;flex-wrap:wrap;gap:6px}
+.cv-proj i{font-style:normal;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:.82rem}
+@media (max-width:760px){.cv-proj{grid-template-columns:1fr}.step-s video{width:78vw;height:auto}}
+.cv-steps.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,340px);align-items:start}
+.cv-steps.proj .cv-steps-top{grid-column:1/-1}
+.cv-steps.proj .track{grid-column:1;grid-row:2;min-width:0}
+.cv-steps.proj .cv-proj{grid-column:2;grid-row:2;grid-template-columns:1fr;gap:22px;padding:0 var(--gut) 0 8px;margin:0;align-content:start;border-left:1px solid var(--line);padding-left:22px}
+@media (max-width:860px){.cv-steps.proj{display:block}.cv-steps.proj .cv-proj{border-left:0;padding:18px var(--gut) 0}}
+.cv-back{height:40px;padding:0 16px;margin-right:auto;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:500 .85rem var(--body);cursor:pointer}
+.cv-back:hover{border-color:var(--marsala-hi)}
+.cv-steps-top{flex-wrap:wrap}
+.track{display:flex;gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);padding:0 var(--gut) 12px;scrollbar-width:thin;scrollbar-color:var(--marsala) transparent}
+.step-s{flex:none;scroll-snap-align:start;display:flex;flex-direction:column;gap:14px;width:auto}
+.step-s .pic{height:min(62vh,640px);background:#0e0b0c;border:1px solid var(--line)}
+.step-s img{height:100%;width:auto;max-width:none;object-fit:contain}
+.step-s figcaption{width:0;min-width:100%;max-width:min(100%,44ch);display:flex;flex-direction:column;gap:6px}
+.step-s .n{font:400 .8rem var(--display);color:var(--marsala-hi);font-variant-numeric:tabular-nums}
+.step-s .n b{font-weight:500;color:var(--ink);margin-left:8px;font-family:var(--body);font-size:.95rem}
+.step-s p{color:var(--mute);font-size:.93rem}
+.cv-foot{display:flex;flex-wrap:wrap;gap:12px;padding:0 var(--gut);max-width:1440px;margin:0 auto}
+
+@media (max-width:900px){
+  .cv-head{grid-template-columns:1fr}
+  .step-s .pic{height:auto;width:78vw}
+  .step-s img{width:100%;height:auto;max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){.cover .slot img{transition:none}.track{scroll-behavior:auto}}
+/* обложки целиком, без обрезки: сама картинка + размытая она же на фоне */
+.slot .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(26px) brightness(.42) saturate(1.1);transform:scale(1.2)}
+.slot .fg{position:relative;width:100%;height:100%;object-fit:contain}
+.cover .slot::after{content:none}
+.cover:hover .slot img.fg{transform:scale(1.02)}
+.cover:hover .slot img.bg{transform:scale(1.2)}
+.cover-t{position:static;margin-top:14px}
+.cover-t b{font-size:clamp(1.3rem,2.2vw,1.9rem)}
+body.lock{overflow:hidden}
+</style>
+
+<div class="cv" id="cv" role="dialog" aria-modal="true" aria-labelledby="cvTitle" hidden>
+  <div class="cv-bar"><span class="tag">[ кейс ]</span><button type="button" class="cv-x" id="cvClose">Закрыть ✕</button></div>
+  <div class="cv-head">
+    <div class="cv-img slot"><img class="bg" id="cvCoverBg" alt=""><img class="fg" id="cvCover" alt=""></div>
+    <div class="cv-info">
+      <span class="tag" id="cvTag"></span>
+      <h2 id="cvTitle"></h2>
+      <p class="client" id="cvClient"></p>
+      <dl>
+        <div><dt>Задача</dt><dd id="cvTask"></dd></div>
+        <div><dt>Что сделали</dt><dd class="chips" id="cvDid"></dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="cv-steps">
+    <div class="cv-steps-top">
+      <h3>Как делали</h3>
+      <div class="nav2"><button type="button" id="cvPrev" aria-label="Предыдущий шаг">←</button><span id="cvCount">01 / 07</span><button type="button" id="cvNext" aria-label="Следующий шаг">→</button></div>
+    </div>
+    <div class="track" id="cvTrack" tabindex="0" aria-label="Шаги кейса"></div>
+  </div>
+  <div class="cv-foot">
+    <a class="btn btn-main" href="https://t.me/alenaystinova" target="_blank" rel="noopener">Хочу так же</a>
+    <button type="button" class="btn btn-ghost" id="cvNextCase">Следующий кейс →</button>
+  </div>
+</div>
+
+<script>
+// кейсы: обложки в сетке и окно с каруселью шагов
+(function(){
+  const CASES=JSON.parse(document.getElementById('case-data').textContent);
+  const grid=document.querySelector('.cases');
+  const pl=(n,f)=>f[n%10==1&&n%100!=11?0:n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?1:2];
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  grid.innerHTML=CASES.map((c,i)=>`
+    <article class="case" data-cat="${c.cat}">
+      <button type="button" class="cover" data-i="${i}" aria-label="Открыть кейс ${esc(c.title)}">
+        <div class="slot"><img class="bg" src="${c.cover}" alt=""><img class="fg" src="${c.cover}" alt="" loading="lazy"></div>
+        <div class="cover-t"><span class="tag">[${esc(c.tag)}]</span><b>${esc(c.title)}</b><i>${esc(c.client)}</i></div>
+      </button>
+      <p class="task">${esc(c.task)}</p>
+      <span class="more">${c.kind==='soon'?'работы скоро':c.steps.length+' '+(c.kind==='gallery'?pl(c.steps.length,c.unit||['проект','проекта','проектов']):pl(c.steps.length,['шаг','шага','шагов'])+' в кейсе')}</span>
+    </article>`).join('');
+
+  const $=id=>document.getElementById(id), cv=$('cv'), track=$('cvTrack');
+  let cur=0, last=null;
+  const pad=n=>String(n).padStart(2,'0');
+  function open(i){
+    cur=i; const c=CASES[i];
+    $('cvCover').src=c.cover; $('cvCoverBg').src=c.cover; $('cvTag').textContent='['+c.tag+']';
+    $('cvTitle').textContent=c.title; $('cvClient').textContent=c.client; $('cvTask').textContent=c.task;
+    document.querySelector('.cv-steps-top h3').textContent=c.kind==='soon'?'Работы скоро':c.kind==='gallery'?(c.head||(c.unit?'Вся серия':'Проекты')):'Как делали';
+    $('cvDid').innerHTML=c.did.map(d=>`<span>${esc(d)}</span>`).join('');
+    track.innerHTML=c.steps.map((s,k)=>`
+      <figure class="step-s"><div class="pic">${s.video?`<video src="${s.video}" poster="${s.img}" controls playsinline preload="none" aria-label="${esc(c.title+': '+s.label)}"></video>`:`<img src="${s.img}" width="${s.w}" height="${s.h}" alt="${esc(c.title+': '+s.label)}" loading="lazy">`}</div>
+        <figcaption><span class="n">${pad(k+1)}<b>${esc(s.label)}</b></span>${s.text?`<p>${esc(s.text)}</p>`:''}</figcaption></figure>`).join('');
+    track.scrollLeft=0; cv.scrollTop=0;
+    if(cv.hidden){last=document.activeElement; cv.hidden=false; document.body.classList.add('lock')}
+    count(); $('cvClose').focus();
+  }
+  function close(){cv.hidden=true; document.body.classList.remove('lock'); last&&last.focus()}
+  function idx(){const f=[...track.children];let b=0,d=1e9;f.forEach((el,k)=>{const x=Math.abs(el.offsetLeft-track.offsetLeft-track.scrollLeft-parseFloat(getComputedStyle(track).scrollPaddingLeft||0));if(x<d){d=x;b=k}});return b}
+  function count(){const n=track.querySelectorAll('.step-s:not(.clone)').length||1,k=idx()%n;$('cvCount').textContent=pad(k+1)+' / '+pad(n);$('cvPrev').disabled=track.scrollLeft<4;$('cvNext').disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-4}
+  function go(d){const el=track.children[Math.max(0,Math.min(track.children.length-1,idx()+d))];track.scrollTo({left:el.offsetLeft-track.offsetLeft-parseFloat(getComputedStyle(track).scrollPaddingLeft||0),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+  grid.addEventListener('click',e=>{const b=e.target.closest('.cover');if(b)open(+b.dataset.i)});
+  track.addEventListener('scroll',()=>requestAnimationFrame(count),{passive:true});
+  $('cvPrev').onclick=()=>go(-1); $('cvNext').onclick=()=>go(1);
+  $('cvClose').onclick=close; $('cvNextCase').onclick=()=>open((cur+1)%CASES.length);
+  addEventListener('keydown',e=>{if(cv.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+  addEventListener('resize',()=>{if(!cv.hidden)count()});
+})();
+</script>
+
+<script>
+// карточки в кейсе плывут сами туда и обратно (без копий, поэтому без повторов); стоп: одна кнопка ❚❚/▶, наведение, видео
+(function(){
+  const track=document.getElementById('cvTrack'),cv=document.getElementById('cv'),nav=document.querySelector('.cv-steps-top .nav2');
+  const btn=document.createElement('button');btn.type='button';btn.id='cvPlay';nav.prepend(btn);
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let playing=!reduce,hover=false,hold=0,last=0,pos=null,dir=1;
+  const room=()=>track.scrollWidth-track.clientWidth;
+  function setBtn(){btn.hidden=room()<4;btn.textContent=playing?'❚❚':'▶';btn.setAttribute('aria-label',playing?'Остановить':'Листать');track.classList.toggle('auto',playing&&room()>4)}
+  new MutationObserver(()=>{playing=!reduce;pos=null;dir=1;hold=Date.now()+1800;const z=()=>{track.scrollLeft=0;pos=null};z();requestAnimationFrame(()=>{z();setBtn()})}).observe(track,{childList:true});
+  function tick(t){
+    const dt=last?Math.min(64,t-last):16;last=t;const max=room();
+    if(!cv.hidden&&playing&&!hover&&Date.now()>hold&&max>4){
+      if(pos===null||Math.abs(pos-track.scrollLeft)>3)pos=track.scrollLeft;
+      pos+=dt*.055*dir;
+      if(pos>=max){pos=max;dir=-1;hold=Date.now()+1500}
+      if(pos<=0){pos=0;dir=1;hold=Date.now()+1500}
+      track.scrollLeft=pos;
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  btn.onclick=()=>{playing=!playing;setBtn()};
+  track.addEventListener('mouseenter',()=>hover=true);track.addEventListener('mouseleave',()=>hover=false);
+  const userScroll=()=>{hold=Date.now()+3500;pos=null};
+  const opt={capture:false};opt['pass'+'ive']=true;
+  ['wheel','touchstart'].forEach(e=>track.addEventListener(e,userScroll,opt));
+  ['cvPrev','cvNext'].forEach(id=>document.getElementById(id).addEventListener('click',userScroll));
+  track.addEventListener('play',()=>{playing=false;setBtn()},true);  // смотрят видео: лента стоит
+  addEventListener('keydown',e=>{if(!cv.hidden&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))userScroll()});
+  addEventListener('resize',setBtn);
+  setBtn();
+})();
+</script>
+<script>
+// папки внутри кейса, любой глубины: кейс → (формат) → проект → работы; «← Назад» поднимается на уровень выше
+(function(){
+  const DATA=JSON.parse(document.getElementById('case-data').textContent);
+  const track=document.getElementById('cvTrack'),top=document.querySelector('.cv-steps-top'),h3=top.querySelector('h3');
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const pad=n=>String(n).padStart(2,'0');
+  const back=document.createElement('button');back.type='button';back.className='cv-back';back.hidden=true;top.prepend(back);
+  const info=document.createElement('aside');info.className='cv-proj';info.hidden=true;track.after(info);
+  let path=[];
+  const caseNow=()=>DATA.find(c=>c.title===document.getElementById('cvTitle').textContent)||null;
+  const node=()=>path[path.length-1];
+  function media(s,alt){return s.video?`<video src="${s.video}" poster="${s.img}" controls playsinline preload="none" aria-label="${esc(alt+': '+s.label)}"></video>`:`<img src="${s.img}" width="${s.w||''}" height="${s.h||''}" alt="${esc(alt+': '+s.label)}">`}
+  function fig(s,k,alt){return `<figure class="step-s${s.video?' is-video':''}"><div class="pic">${media(s,alt)}</div><figcaption><span class="n">${pad(k+1)}<b>${esc(s.label)}</b></span>${s.text?`<p>${esc(s.text)}</p>`:''}</figcaption></figure>`}
+  function showInfo(F){
+    const box=track.parentNode;
+    if(!F||(!F.task&&!F.solution&&!F.stack)||F.folders){info.hidden=true;box.classList.remove('proj');return}
+    info.innerHTML=`${F.task?`<div><span>Задача</span><p>${esc(F.task)}</p></div>`:''}${F.solution?`<div><span>Решение</span><p>${esc(F.solution)}</p></div>`:''}${F.stack?`<div><span>Стек</span><p class="stack">${F.stack.map(x=>`<i>${esc(x)}</i>`).join('')}</p></div>`:''}`;
+    info.hidden=false;box.classList.add('proj');
+  }
+  function draw(){
+    const n=node(),depth=path.length;
+    track.querySelectorAll('video').forEach(v=>v.pause());
+    track.innerHTML=n.steps.map((s,k)=>fig(s,k,n.title)).join('');track.scrollLeft=0;
+    h3.textContent=depth===1?(n.head||'Проекты'):(n.folders&&n.head?n.title+' · '+n.head.toLowerCase():n.title);
+    back.hidden=depth===1;back.textContent=depth===2?'← '+(path[0].back||(path[0].head?'Все форматы':'Все проекты')):'← '+path[depth-2].title;
+    showInfo(depth>1?n:null);track.dispatchEvent(new Event('scroll'));
+    document.dispatchEvent(new Event('cv:depth'));
+  }
+  track.addEventListener('click',e=>{
+    const f=e.target.closest('.step-s');
+    if(!path.length){const c=caseNow();if(!c||!c.folders)return;path=[c]}
+    const n=node();if(!f||!n.folders)return;
+    const items=[...track.children].filter(x=>!x.classList.contains('clone'));
+    const F=n.folders[[...track.children].indexOf(f)%items.length];if(!F)return;
+    e.stopImmediatePropagation();path.push(F);draw();
+  },true);
+  back.onclick=()=>{if(path.length>1){path.pop();draw()}};
+  const reset=()=>{path=[];back.hidden=true;info.hidden=true;track.parentNode.classList.remove('proj');track.querySelectorAll('video').forEach(v=>v.pause());document.dispatchEvent(new Event('cv:depth'))};
+  window.__cv={depth:()=>Math.max(1,path.length),up:()=>{if(path.length>1){path.pop();draw()}}};
+  new MutationObserver(reset).observe(document.getElementById('cvTitle'),{childList:true,characterData:true,subtree:true});
+  document.getElementById('cvClose').addEventListener('click',reset);
+})();
+</script>
+<script>
+// просмотр работы на весь экран: клик по картинке → крупно; клик по картинке или «+» — приблизить; ← → листать; Esc закрыть
+(function(){
+  const track=document.getElementById('cvTrack');
+  const lb=document.createElement('div');lb.className='lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-label','Просмотр работы');
+  lb.innerHTML='<div class="lb-stage"><img alt=""></div><div class="lb-bar"><span class="lb-n"></span><button type="button" class="lb-z" aria-label="Приблизить">+</button><button type="button" class="lb-p" aria-label="Предыдущая">←</button><button type="button" class="lb-x2" aria-label="Следующая">→</button><button type="button" class="lb-x" aria-label="Закрыть">Закрыть ✕</button></div>';
+  document.body.appendChild(lb);
+  const img=lb.querySelector('img'),stage=lb.querySelector('.lb-stage'),num=lb.querySelector('.lb-n'),zb=lb.querySelector('.lb-z');
+  let list=[],i=0,zoom=false;
+  function items(){return [...track.querySelectorAll('.step-s:not(.clone) .pic img')]}
+  function show(){const el=list[i];img.src=el.currentSrc||el.src;img.alt=el.alt;num.textContent=String(i+1).padStart(2,'0')+' / '+String(list.length).padStart(2,'0');setZoom(false)}
+  function setZoom(z){zoom=z;lb.classList.toggle('zoom',z);zb.textContent=z?'−':'+';stage.scrollTop=0;stage.scrollLeft=0}
+  function open(el){list=items();i=Math.max(0,list.indexOf(el));lb.hidden=false;document.body.classList.add('lb-on');show()}
+  function close(){lb.hidden=true;document.body.classList.remove('lb-on')}
+  const go=d=>{if(!list.length)return;i=(i+d+list.length)%list.length;show()};
+  track.addEventListener('click',e=>{const el=e.target.closest('.pic img');if(!el)return;const f=el.closest('.step-s');if(f&&f.classList.contains('clone')){const orig=items()[[...track.children].indexOf(f)%items().length];return orig&&open(orig)}open(el)});
+  img.addEventListener('click',()=>setZoom(!zoom));zb.onclick=()=>setZoom(!zoom);
+  lb.querySelector('.lb-x').onclick=close;lb.querySelector('.lb-p').onclick=()=>go(-1);lb.querySelector('.lb-x2').onclick=()=>go(1);
+  stage.addEventListener('click',e=>{if(e.target===stage)close()});
+  addEventListener('keydown',e=>{if(lb.hidden)return;e.stopImmediatePropagation();if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)},true);
+})();
+</script>
+<style id="v82">
+/* ---------- разделы «Работ»: чёрное матовое стекло ---------- */
+.secs.gl{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)}
+/* мягкие пятна марсалы за стеклом — без них стекло читается как просто чёрное */
+.secs.gl::before{content:"";position:absolute;inset:-6% -4%;z-index:-1;pointer-events:none;
+  background:radial-gradient(28% 34% at 22% 30%,rgba(140,43,58,.55),transparent 70%),radial-gradient(26% 30% at 78% 74%,rgba(140,43,58,.42),transparent 70%),radial-gradient(20% 24% at 60% 18%,rgba(208,86,106,.18),transparent 70%);filter:blur(30px)}
+.secs.gl .sec,.secs.gl .sec:first-child{grid-column:span 4;display:flex;flex-direction:column;min-height:0;padding:0;border:1px solid rgba(255,255,255,.1);border-radius:6px;overflow:hidden;text-align:left;color:var(--ink);
+  background:radial-gradient(60% 50% at var(--mx,50%) var(--my,0%),rgba(255,255,255,.07),transparent 70%),linear-gradient(160deg,rgba(26,22,24,.72),rgba(8,6,7,.86));
+  backdrop-filter:blur(26px) saturate(140%);-webkit-backdrop-filter:blur(26px) saturate(140%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),inset 0 0 0 1px rgba(255,255,255,.02);transition:border-color .45s}
+.secs.gl .sec:nth-child(-n+2){grid-column:span 6}
+.secs.gl .sec:hover,.secs.gl .sec:focus-visible{border-color:rgba(208,86,106,.55)}
+/* зерно матового стекла */
+.secs.gl .sec::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- веер: работы в родном формате ---------- */
+.secs.gl .sec .fan{order:0;position:relative;display:block;overflow:hidden;height:clamp(260px,24vw,350px);perspective:none;
+  --dx:30%;--dy:2%;--dr:5deg}
+.secs.gl .sec[data-o="h"] .fan{--dx:20%;--dy:2%;--dr:4deg}
+.secs.gl .sec:is(:hover,:focus-visible,.force-hover) .fan{--dx:46%;--dy:5%;--dr:9deg}
+.secs.gl .sec[data-o="h"]:is(:hover,:focus-visible,.force-hover) .fan{--dx:30%;--dy:4%;--dr:6deg}
+.secs.gl .sec.pre .fan{--dx:0%;--dy:0%;--dr:0deg}
+.secs.gl .sec .fan img.f{position:absolute;left:50%;top:53%;aspect-ratio:var(--a);object-fit:fill;border:1px solid rgba(255,255,255,.14);border-radius:3px;
+  transform:translate(-50%,-50%) translate(calc(var(--t)*var(--dx)),calc(var(--t)*var(--t)*var(--dy))) rotate(calc(var(--t)*var(--dr)));
+  transition:transform 1s cubic-bezier(.16,1,.3,1) calc(var(--i)*50ms)}
+/* вертикальные — во всю высоту окна, горизонтальные — по ширине */
+.secs.gl .sec .fan img.f.v{height:84%;width:auto}
+.secs.gl .sec .fan img.f.h{width:58%;height:auto}
+.secs.gl .sec:nth-child(-n+2) .fan img.f.h{width:46%}
+/* «Презентации»: слайды сзади крупнее, гайды спереди ниже ростом */
+.secs.gl .sec:is([data-k="docs"],[data-k="web"]) .fan img.f.h{width:62%}
+.secs.gl .sec:is([data-k="docs"],[data-k="web"]) .fan img.f.v{height:72%;top:58%}
+.secs.gl .sec:is([data-k="docs"],[data-k="web"]) .fan{--dx:36%;--dy:-14%;--dr:5deg}
+.secs.gl .sec:is([data-k="docs"],[data-k="web"]):is(:hover,:focus-visible,.force-hover) .fan{--dx:48%;--dy:-18%;--dr:7deg}
+.secs.gl .sec:is([data-k="docs"],[data-k="web"]).pre .fan{--dx:0%;--dy:0%;--dr:0deg}
+/* текст под веером */
+.secs.gl .sec .sec-l{position:relative;z-index:2;flex:1;gap:12px;padding:clamp(20px,2.2vw,30px);border-top:1px solid rgba(255,255,255,.07)}
+.secs.gl .sec .sec-h,.secs.gl .sec:first-child .sec-h{font:500 clamp(1.5rem,2.3vw,2.2rem)/1.04 var(--display);letter-spacing:-.03em;white-space:normal}
+.secs.gl .sec:nth-child(-n+2) .sec-h{font-size:clamp(1.8rem,3vw,2.8rem)}
+.secs.gl .sec .sec-s{max-width:44ch;font-size:.88rem}
+.secs.gl .sec .sec-go{margin-top:auto;height:42px;padding:0 18px;border-color:rgba(255,255,255,.18);
+  background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.02));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.secs.gl .sec:is(:hover,:focus-visible) .sec-go{background:var(--ink);color:#0b0709;border-color:var(--ink)}
+@media (max-width:1100px) and (min-width:761px){
+  .secs.gl .sec,.secs.gl .sec:first-child,.secs.gl .sec:nth-child(-n+2){grid-column:span 6}
+  .secs.gl .sec:last-child{grid-column:1/-1}
+}
+@media (max-width:760px){
+  .secs.gl{grid-template-columns:1fr}
+  .secs.gl .sec,.secs.gl .sec:first-child,.secs.gl .sec:nth-child(-n+2){grid-column:auto}
+  .secs.gl .sec .fan{height:250px}
+  .secs.gl .sec .fan img.f.h,.secs.gl .sec:nth-child(-n+2) .fan img.f.h{width:60%}
+}
+@media (prefers-reduced-motion:reduce){.secs.gl .sec .fan img.f{transition:none}}
+
+/* ---------- шапка: стеклянная пилюля ---------- */
+.nav{background:linear-gradient(rgba(6,5,6,.7),rgba(6,5,6,0))}
+.nav ul{gap:2px;padding:5px;border-radius:999px;border:1px solid rgba(255,255,255,.12);
+  background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 -1px 0 rgba(0,0,0,.4)}
+.nav ul a{display:block;padding:9px 15px;border-radius:999px;font-size:.84rem;color:#d9d0d1;transition:background .3s,color .3s}
+.nav ul a:hover,.nav ul a.on{background:rgba(255,255,255,.09);color:var(--ink)}
+.nav .btn{height:44px;color:#fff;border:1px solid rgba(208,86,106,.65);background:linear-gradient(180deg,rgba(140,43,58,.55),rgba(58,13,21,.7));
+  box-shadow:0 0 0 1px rgba(0,0,0,.4),0 0 22px rgba(208,86,106,.4),inset 0 1px 0 rgba(255,255,255,.25)}
+.nav .btn:hover{box-shadow:0 0 0 1px rgba(0,0,0,.4),0 0 36px rgba(208,86,106,.65),inset 0 1px 0 rgba(255,255,255,.3)}
+</style>
+<script>
+// шапка: подсвечиваем пункт раздела, который сейчас на экране
+(function(){
+  const links=[...document.querySelectorAll('.nav ul a')],map=new Map();
+  links.forEach(a=>{const el=document.querySelector(a.getAttribute('href'));if(el)map.set(el,a)});
+  if(!('IntersectionObserver' in window))return;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('on'));map.get(e.target).classList.add('on')}}),{rootMargin:'-45% 0px -50% 0px'});
+  map.forEach((a,el)=>io.observe(el));
+})();
+</script>
+<style id="v106">
+@media (min-width:761px){
+  .secs.gl .sec,.secs.gl .sec:first-child,.secs.gl .sec:last-child{grid-column:span 6}
+  .secs.gl .sec .sec-h{font-size:clamp(1.8rem,3vw,2.8rem)}
+  .secs.gl .sec .fan img.f.h{width:46%}
+}
+.secs .sec[data-k="web"]{--glow:140,43,58}
+</style>
+<script type="application/json" id="sec-data">[{"k": "ai", "title": "AI-контент", "fan": [{"src": "img/i/ef84d609e714.webp", "a": "448/560", "o": "v", "t": -1.5, "z": 2}, {"src": "img/i/80ec7a94ad21.webp", "a": "448/560", "o": "v", "t": -0.5, "z": 4}, {"src": "img/i/14173fd3f6d8.webp", "a": "448/560", "o": "v", "t": 0.5, "z": 4}, {"src": "img/i/aec072a8e882.webp", "a": "448/560", "o": "v", "t": 1.5, "z": 2}], "sub": "AI-⁠кино · реклама · мини-фильмы · мультфильмы · фуд · fashion · AI-⁠фотосессии", "count": "7 направлений · 22 ролика", "o": "v"}, {"k": "social", "title": "Дизайн соцсетей", "fan": [{"src": "img/i/a8e6d2af1640.webp", "a": "458/820", "o": "v", "t": -1.5, "z": 2}, {"src": "img/i/982afc6816bc.webp", "a": "458/820", "o": "v", "t": -0.5, "z": 4}, {"src": "img/i/07e2f12a73ec.webp", "a": "461/820", "o": "v", "t": 0.5, "z": 4}, {"src": "img/i/91dc9bc29189.webp", "a": "567/760", "o": "v", "t": 1.5, "z": 2}], "sub": "Ленты Instagram · ВКонтакте · карусели · сторис · рекламные баннеры", "count": "5 направлений · 100+ работ", "o": "v"}, {"k": "web", "title": "Сайты и лендинги", "fan": [{"src": "img/i/48f62223b345.webp", "a": "1440/900", "o": "h", "t": -0.8, "z": 1}, {"src": "img/i/9d5729ef6b2d.webp", "a": "1600/1000", "o": "h", "t": 0.8, "z": 2}, {"src": "img/i/aa874fae0334.webp", "a": "390/844", "o": "v", "t": 0, "z": 3}], "sub": "Сайты-портфолио · лендинги · структура и тексты · версия для телефона", "count": "Под ключ · от идеи до запуска", "o": "h"}, {"k": "print", "title": "Полиграфия", "fan": [{"src": "img/i/18499998670f.webp", "a": "510/760", "o": "v", "t": -1.0, "z": 2}, {"src": "img/i/cabe03d4ff57.webp", "a": "510/760", "o": "v", "t": 0.0, "z": 3}, {"src": "img/i/575a2b995a68.webp", "a": "510/760", "o": "v", "t": 1.0, "z": 2}], "sub": "Буклеты · афиши · флаеры · сертификаты · прайсы · купоны · визитки", "count": "2 направления · 22 работы", "o": "v"}, {"k": "docs", "title": "Презентации и гайды", "fan": [{"src": "img/i/7de3e4f1037e.webp", "a": "900/502", "o": "h", "t": -0.8, "z": 1}, {"src": "img/i/783041f1c306.webp", "a": "900/502", "o": "h", "t": 0.8, "z": 2}, {"src": "img/i/b71d5a0712d7.webp", "a": "478/640", "o": "v", "t": 0, "z": 3}], "sub": "Презентации для вебинаров и франшиз · гайды и лид-магниты · ТЗ и визуальные концепции", "count": "3 направления · 13 работ", "o": "h"}, {"k": "market", "title": "Маркетплейсы", "fan": [{"src": "img/i/dbb707f3c9a7.webp", "a": "567/760", "o": "v", "t": -1.0, "z": 2}, {"src": "img/i/b2e6437c4edb.webp", "a": "567/760", "o": "v", "t": 0.0, "z": 3}, {"src": "img/i/edab8dffd1ea.webp", "a": "567/760", "o": "v", "t": 1.0, "z": 2}], "sub": "Карточки для Wildberries и Ozon · инфографика и AI-⁠сцены · структура и анализ конкурентов", "count": "Карточки товаров", "o": "v"}]</script>
+<script>
+// разделы работ: сначала 5 крупных обложек, по клику раздел раскрывается группами; «← Все разделы» возвращает
+(function(){
+  const SECS=JSON.parse(document.getElementById('sec-data').textContent);
+  const SUBS={video:'ai',photo:'ai',web:'web',feed:'social',vk:'social',carousel:'social',stories:'social',banners:'social',print:'print',bizcards:'print',slides:'docs',guides:'docs',brief:'docs',cards:'market'};
+  const grid=document.querySelector('.cases'),secT=document.getElementById('secTabs'),subT=document.getElementById('subTabs');
+  const cards=[...grid.querySelectorAll('.case')];
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const wrap=document.createElement('div');wrap.className='secs';
+  wrap.classList.add('gl');
+  wrap.innerHTML=SECS.map(s=>`<button type="button" class="sec" data-k="${s.k}" data-o="${s.o}" aria-label="Открыть раздел ${esc(s.title)}"><span class="fan" aria-hidden="true">${s.fan.map((f,i)=>`<img class="f ${f.o}" src="${f.src}" alt="" loading="lazy" style="--i:${i};--t:${f.t};--a:${f.a};z-index:${f.z}">`).join('')}</span><span class="sec-l"><span class="sec-c">${esc(s.count)}</span><span class="sec-h">${esc(s.title)}</span><span class="sec-s">${esc(s.sub)}</span><span class="sec-go">Смотреть работы <i>→</i></span></span></button>`).join('');
+  // веер раскрывается, когда обложка доходит до экрана; свечение марсалы идёт за курсором
+  const io='IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{threshold:.35});
+  wrap.querySelectorAll('.sec').forEach(b=>{if(io){b.classList.add('pre');io.observe(b)}
+    b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      b.style.setProperty('--mx',(x*100).toFixed(1)+'%');b.style.setProperty('--my',(y*100).toFixed(1)+'%');
+      b.style.setProperty('--ry',((x-.5)*10).toFixed(2)+'deg');b.style.setProperty('--rx',((.5-y)*6).toFixed(2)+'deg')});
+    b.addEventListener('pointerleave',()=>{b.style.setProperty('--ry','0deg');b.style.setProperty('--rx','0deg')})});
+  grid.before(wrap);
+  const crumb=document.createElement('div');crumb.className='crumb';crumb.hidden=true;
+  crumb.innerHTML='<button type="button" class="cv-back">← Все разделы</button><span></span>';grid.before(crumb);
+  secT.hidden=true;subT.hidden=true;
+  function show(k){
+    const all=k==='all';
+    wrap.hidden=!all;grid.hidden=all;crumb.hidden=all;
+    if(!all){crumb.querySelector('span').textContent='Работы / '+SECS.find(s=>s.k===k).title;grid.classList.add('filtered');cards.forEach(c=>c.hidden=SUBS[c.dataset.cat]!==k)}
+    document.documentElement.dataset.sec=k;
+  }
+  wrap.addEventListener('click',e=>{const b=e.target.closest('.sec');if(!b)return;show(b.dataset.k);document.getElementById('cases').scrollIntoView({behavior:'smooth'})});
+  crumb.querySelector('button').onclick=()=>{show('all');document.getElementById('cases').scrollIntoView({behavior:'smooth'})};
+  const GO={film:'ai',video:'ai',photo:'ai',social:'social',print:'print',cards:'market'};
+  document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>show(GO[a.dataset.go]||'all')));
+  window.__secShow=show;
+  show('all');
+})();
+// услуги и цены: круги по направлениям (как в v75), клик открывает цены, повторный закрывает; тонкая плашка под кругами выезжает справа
+(function(){
+  const SECS=JSON.parse(document.getElementById('sec-data').textContent);
+  const svc=document.querySelector('#services .svc');if(!svc||svc.dataset.done)return;svc.dataset.done=1;
+  const MAP={'Сайты и лендинги':'web','AI-продакшн':'ai','Дизайн соцсетей':'social','Полиграфия':'print','Презентации и гайды':'docs','Маркетплейсы':'market'};
+  const SUB={'AI-фотосессия товара':'AI-фото','AI-ролик до 15 секунд':'AI-видео','Оформление Instagram':'Оформление площадок','Карусели':'Контент для постов и рекламы','Меню и прайсы':'Меню, прайсы, сертификаты'};
+  const groups={};let cur=null;
+  // новогодний набор (всё до первой известной группы) пока не показываем
+  [...svc.children].forEach(el=>{if(el.classList.contains('svc-g')){cur=MAP[el.textContent.trim()]||null;if(cur)groups[cur]=[]}else if(cur)groups[cur].push(el)});
+  if(groups.social){const t=r=>(r.querySelector('h3')||{}).textContent||'';const first=['Оформление Instagram','Упаковка ВКонтакте','Упаковка Telegram и YouTube'];
+    groups.social.sort((x,y)=>(first.includes(t(x))?0:1)-(first.includes(t(y))?0:1))}
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const note=document.querySelector('#services .pbar');
+  if(note&&!reduce){note.classList.add('wait');new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();setTimeout(()=>note.classList.remove('wait'),200)},{threshold:.3}).observe(note)}
+  const ring=document.createElement('div');ring.className='rings';
+  ring.innerHTML=SECS.map(s=>s.k==='web'?{k:'web',title:'Сайты и лендинги',fan:[{src:'img/i/a197698fc474.webp'}]}:s).filter(s=>groups[s.k]).map(s=>`<button type="button" class="ring" data-k="${s.k}" aria-expanded="false" style="--bg:url('${(s.fan[0]||{}).src||''}')"><span>${s.title}<i>цены</i></span></button>`).join('');
+  svc.before(ring);
+  if(!reduce)new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();
+    ring.querySelectorAll('.ring').forEach((b,i)=>setTimeout(()=>{b.classList.add('hint');setTimeout(()=>b.classList.remove('hint'),700)},300+i*260))},{threshold:.6}).observe(ring);
+  svc.innerHTML='';svc.hidden=true;
+  function open(k){
+    ring.querySelectorAll('.ring').forEach(b=>{b.classList.toggle('on',b.dataset.k===k);b.setAttribute('aria-expanded',b.dataset.k===k)});
+    svc.innerHTML='';
+    groups[k].forEach(r=>{const h=((r.querySelector('h3')||{}).textContent||'').replace(/\s+/g,' ');
+      if(SUB[h]){const g=document.createElement('div');g.className='svc-g';g.textContent=SUB[h];svc.appendChild(g)}
+      svc.appendChild(r)});
+    svc.hidden=false;
+  }
+  ring.addEventListener('click',e=>{const b=e.target.closest('.ring');if(!b)return;
+    if(b.classList.contains('on')){b.classList.remove('on');b.setAttribute('aria-expanded',false);svc.hidden=true;svc.innerHTML=''}else open(b.dataset.k)});
+})();
+</script>
+<script>
+// награды: «Смотреть фильм» открывает AI-видео → AI-кино → нужный проект
+(function(){
+  document.querySelectorAll('.aw-go').forEach(b=>b.addEventListener('click',()=>{
+    const cover=document.querySelector('.cover[aria-label="Открыть кейс AI-видео"]');if(!cover)return;
+    cover.click();
+    const track=document.getElementById('cvTrack');
+    const pick=t=>[...track.children].find(f=>{const x=f.querySelector('.n b');return x&&x.textContent===t});
+    setTimeout(()=>{const g=pick('AI-кино');if(!g)return;g.click();
+      setTimeout(()=>{const p=pick(b.dataset.film);p&&p.click()},30)},30);
+  }));
+})();
+</script>
+<script>
+// курсор: точка марсала + кольцо с задержкой; на работах кольцо растёт и пишет «смотреть»
+(function(){
+  if(!matchMedia('(hover: hover) and (pointer: fine)').matches)return;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const c=document.createElement('div');c.className='cur';c.innerHTML='<div class="cur-r"></div><span class="cur-t">смотреть</span>';
+  const d=document.createElement('div');d.className='cur-d';
+  document.body.append(c,d);document.documentElement.classList.add('cur-on');
+  const VIEW='.cover,.sec,.step-s .pic,.aw-img,.tile';
+  const LINK='a,button,summary,.ring,[role="button"]';
+  let x=innerWidth/2,y=innerHeight/2,rx=x,ry=y;
+  addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;d.style.transform=`translate(${x}px,${y}px)`;c.classList.add('on');d.classList.add('on');
+    const t=e.target.closest?e.target:null;const v=t&&t.closest(VIEW),l=!v&&t&&t.closest(LINK);
+    c.classList.toggle('view',!!v);c.classList.toggle('link',!!l);},{passive:true});
+  addEventListener('pointerdown',()=>c.classList.add('down'));addEventListener('pointerup',()=>c.classList.remove('down'));
+  document.addEventListener('mouseleave',()=>{c.classList.remove('on');d.classList.remove('on')});
+  (function loop(){const k=reduce?1:.18;rx+=(x-rx)*k;ry+=(y-ry)*k;c.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(loop)})();
+})();
+// подвал: услуги падают таблетками, соцсети падают последними и встают в ряд посередине
+(function(){
+  const box=document.getElementById('rfBox');if(!box)return;
+  const SOC=[["Telegram", "https://t.me/alenaystinova"], ["Instagram", "https://instagram.com/alenaystinova.ai"], ["ВКонтакте", "https://vk.ru/design.visual"], ["Behance", "https://www.behance.net/f0a87d9b"]];
+  const SVC=['AI-видео','AI-кино','AI-фото','ленты Instagram','оформление ВК','полиграфия','презентации','карточки WB','баннеры','визитки','сторис','AI-реклама'];
+  const WHITE=['AI-кино','ленты Instagram','полиграфия'];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+  let runner,items=[],t0=0,builtW=0;
+  function load(cb){if(window.Matter)return cb();const s=document.createElement('script');
+    s.src='js/matter.min.js';s.onload=cb;document.head.appendChild(s)}
+  let drawing=false,inView=false;
+  function start(){if(!inView)return;if(document.querySelector('.sp'))return setTimeout(start,300);   // ждём, пока уйдёт загрузка «Серпантин»
+    load(()=>{try{build();if(!drawing){drawing=true;draw()}}catch(err){box.classList.remove('live')}})}
+  // падают каждый раз, когда подвал снова показался на экране: сначала услуги, последними соцсети
+  new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!inView){inView=true;start()}else if(!v)inView=false},{threshold:.35}).observe(box);
+  function build(){
+    const {Engine,Bodies,Composite,Mouse,MouseConstraint,Runner,Body}=Matter;
+    if(runner)Runner.stop(runner);items.forEach(o=>o.el.remove());items=[];
+    box.classList.add('live');
+    const engine=Engine.create();engine.gravity.y=1.1;
+    const W=box.clientWidth,H=box.clientHeight,narrow=W<600,ph=Math.round(Math.max(38,Math.min(52,W/22)));builtW=W;
+    box.style.setProperty('--ph',ph+'px');
+    const T=80;
+    Composite.add(engine.world,[Bodies.rectangle(W/2,H+T/2,W*2,T,{isStatic:true}),Bodies.rectangle(-T/2,H/2,T,H*4,{isStatic:true}),Bodies.rectangle(W+T/2,H/2,T,H*4,{isStatic:true})]);
+    const mk=(txt,cls,href)=>{const el=document.createElement(href?'a':'span');el.className='rp'+(cls?' '+cls:'');el.textContent=txt;
+      if(href){el.href=href;el.target='_blank';el.rel='noopener'}else el.setAttribute('aria-hidden','true');box.appendChild(el);return el};
+    // услуги
+    (narrow?SVC.slice(0,8):SVC).forEach((t,i)=>{const el=mk(t,WHITE.includes(t)?'w':'');const w=el.offsetWidth;
+      const b=Bodies.rectangle(w/2+Math.random()*(W-w),reduce?H-ph*(1+i%3):-ph*(1.4+i*1.15),w,ph,{chamfer:{radius:ph/2},restitution:.4,friction:.25,density:.002});
+      Body.setAngle(b,(Math.random()-.5)*.7);items.push({el,b});Composite.add(engine.world,b)});
+    // соцсети: раскладка рядами по ширине, ряд по центру блока
+    const els=SOC.map(([t,h])=>mk(t,'s',h)),ws=els.map(e=>e.offsetWidth),gap=12,rows=[[]];let rw=0;
+    els.forEach((e,i)=>{if(rows[rows.length-1].length&&rw+ws[i]>W-32){rows.push([]);rw=0}rows[rows.length-1].push(i);rw+=ws[i]+gap});
+    const y0=H*(narrow?.36:.56)-(rows.length-1)*(ph+gap)/2;
+    rows.forEach((r,ri)=>{let x=(W-(r.reduce((s,i)=>s+ws[i],0)+gap*(r.length-1)))/2;
+      r.forEach(i=>{const cx=x+ws[i]/2,cy=y0+ri*(ph+gap);x+=ws[i]+gap;
+        const b=Bodies.rectangle(cx,cy,ws[i],ph,{isStatic:true,chamfer:{radius:ph/2},collisionFilter:{mask:0}});
+        Composite.add(engine.world,b);
+        items.push({el:els[i],b,soc:{to:cy,delay:reduce?0:1500+items.filter(o=>o.soc).length*170,on:false}})})});
+    if(fine){const mouse=Mouse.create(box);
+      ['mousewheel','DOMMouseScroll','wheel'].forEach(n=>mouse.element.removeEventListener(n,mouse.mousewheel));   // прокрутка страницы не ломается
+      Composite.add(engine.world,MouseConstraint.create(engine,{mouse,constraint:{stiffness:.2,render:{visible:false}}}))}
+    runner=Runner.create();Runner.run(runner,engine);t0=performance.now();
+  }
+  const bounce=x=>{const n=7.5625,d=2.75;return x<1/d?n*x*x:x<2/d?n*(x-=1.5/d)*x+.75:x<2.5/d?n*(x-=2.25/d)*x+.9375:n*(x-=2.625/d)*x+.984375};
+  function draw(){
+    const now=performance.now();
+    items.forEach(o=>{const b=o.b,el=o.el;let y=b.position.y,a=b.angle;
+      if(o.soc){const p=Math.min(1,Math.max(0,(now-t0-o.soc.delay)/750));y=-80+(o.soc.to+80)*bounce(p);a=0;
+        if(p>=1&&!o.soc.on){o.soc.on=true;b.collisionFilter.mask=-1}}
+      el.style.transform=`translate(${b.position.x-el.offsetWidth/2}px,${y-el.offsetHeight/2}px) rotate(${a}rad)`});
+    requestAnimationFrame(draw);
+  }
+  addEventListener('resize',()=>{if(builtW&&Math.abs(box.clientWidth-builtW)>80)build()});
+})();
+</script>
+<style>
+@media (min-width:901px) and (prefers-reduced-motion:no-preference){
+  .steps{position:relative}
+  .steps::before{content:'';position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--marsala-hi);transform-origin:left;transform:scaleX(var(--p,0))}
+  .step .num{transition:background-color .4s,color .4s}
+  .step.lit .num{background:var(--marsala-hi);color:#fff}
+}
+</style>
+<script>
+(function(){
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const st=document.querySelector('.steps');
+  if(st&&!reduce){const steps=[...st.querySelectorAll('.step')];
+    const upd=()=>{const r=st.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(innerHeight*.6)));
+      st.style.setProperty('--p',p.toFixed(3));steps.forEach((el,i)=>el.classList.toggle('lit',p>=i/steps.length+.02))};
+    addEventListener('scroll',upd,{passive:true});upd()}
+  document.querySelectorAll('[data-count]').forEach(b=>{if(reduce)return;const n=+b.dataset.count;
+    new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();const t0=performance.now();
+      (function f(t){const k=Math.min(1,(t-t0)/1200),v=Math.round(n*(1-Math.pow(1-k,3)));b.textContent=v+'+';if(k<1)requestAnimationFrame(f)})(t0)},{threshold:.6}).observe(b)});
+})();
+</script>
+</body>
+</html>
+
+<script>
+// «Назад» в браузере — шаг назад по сайту: картинка → папка кейса → кейс → раздел → все разделы
+(function(){
+  const cv=document.getElementById('cv'),lb=document.querySelector('.lb'),H=history,html=document.documentElement;if(!cv)return;
+  const snap=()=>({sec:html.dataset.sec||'all',cv:!cv.hidden,d:cv.hidden?0:(window.__cv?__cv.depth():1),lb:!!lb&&!lb.hidden});
+  const lvl=c=>(c.sec!=='all'?1:0)+(c.cv?c.d:0)+(c.lb?1:0);
+  const same=(a,b)=>a.sec===b.sec&&a.cv===b.cv&&a.d===b.d&&a.lb===b.lb;
+  let stack=[0],applying=false,skip=null,queued=false;
+  H.replaceState(Object.assign(snap(),{i:0}),'');
+  function change(){if(queued)return;queued=true;setTimeout(()=>{queued=false;if(applying||skip)return;
+    const c=snap(),st=H.state;if(!st||st.i==null){H.replaceState(Object.assign(c,{i:0}),'');stack=[lvl(c)];return}
+    if(same(c,st))return;
+    const u=lvl(c),su=lvl(st);
+    if(u>su){H.pushState(Object.assign(c,{i:st.i+1}),'');stack.length=st.i+1;stack.push(u)}
+    else if(u<su){let j=st.i;while(j>0&&stack[j]>u)j--;
+      if(j<st.i){skip=c;H.go(j-st.i)}else H.replaceState(Object.assign(c,{i:st.i}),'')}
+    else H.replaceState(Object.assign(c,{i:st.i}),'');
+  },0)}
+  [cv,lb].forEach(el=>el&&new MutationObserver(change).observe(el,{attributes:true,attributeFilter:['hidden']}));
+  new MutationObserver(change).observe(html,{attributes:true,attributeFilter:['data-sec']});
+  document.addEventListener('cv:depth',change);
+  addEventListener('popstate',e=>{
+    const t=e.state&&e.state.i!=null?e.state:{sec:'all',cv:false,d:0,lb:false,i:0};
+    if(skip){const c=skip;skip=null;H.replaceState(Object.assign(c,{i:t.i}),'');stack.length=t.i+1;stack[t.i]=lvl(c);return}
+    applying=true;
+    const c=snap();
+    if(c.lb&&!t.lb)lb.querySelector('.lb-x').click();
+    if(c.cv&&!t.cv)document.getElementById('cvClose').click();
+    else if(c.cv&&window.__cv)while(__cv.depth()>Math.max(1,t.d)){const d=__cv.depth();__cv.up();if(__cv.depth()===d)break}
+    if(c.sec!==t.sec&&window.__secShow){__secShow(t.sec);if(!t.cv)document.getElementById('cases').scrollIntoView()}
+    setTimeout(()=>{applying=false;const n=snap();if(!same(n,t))H.replaceState(Object.assign(n,{i:t.i}),'')},0);
+  });
+})();
+</script>
+<style id="v87">
+/* окно кейса: рамка по пропорции обложки (ставит скрипт), полей нет */
+.cv-img{aspect-ratio:var(--ar,4/3)}
+/* боли: заголовок слева, напротив 4 окошка 2×2, по центру друг друга */
+.pain.pain-c{grid-template-columns:5fr 7fr;align-items:center;gap:clamp(28px,5vw,72px)}
+.pain-c>div:first-child{text-align:left}
+.pain-c .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pain-c .card{height:100%}
+@media (max-width:760px){
+  .pain.pain-c{grid-template-columns:1fr}
+  .pain-c .cards{grid-template-columns:1fr}
+}
+</style>
+<script>
+// рамка обложки в окне кейса = пропорция самой обложки (вертикальные — не уже 4:3)
+(function(){
+  const f=document.getElementById('cvCover');if(!f)return;
+  const fit=()=>{if(f.naturalWidth){const r=Math.max(f.naturalWidth/f.naturalHeight,4/3);f.parentElement.style.setProperty('--ar',r)}};
+  f.addEventListener('load',fit);fit();
+})();
+// предлоги и короткие слова не висят в конце строки: склеиваем со следующим словом неразрывным пробелом
+(function(){
+  const W='а|б|в|и|к|о|с|у|я|мы|вы|он|не|ни|на|по|за|из|от|до|но|да|во|со|ко|об|для|без|под|над|при|про|что|как|или|\\d+';
+  const re=new RegExp('(^|[\\s\\u00a0(«"„—–-])('+W+') ','gi');
+  const SKIP=/^(SCRIPT|STYLE|TEXTAREA|INPUT|CODE|PRE)$/;
+  const fix=t=>{let o;do{o=t;t=t.replace(re,'$1$2\u00a0')}while(t!==o);return t};
+  const walk=root=>{
+    if(root.nodeType===3){const v=fix(root.nodeValue);if(v!==root.nodeValue)root.nodeValue=v;return}
+    if(root.nodeType!==1||SKIP.test(root.tagName))return;
+    const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&!SKIP.test(n.parentElement.tagName)?1:2});
+    let n;while(n=tw.nextNode()){const v=fix(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}
+  };
+  const go=()=>{walk(document.body);new MutationObserver(ms=>ms.forEach(m=>m.type==='characterData'?walk(m.target):m.addedNodes.forEach(walk))).observe(document.body,{childList:true,subtree:true,characterData:true})};
+  document.readyState==='loading'?document.addEventListener('DOMContentLoaded',go):go();
+})();
+</script>
+<style id="v89">
+.cv-head{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center}
+.cv-img{aspect-ratio:16/10!important}
+.cv-info h2{font-size:clamp(2rem,3.4vw,3.2rem);line-height:1.04;overflow-wrap:break-word}
+@media (max-width:760px){.cv-head{grid-template-columns:1fr}.cv-info h2{font-size:clamp(1.9rem,8vw,2.4rem)}}
+</style>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie" hidden>
+  <p class="ck-s">Используем cookie. <a href="privacy.html">Подробнее</a></p>
+  <p class="ck-l">Сайт использует cookie и Яндекс Метрику, чтобы понимать, какие работы смотрят чаще. Нажимая «Принять», вы даёте <a href="consent.html">согласие на обработку данных</a>. Подробнее в <a href="privacy.html">политике конфиденциальности</a>.</p>
+  <div class="ck-b"><button class="btn btn-main" type="button" data-ck="1">Принять</button><button class="btn btn-ghost" type="button" data-ck="0"><span class="ck-l">Отклонить</span><span class="ck-s">Нет</span></button></div>
+</div>
+<script>
+// cookie: Метрика (window.__ym из build_hosting.py) стартует только после «Принять»; выбор помним
+(function(){
+  var k='ck-consent',v=null,b=document.getElementById('ck');
+  try{v=localStorage.getItem(k)}catch(e){}
+  function go(){if(window.__ym)window.__ym()}
+  if(v==='1'){go();return}
+  if(v==='0')return;
+  function show(){setTimeout(function(){b.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){b.classList.add('on')})})},1500)}
+  if(document.readyState==='complete')show();else addEventListener('load',show);
+  b.addEventListener('click',function(e){
+    var t=e.target.closest('[data-ck]');if(!t)return;
+    var a=t.getAttribute('data-ck');
+    try{localStorage.setItem(k,a)}catch(e){}
+    b.classList.remove('on');setTimeout(function(){b.hidden=true},500);
+    if(a==='1')go();
+  });
+})();
+</script>
+<script>document.querySelectorAll('#about .more-btn').forEach(b=>b.addEventListener('click',()=>{b.closest('.about').classList.add('open');b.setAttribute('aria-expanded','true')}))</script>
+</body></html>
